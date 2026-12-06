@@ -1,0 +1,43 @@
+name: Fetch SMN alerts
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"     # cada 10 minutos (GitHub puede demorarlo un poco)
+  workflow_dispatch:            # botón para correrlo a mano
+  push:
+    branches: [ main ]
+
+permissions:
+  contents: write               # para commitear docs/alerts.json
+
+concurrency:
+  group: smn-fetch
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar curl_cffi
+        run: pip install "curl_cffi>=0.7"
+
+      - name: Bajar alertas del SMN
+        run: python fetch_smn.py
+
+      - name: Publicar si cambió
+        run: |
+          git config user.name "smn-bot"
+          git config user.email "smn-bot@users.noreply.github.com"
+          git add docs/alerts.json
+          if git diff --cached --quiet; then
+            echo "sin cambios"
+          else
+            git commit -m "update SMN alerts"
+            git push
+          fi
