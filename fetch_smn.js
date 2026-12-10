@@ -1,16 +1,14 @@
 /* ============================================================================
-   fetch_smn.js  ·  Baja alertas del SMN desde su API INTERNA (la que usa la app)
+   fetch_smn.js  ·  Alertas del SMN desde su API interna (ws1.smn.gob.ar)
    ----------------------------------------------------------------------------
-   El RSS/CAP del SMN va con retraso respecto de la app. La app usa la API interna
-   ws1.smn.gob.ar/v1 (avisos a corto plazo + alertas SAT), que está detrás de
-   Cloudflare y necesita un NAVEGADOR REAL para pasar el challenge.
-
-   Esto abre la web de alertas del SMN con Chromium headless (+ stealth, bajo xvfb),
-   deja que la página pase Cloudflare y llame a su propia API, e INTERCEPTA esas
-   respuestas JSON. Además reintenta el shortterm nacional con el mismo token/cookies.
-   Escribe docs/alerts.json, que GitHub Pages sirve sin WAF.
+   La API interna devuelve 401 sin token (JWT). El token lo publica el SMN en su
+   homepage. Entonces: abrimos la homepage con Chromium (pasa Cloudflare),
+   CAPTURAMOS el token (del header Authorization de las llamadas de la página, o
+   buscándolo en el HTML / localStorage), y con ese token consultamos
+   warning/shortterm (ACP) y warning/alert (SAT). Escribe docs/alerts.json.
 
    Corre en GitHub Actions cada ~10 min (ver .github/workflows/smn.yml).
+   Esta versión agrega diagnóstico (tokenFound, seenApi, status por endpoint).
    ============================================================================ */
 
 const { chromium } = require("playwright-extra");
@@ -19,116 +17,134 @@ const fs = require("node:fs");
 
 chromium.use(stealth);
 
-const START   = "https://www.smn.gob.ar/alertas";   // página de alertas (dispara la API)
-const API_HINT = "ws1.smn.gob.ar";                   // host de la API interna
-const OUT     = "docs/alerts.json";
-
+const HOME  = "https://www.smn.gob.ar/";
+const HOSTS = ["ws1.smn.gob.ar", "ws.smn.gob.ar"];   // posibles hosts de la API
+const OUT   = "docs/alerts.json";
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 " +
            "(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36";
+const isApi = (u) => HOSTS.some((h) => u.includes(h));
+const JWT_RE = /eyJ[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]{8,}/;
 
 async function main() {
-  const captured = [];      // [{url, json}]
-  let authHeader = null;    // Authorization (JWT) que usa el frontend
+  const captured = [];          // respuestas JSON de la API
+  const seenApi = new Set();    // rutas de API que la página llamó
+  let authHeader = null;        // Authorization completo (con esquema)
 
   const browser = await chromium.launch({
-    headless: false,        // no-headless bajo xvfb: pasa mejor el Cloudflare
+    headless: false,
     args: ["--no-sandbox", "--disable-dev-shm-usage",
            "--disable-blink-features=AutomationControlled"],
   });
-  const ctx = await browser.newContext({
-    userAgent: UA, locale: "es-AR", viewport: { width: 1366, height: 900 },
-  });
+  const ctx = await browser.newContext({ userAgent: UA, locale: "es-AR",
+    viewport: { width: 1366, height: 900 } });
   const page = await ctx.newPage();
 
-  // Capturar el token que el frontend manda a la API
   page.on("request", (req) => {
-    try {
-      if (req.url().includes(API_HINT)) {
-        const h = req.headers();
-        if (h["authorization"]) authHeader = h["authorization"];
-      }
+    try { const u = req.url(); if (!isApi(u)) return;
+      seenApi.add(u.split("?")[0]);
+      const a = req.headers()["authorization"];
+      if (a && !authHeader) authHeader = a;
     } catch (_) {}
   });
-  // Capturar las respuestas JSON de la API interna
   page.on("response", async (res) => {
-    try {
-      const url = res.url();
-      if (!url.includes(API_HINT)) return;
+    try { const u = res.url(); if (!isApi(u)) return;
       const ct = res.headers()["content-type"] || "";
       if (!ct.includes("json")) return;
-      const j = await res.json();
-      captured.push({ url, json: j });
+      captured.push({ url: u.split("?")[0], status: res.status(), json: await res.json() });
     } catch (_) {}
   });
 
-  // 1) Cargar la web de alertas (pasa Cloudflare y dispara las llamadas a la API)
-  try { await page.goto(START, { waitUntil: "networkidle", timeout: 90000 }); }
-  catch (_) { /* seguimos: puede quedar en networkidle por long-polling */ }
-  await page.waitForTimeout(9000);   // dar tiempo al challenge + llamadas tardías
+  // 1) Homepage (pasa Cloudflare y dispara las llamadas con token)
+  let homeTitle = "", cfChallenge = false, pageToken = null, lsToken = null;
+  try {
+    await page.goto(HOME, { waitUntil: "networkidle", timeout: 90000 });
+  } catch (_) {}
+  await page.waitForTimeout(9000);
+  try { homeTitle = await page.title(); } catch (_) {}
+  try {
+    const html = await page.content();
+    cfChallenge = /just a moment|checking your browser|cf-challenge|cdn-cgi\/challenge/i.test(html);
+    const m = html.match(JWT_RE); if (m) pageToken = m[0];
+  } catch (_) {}
+  try {
+    lsToken = await page.evaluate(() => {
+      try { for (const k of Object.keys(localStorage)) {
+        const v = localStorage.getItem(k);
+        if (v && /eyJ[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+/.test(v)) {
+          const mm = v.match(/eyJ[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+/); return mm ? mm[0] : v;
+        } } } catch (e) {}
+      return null;
+    });
+  } catch (_) {}
 
-  // 2) Pedir explícitamente los endpoints que queremos, con el mismo token y cookies
-  //    (ctx.request comparte las cookies del browser, incluida cf_clearance).
+  const headerToken = authHeader ? authHeader.replace(/^(JWT|Bearer)\s+/i, "") : null;
+  const token = headerToken || pageToken || lsToken;
+  const tokenSource = headerToken ? "header" : pageToken ? "page" : lsToken ? "localStorage" : null;
+  const headerScheme = authHeader ? authHeader.split(" ")[0] : null;
+
+  // 2) Consultar los endpoints de alertas con el token (probando esquema)
+  const schemes = headerScheme ? [headerScheme] : ["JWT", "Bearer"];
   const tryGet = async (path) => {
-    try {
-      const r = await ctx.request.get(`https://ws1.smn.gob.ar/v1/${path}`, {
-        headers: Object.assign({ accept: "application/json" },
-                               authHeader ? { authorization: authHeader } : {}),
-        timeout: 30000,
-      });
-      if (r.ok()) captured.push({ url: `v1/${path}`, json: await r.json() });
-      else captured.push({ url: `v1/${path}`, json: { _httpStatus: r.status() } });
-    } catch (e) { captured.push({ url: `v1/${path}`, json: { _error: String(e).slice(0,120) } }); }
+    const attempts = token ? schemes : [null];
+    for (const sch of attempts) {
+      try {
+        const headers = { accept: "application/json" };
+        if (token && sch) headers.authorization = sch + " " + token;
+        const r = await ctx.request.get(`https://ws1.smn.gob.ar/v1/${path}`, { headers, timeout: 30000 });
+        const status = r.status();
+        let body = null;
+        try { body = await r.json(); }
+        catch (_) { try { body = { _text: (await r.text()).slice(0, 200) }; } catch (e) {} }
+        captured.push({ url: `v1/${path}`, status, scheme: sch, json: body });
+        if (status === 200) return;
+      } catch (e) { captured.push({ url: `v1/${path}`, _error: String(e).slice(0, 140) }); }
+    }
   };
-  await tryGet("warning/shortterm/");   // avisos a corto plazo (ACP) de todo el país
-  await tryGet("warning/alert/");       // alertas SAT (puede requerir /location/{id})
+  await tryGet("warning/shortterm/");
+  await tryGet("warning/alert/");
 
   await browser.close();
 
-  // 3) Normalizar: juntar todo, dedup por identifier/id
-  const seen = new Set();
-  const alerts = [];
+  // 3) Normalizar (dedup por identifier/id)
+  const seen = new Set(); const alerts = [];
   const add = (a, kind) => {
     if (!a || typeof a !== "object") return;
-    const id = a.identifier || a._id || a.id || a.hash ||
-               JSON.stringify(a).slice(0, 80);
-    if (seen.has(id)) return;
-    seen.add(id);
-    alerts.push({ kind, id, raw: a });
+    const id = a.identifier || a._id || a.id || a.hash || JSON.stringify(a).slice(0, 80);
+    if (seen.has(id)) return; seen.add(id); alerts.push({ kind, id, raw: a });
   };
   for (const c of captured) {
-    const d = c.json;
-    if (!d || typeof d !== "object") continue;
-    const arr = Array.isArray(d)
-      ? d
-      : (d.results || d.alerts || d.warnings || d.data || d.items || d.features || []);
-    const kind = c.url.includes("shortterm") ? "acp"
-               : c.url.includes("alert")     ? "alerta"
-               : "otro";
+    const d = c.json; if (!d || typeof d !== "object") continue;
+    if (c.status && c.status !== 200) continue;
+    const arr = Array.isArray(d) ? d : (d.results || d.alerts || d.warnings || d.data || d.items || d.features || []);
+    const kind = c.url.includes("shortterm") ? "acp" : c.url.includes("alert") ? "alerta" : "otro";
     if (Array.isArray(arr)) arr.forEach((a) => add(a, kind));
   }
 
   const out = {
     generated: new Date().toISOString(),
     count: alerts.length,
-    cfOk: captured.some((c) => c.json && !c.json._httpStatus && !c.json._error),
+    cfOk: captured.some((c) => c.status === 200),
+    tokenFound: !!token,
+    tokenSource,
+    tokenScheme: headerScheme,
+    homeTitle,
+    cfChallenge,
+    seenApi: [...seenApi],
     endpoints: [...new Set(captured.map((c) => c.url))],
     alerts,
-    // Muestra cruda de lo capturado, para afinar el parser/relay en la 1ª corrida:
     _raw: captured.slice(0, 12),
   };
   fs.mkdirSync("docs", { recursive: true });
   fs.writeFileSync(OUT, JSON.stringify(out, null, 1));
-  console.log(`generated=${out.generated} count=${out.count} cfOk=${out.cfOk} endpoints=${out.endpoints.join(",")}`);
+  console.log(`count=${out.count} cfOk=${out.cfOk} token=${out.tokenFound}(${out.tokenSource}) cf=${out.cfChallenge} seenApi=${out.seenApi.length}`);
 }
 
 main().catch((e) => {
   console.error("ERROR:", e);
-  // Dejar un alerts.json de diagnóstico igual, para no romper Pages
   try {
     fs.mkdirSync("docs", { recursive: true });
     fs.writeFileSync(OUT, JSON.stringify(
-      { generated: new Date().toISOString(), count: 0, cfOk: false,
-        error: String(e).slice(0, 300), alerts: [] }, null, 1));
+      { generated: new Date().toISOString(), count: 0, cfOk: false, error: String(e).slice(0, 300), alerts: [] }, null, 1));
   } catch (_) {}
   process.exit(1);
 });
