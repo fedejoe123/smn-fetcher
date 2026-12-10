@@ -1,10 +1,8 @@
 name: Fetch SMN alerts
 
 on:
-  # Durante la prueba corre SOLO a mano (Run workflow) o al commitear, para no
-  # gastar créditos de Scrapfly. Cuando ande, reactivamos el cron:
-  # schedule:
-  #   - cron: "*/30 * * * *"
+  schedule:
+    - cron: "*/15 * * * *"   # cada 15 min; casi siempre reusa el token (0 créditos)
   workflow_dispatch:
   push:
     branches: [ main ]
@@ -26,7 +24,7 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Bajar alertas del SMN (vía Scrapfly)
+      - name: Bajar alertas del SMN
         env:
           SCRAPFLY_KEY: ${{ secrets.SCRAPFLY_KEY }}
         run: node fetch_smn.js
@@ -35,7 +33,7 @@ jobs:
         run: |
           git config user.name "smn-bot"
           git config user.email "smn-bot@users.noreply.github.com"
-          git add docs/alerts.json
+          git add docs/alerts.json docs/token.txt
           if git diff --cached --quiet; then
             echo "sin cambios"
           else
