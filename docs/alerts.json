@@ -1,1 +1,24 @@
-{"generated":"","count":0,"alerts":[]}
+{
+ "generated": "2026-12-10T11:25:00.524Z",
+ "count": 0,
+ "cfOk": false,
+ "endpoints": [
+  "v1/warning/shortterm/",
+  "v1/warning/alert/"
+ ],
+ "alerts": [],
+ "_raw": [
+  {
+   "url": "v1/warning/shortterm/",
+   "json": {
+    "_httpStatus": 401
+   }
+  },
+  {
+   "url": "v1/warning/alert/",
+   "json": {
+    "_httpStatus": 401
+   }
+  }
+ ]
+}
