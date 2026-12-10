@@ -1,109 +1,100 @@
 /* ============================================================================
    fetch_smn.js  ·  Alertas del SMN desde su API interna (ws1.smn.gob.ar)
    ----------------------------------------------------------------------------
-   La homepage del SMN está detrás de Cloudflare ("Un momento…"). El stealth
-   común no lo pasa, así que usamos puppeteer-real-browser (Chrome real +
-   solucionador de Cloudflare/turnstile). Una vez adentro, la página llama a la
-   API con un token (JWT): lo CAPTURAMOS del header Authorization (o del HTML /
-   localStorage) y con él consultamos warning/shortterm (ACP) y warning/alert
-   (SAT) — ws1 NO está detrás de Cloudflare, solo pide ese token.
+   La homepage del SMN está detrás de Cloudflare y las IPs de datacenter (GitHub
+   Actions) no lo pasan. Scrapfly lo resuelve: corre un navegador real desde IP
+   residencial, pasa Cloudflare y nos devuelve la página ya renderizada. De ahí
+   sacamos el token (JWT) y, como ws1 NO tiene Cloudflare (solo pide token),
+   consultamos warning/shortterm (ACP) y warning/alert (SAT) con un fetch normal.
 
+   Requiere el secret SCRAPFLY_KEY (Settings → Secrets → Actions).
    Corre en GitHub Actions (ver .github/workflows/smn.yml). Escribe docs/alerts.json.
    ============================================================================ */
 
-const { connect } = require("puppeteer-real-browser");
 const fs = require("node:fs");
 
-const HOME  = "https://www.smn.gob.ar/";
-const HOSTS = ["ws1.smn.gob.ar", "ws.smn.gob.ar"];
-const OUT   = "docs/alerts.json";
-const isApi = (u) => HOSTS.some((h) => u.includes(h));
+const KEY = process.env.SCRAPFLY_KEY;
+const HOME = "https://www.smn.gob.ar/";
+const OUT = "docs/alerts.json";
 const JWT_RE = /eyJ[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]{8,}/;
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+async function scrapfly(url, extra = {}) {
+  const p = new URLSearchParams(Object.assign({
+    key: KEY, url,
+    asp: "true",           // Anti-Scraping Protection: pasa Cloudflare
+    render_js: "true",     // ejecuta el JS de la página
+    rendering_wait: "9000" // espera 9 s tras cargar
+  }, extra));
+  const r = await fetch("https://api.scrapfly.io/scrape?" + p.toString(),
+                        { headers: { accept: "application/json" } });
+  let j = null; try { j = await r.json(); } catch (_) {}
+  return { http: r.status, j };
+}
 
 async function main() {
-  const captured = [];
-  const seenApi = new Set();
-  let authHeader = null;
+  if (!KEY) throw new Error("Falta el secret SCRAPFLY_KEY en el repo.");
 
-  const { browser, page } = await connect({
-    headless: false,
-    turnstile: true,                 // resuelve el challenge de Cloudflare
-    args: ["--no-sandbox", "--disable-dev-shm-usage"],
-    customConfig: {},
-    connectOption: {},
-    disableXvfb: false,              // en Linux arranca Xvfb solo
-  });
+  // 1) Homepage del SMN vía Scrapfly (pasa Cloudflare)
+  const home = await scrapfly(HOME);
+  const res = (home.j && home.j.result) ? home.j.result : {};
+  const html = res.content || "";
+  const diag = {
+    scrapflyHttp: home.http,
+    pageStatus: res.status_code,
+    success: res.success,
+    htmlLen: html.length,
+    cfChallenge: /un momento|just a moment|checking your browser|cf-challenge/i.test(html),
+  };
+  // Si Scrapfly devolvió error (sin content), dejamos su respuesta para diagnóstico
+  if (!html) diag.scrapflyResp = JSON.stringify(home.j).slice(0, 400);
 
-  page.on("request", (req) => {
-    try { const u = req.url(); if (!isApi(u)) return;
-      seenApi.add(u.split("?")[0]);
-      const a = req.headers()["authorization"];
-      if (a && !authHeader) authHeader = a;
+  // 2) Token (JWT): primero en el HTML renderizado
+  let token = null, tokenSource = null;
+  let m = html.match(JWT_RE);
+  if (m) { token = m[0]; tokenSource = "html"; }
+
+  // 2b) Si no está en el HTML, lo buscamos en localStorage con un JS scenario de Scrapfly
+  if (!token) {
+    const scen = JSON.stringify([
+      { wait: 4000 },
+      { execute: "return (function(){try{var o={};for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);o[k]=localStorage.getItem(k);}return JSON.stringify(o);}catch(e){return ''+e;}})()" }
+    ]);
+    const r2 = await scrapfly(HOME, { js_scenario: Buffer.from(scen).toString("base64") });
+    diag.jsScenarioHttp = r2.http;
+    try {
+      const bd = r2.j && r2.j.result && r2.j.result.browser_data;
+      const steps = bd && (bd.js_scenario || bd.javascript_evaluation_results || bd.js_scenario_steps);
+      const blob = JSON.stringify(bd || {});
+      const mm = blob.match(JWT_RE);
+      if (mm) { token = mm[0]; tokenSource = "localStorage/scenario"; }
+      diag.browserDataLen = blob.length;
     } catch (_) {}
-  });
-  page.on("response", async (res) => {
-    try { const u = res.url(); if (!isApi(u)) return;
-      const ct = (res.headers()["content-type"] || "");
-      if (!ct.includes("json")) return;
-      captured.push({ url: u.split("?")[0], status: res.status(), json: await res.json() });
-    } catch (_) {}
-  });
-
-  // 1) Homepage: pasar Cloudflare y dejar que dispare las llamadas con token
-  let homeTitle = "", cfChallenge = false, pageToken = null, lsToken = null;
-  const stillCh = (t) => !t || /momento|moment|just a|checking/i.test(t);
-  try { await page.goto(HOME, { waitUntil: "domcontentloaded", timeout: 120000 }); } catch (_) {}
-  for (let i = 0; i < 24; i++) {                  // hasta ~72 s esperando el challenge
-    let t = ""; try { t = await page.title(); } catch (_) {}
-    if (!stillCh(t)) break;
-    await sleep(3000);
   }
-  await sleep(8000);                              // margen para las llamadas con token
-  try { homeTitle = await page.title(); } catch (_) {}
-  try {
-    const html = await page.content();
-    cfChallenge = /un momento|just a moment|checking your browser|cf-challenge/i.test(html);
-    const m = html.match(JWT_RE); if (m) pageToken = m[0];
-  } catch (_) {}
-  try {
-    lsToken = await page.evaluate(() => {
-      try { for (const k of Object.keys(localStorage)) {
-        const v = localStorage.getItem(k);
-        const mm = v && v.match(/eyJ[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+/);
-        if (mm) return mm[0];
-      } } catch (e) {} return null;
-    });
-  } catch (_) {}
 
-  const headerToken = authHeader ? authHeader.replace(/^(JWT|Bearer)\s+/i, "") : null;
-  const token = headerToken || pageToken || lsToken;
-  const tokenSource = headerToken ? "header" : pageToken ? "page" : lsToken ? "localStorage" : null;
-  const headerScheme = authHeader ? authHeader.split(" ")[0] : null;
+  diag.tokenFound = !!token;
+  diag.tokenSource = tokenSource;
+  diag.tokenPreview = token ? token.slice(0, 18) + "…" : null;
 
-  // 2) Consultar los endpoints con el token (ws1 no tiene Cloudflare: fetch directo)
-  const schemes = headerScheme ? [headerScheme] : ["JWT", "Bearer"];
+  // 3) Consultar ws1 con el token (ws1 no tiene Cloudflare: fetch directo)
+  const captured = [];
   const tryGet = async (path) => {
-    const attempts = token ? schemes : [null];
-    for (const sch of attempts) {
+    for (const sch of (token ? ["JWT", "Bearer"] : [null])) {
       try {
         const headers = { accept: "application/json" };
         if (token && sch) headers.authorization = sch + " " + token;
         const r = await fetch("https://ws1.smn.gob.ar/v1/" + path, { headers });
-        const status = r.status; let body = null;
+        let body = null;
         try { body = await r.json(); }
         catch (_) { try { body = { _text: (await r.text()).slice(0, 200) }; } catch (e) {} }
-        captured.push({ url: "v1/" + path, status, scheme: sch, json: body });
-        if (status === 200) return;
+        captured.push({ url: "v1/" + path, status: r.status, scheme: sch, json: body });
+        if (r.status === 200) return;
       } catch (e) { captured.push({ url: "v1/" + path, _error: String(e).slice(0, 140) }); }
     }
   };
   await tryGet("warning/shortterm/");
   await tryGet("warning/alert/");
 
-  try { await browser.close(); } catch (_) {}
-
-  // 3) Normalizar (dedup por identifier/id)
+  // 4) Normalizar (dedup por identifier/id)
   const seen = new Set(); const alerts = [];
   const add = (a, kind) => {
     if (!a || typeof a !== "object") return;
@@ -111,8 +102,7 @@ async function main() {
     if (seen.has(id)) return; seen.add(id); alerts.push({ kind, id, raw: a });
   };
   for (const c of captured) {
-    const d = c.json; if (!d || typeof d !== "object") continue;
-    if (c.status && c.status !== 200) continue;
+    const d = c.json; if (!d || typeof d !== "object" || c.status !== 200) continue;
     const arr = Array.isArray(d) ? d : (d.results || d.alerts || d.warnings || d.data || d.items || d.features || []);
     const kind = c.url.includes("shortterm") ? "acp" : c.url.includes("alert") ? "alerta" : "otro";
     if (Array.isArray(arr)) arr.forEach((a) => add(a, kind));
@@ -122,14 +112,14 @@ async function main() {
     generated: new Date().toISOString(),
     count: alerts.length,
     cfOk: captured.some((c) => c.status === 200),
-    tokenFound: !!token, tokenSource, tokenScheme: headerScheme,
-    homeTitle, cfChallenge, seenApi: [...seenApi],
+    ...diag,
     endpoints: [...new Set(captured.map((c) => c.url))],
-    alerts, _raw: captured.slice(0, 12),
+    alerts,
+    _raw: captured.slice(0, 12),
   };
   fs.mkdirSync("docs", { recursive: true });
   fs.writeFileSync(OUT, JSON.stringify(out, null, 1));
-  console.log(`count=${out.count} cfOk=${out.cfOk} token=${out.tokenFound}(${out.tokenSource}) cf=${out.cfChallenge} title="${out.homeTitle}" seenApi=${out.seenApi.length}`);
+  console.log(`count=${out.count} cfOk=${out.cfOk} token=${out.tokenFound}(${out.tokenSource}) scrapfly=${out.scrapflyHttp}/${out.pageStatus} htmlLen=${out.htmlLen}`);
 }
 
 main().catch((e) => {
