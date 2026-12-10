@@ -1,0 +1,41 @@
+name: Fetch SMN alerts
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: smn-fetch
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Instalar dependencias
+        run: npm install
+      - name: Instalar Chromium (Playwright)
+        run: npx playwright install --with-deps chromium
+      - name: Bajar alertas del SMN (navegador headless + xvfb)
+        run: xvfb-run -a node fetch_smn.js
+      - name: Publicar si cambió
+        run: |
+          git config user.name "smn-bot"
+          git config user.email "smn-bot@users.noreply.github.com"
+          git add docs/alerts.json
+          if git diff --cached --quiet; then
+            echo "sin cambios"
+          else
+            git commit -m "update SMN alerts"
+            git push
+          fi
