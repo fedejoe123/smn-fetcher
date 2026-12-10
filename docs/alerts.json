@@ -1,136 +1,27 @@
 {
- "generated": "2026-12-10T14:12:41.280Z",
- "count": 3,
+ "generated": "2026-12-10T14:20:45.431Z",
+ "count": 2,
  "ok": true,
- "scrapflyHttp": 200,
- "pageStatus": 200,
- "success": true,
- "htmlLen": 145488,
- "cfChallenge": false,
- "tokenFound": true,
- "tokenSource": "html",
- "apiHints": [],
- "endpointStatus": {
-  "warning/shortterm/": 200,
-  "warning/alert/": 404,
-  "warning/": 404,
-  "alert/": 404,
-  "warning/area/": 404,
-  "warning/alert/all/": 404
- },
- "alerts": [
+ "scrapfly": [
   {
-   "id": 34916,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS.",
-   "severity": "N",
-   "from": "2026-12-10T09:19:00-03:00",
-   "to": "2026-12-10T11:19:00-03:00",
-   "region": "Sector Norte",
-   "zones": [
-    "SANTIAGO DEL ESTERO: Alberdi - Copo - Pellegrini."
-   ],
-   "provinces": [
-    {
-     "id": 86,
-     "name": "Santiago del Estero"
-    }
-   ],
-   "locationIds": [
-    2572,
-    2573,
-    2574,
-    2575,
-    2576,
-    2596,
-    2597,
-    2598,
-    2599,
-    2619,
-    2620,
-    2621,
-    2622,
-    2623,
-    2624,
-    2625,
-    2626,
-    2627,
-    2637,
-    2638,
-    2640,
-    2641,
-    2642,
-    2643,
-    2644,
-    2645,
-    2646,
-    2647,
-    2648,
-    2649,
-    2650,
-    2651,
-    2653,
-    2654,
-    2655,
-    2656,
-    2664,
-    2677,
-    2678,
-    2679,
-    2680,
-    2681,
-    2682,
-    2683,
-    2684,
-    2685,
-    2686,
-    2693,
-    2694,
-    2695,
-    2696,
-    2697,
-    2698,
-    2699,
-    2700,
-    2701,
-    2702,
-    2703,
-    2704,
-    2705,
-    2706,
-    2707,
-    2708,
-    2709,
-    2710,
-    2711,
-    2712,
-    2713,
-    2714,
-    2731,
-    2732
-   ],
-   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/vU6YlQsD84iZIrc/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/vU6YlQsD84iZIrc/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -64.25,
-    "s": -26.77,
-    "e": -62.94,
-    "n": -26.01
-   }
-  },
+   "render_js": "false",
+   "scrapflyHttp": 200,
+   "pageStatus": 200,
+   "htmlLen": 120929,
+   "cf": false
+  }
+ ],
+ "usedScrapfly": true,
+ "tokenSource": "scrapfly",
+ "hadCachedToken": false,
+ "cachedTokenStatus": 0,
+ "tokenFound": true,
+ "tokenExp": {
+  "exp": 1796915706,
+  "inMin": 54
+ },
+ "acpStatus": 200,
+ "alerts": [
   {
    "id": 34917,
    "source": "acp",
