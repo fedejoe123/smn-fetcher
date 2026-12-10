@@ -1,8 +1,10 @@
 name: Fetch SMN alerts
 
 on:
-  schedule:
-    - cron: "*/10 * * * *"
+  # Durante la prueba corre SOLO a mano (Run workflow) o al commitear, para no
+  # gastar créditos de Scrapfly. Cuando ande, reactivamos el cron:
+  # schedule:
+  #   - cron: "*/30 * * * *"
   workflow_dispatch:
   push:
     branches: [ main ]
@@ -24,13 +26,9 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Instalar xvfb
-        run: sudo apt-get update && sudo apt-get install -y xvfb
-
-      - name: Instalar dependencias
-        run: npm install
-
-      - name: Bajar alertas del SMN (Chrome real + Cloudflare)
+      - name: Bajar alertas del SMN (vía Scrapfly)
+        env:
+          SCRAPFLY_KEY: ${{ secrets.SCRAPFLY_KEY }}
         run: node fetch_smn.js
 
       - name: Publicar si cambió
