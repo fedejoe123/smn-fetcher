@@ -1,0 +1,12 @@
+{
+  "name": "smn-fetcher-pw",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Baja alertas del SMN desde su API interna (ws1.smn.gob.ar) con un navegador headless, pasando Cloudflare. Corre en GitHub Actions.",
+  "scripts": { "fetch": "node fetch_smn.js" },
+  "dependencies": {
+    "playwright": "1.48.2",
+    "playwright-extra": "4.3.6",
+    "puppeteer-extra-plugin-stealth": "2.11.2"
+  }
+}
