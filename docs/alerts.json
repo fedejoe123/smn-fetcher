@@ -1,66 +1,10 @@
 {
- "generated": "2026-12-10T20:48:38.555Z",
+ "generated": "2026-12-10T20:56:47.037Z",
  "count": 5,
  "ok": true,
  "acpStatus": 200,
  "source": "home-flaresolverr",
  "alerts": [
-  {
-   "id": 34921,
-   "source": "acp",
-   "event": "TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-10T15:47:00-03:00",
-   "to": "2026-12-10T17:47:00-03:00",
-   "region": "Sector Norte",
-   "zones": [
-    "FORMOSA: Patino.",
-    "CHACO: Gral Guemes."
-   ],
-   "provinces": [
-    {
-     "id": 34,
-     "name": "Formosa"
-    },
-    {
-     "id": 22,
-     "name": "Chaco"
-    }
-   ],
-   "locationIds": [
-    8155,
-    8158,
-    8159,
-    8163,
-    5486,
-    5487,
-    5488,
-    5500,
-    5510,
-    5511
-   ],
-   "instructions": "1- Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n4- Alejate de zonas inundables y no ingreses en calles anegadas.\n5- Retirá o asegurá objetos que puedan ser arrastrados por el viento.\n6- Cerrá y alejate de puertas y ventanas.\n7-  No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes.\n8- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n9- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n10- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/Af5b42E3l8OeRzs/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/Af5b42E3l8OeRzs/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -60.84,
-    "s": -25.61,
-    "e": -60.13,
-    "n": -24.92
-   }
-  },
   {
    "id": 34922,
    "source": "acp",
@@ -348,6 +292,83 @@
     "s": -25.71,
     "e": -59.12,
     "n": -25.06
+   }
+  },
+  {
+   "id": 34926,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-10T17:47:00-03:00",
+   "to": "2026-12-10T19:47:00-03:00",
+   "region": "Sector Norte",
+   "zones": [
+    "SALTA: Anta - Oran - Rivadavia."
+   ],
+   "provinces": [
+    {
+     "id": 66,
+     "name": "Salta"
+    }
+   ],
+   "locationIds": [
+    405,
+    533,
+    534,
+    535,
+    536,
+    543,
+    544,
+    545,
+    546,
+    550,
+    551,
+    557,
+    558,
+    559,
+    560,
+    561,
+    563,
+    564,
+    568,
+    569,
+    570,
+    571,
+    572,
+    573,
+    574,
+    575,
+    576,
+    577,
+    578,
+    580,
+    788,
+    789,
+    790,
+    791,
+    792,
+    793
+   ],
+   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/b0yCa75xkKDV6uf/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/b0yCa75xkKDV6uf/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -64.15,
+    "s": -24.58,
+    "e": -62.87,
+    "n": -23.9
    }
   }
  ]
