@@ -1,142 +1,10 @@
 {
- "generated": "2026-12-10T21:26:37.517Z",
- "count": 4,
+ "generated": "2026-12-10T21:41:37.487Z",
+ "count": 3,
  "ok": true,
  "acpStatus": 200,
  "source": "home-flaresolverr",
  "alerts": [
-  {
-   "id": 34924,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-10T17:32:00-03:00",
-   "to": "2026-12-10T18:32:00-03:00",
-   "region": "Sector Norte",
-   "zones": [
-    "FORMOSA: Patino - Pirane."
-   ],
-   "provinces": [
-    {
-     "id": 34,
-     "name": "Formosa"
-    }
-   ],
-   "locationIds": [
-    8165,
-    8166,
-    8171,
-    8172,
-    8173,
-    8174,
-    8175,
-    8176,
-    8177,
-    8178,
-    8179,
-    8180,
-    8181,
-    8185,
-    8186,
-    8187,
-    8188,
-    8191,
-    8192,
-    8197,
-    8198,
-    8200,
-    8201,
-    8202,
-    8209
-   ],
-   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/h8f6OY7XkANqwtH/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/h8f6OY7XkANqwtH/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -60.12,
-    "s": -25.7,
-    "e": -59.12,
-    "n": -25.06
-   }
-  },
-  {
-   "id": 34925,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-10T17:36:00-03:00",
-   "to": "2026-12-10T18:36:00-03:00",
-   "region": "Sector Norte",
-   "zones": [
-    "FORMOSA: Patino - Pirane."
-   ],
-   "provinces": [
-    {
-     "id": 34,
-     "name": "Formosa"
-    }
-   ],
-   "locationIds": [
-    8165,
-    8166,
-    8171,
-    8172,
-    8173,
-    8174,
-    8175,
-    8176,
-    8177,
-    8178,
-    8179,
-    8180,
-    8181,
-    8185,
-    8186,
-    8187,
-    8188,
-    8191,
-    8192,
-    8197,
-    8198,
-    8200,
-    8201,
-    8202,
-    8209
-   ],
-   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/Nys394Hd1ZmfkL6/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/Nys394Hd1ZmfkL6/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -60.12,
-    "s": -25.71,
-    "e": -59.12,
-    "n": -25.06
-   }
-  },
   {
    "id": 34926,
    "source": "acp",
@@ -274,6 +142,64 @@
     "s": -25.58,
     "e": -57.69,
     "n": -24.95
+   }
+  },
+  {
+   "id": 34928,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-10T18:36:00-03:00",
+   "to": "2026-12-10T20:36:00-03:00",
+   "region": "Sector Norte",
+   "zones": [
+    "SALTA: Anta."
+   ],
+   "provinces": [
+    {
+     "id": 66,
+     "name": "Salta"
+    }
+   ],
+   "locationIds": [
+    539,
+    540,
+    541,
+    547,
+    548,
+    549,
+    552,
+    553,
+    554,
+    555,
+    556,
+    565,
+    1204,
+    1213,
+    1214,
+    1215,
+    10699
+   ],
+   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/BwjetA0bRTkoiq6/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/BwjetA0bRTkoiq6/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -64.13,
+    "s": -25.42,
+    "e": -63.25,
+    "n": -24.5
    }
   }
  ]
