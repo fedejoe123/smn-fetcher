@@ -1,42 +1,72 @@
 /* ============================================================================
    fetch_smn.js  ·  Alertas del SMN desde su API interna (ws1.smn.gob.ar)
    ----------------------------------------------------------------------------
-   Scrapfly trae la homepage pasando Cloudflare -> sacamos el token (JWT) del
-   HTML -> consultamos ws1 (sin Cloudflare) con ese token. Normaliza cada alerta
-   a un formato limpio y filtrable por zona. Descubre la ruta de las SAT probando
-   varias candidatas con el mismo token (gratis) y mirando el HTML.
+   El SMN publica un token (JWT) en el HTML de su homepage. Con ese token se
+   consulta ws1 (que NO tiene Cloudflare y es GRATIS). La homepage sí tiene
+   Cloudflare, así que para sacar el token se pasa por Scrapfly (residencial).
 
-   Secret: SCRAPFLY_KEY. Corre en GitHub Actions. Escribe docs/alerts.json.
-   Costo Scrapfly: 1 llamada por corrida (solo la homepage). Las consultas a ws1
-   son gratis (no tienen Cloudflare).
+   AHORRO DE CRÉDITOS — caché de token:
+     1) Si hay token guardado (docs/token.txt), se prueba ws1 directo (gratis).
+     2) Solo si ese token venció (401/403) se llama a Scrapfly para renovarlo,
+        primero sin render_js (barato) y, si no aparece, con render_js (caro).
+   Así la mayoría de las corridas NO gastan Scrapfly: consultan ws1 con el token
+   cacheado. Solo se gasta un puñado de créditos cuando el JWT vence.
+
+   Secret: SCRAPFLY_KEY. Corre en GitHub Actions. Escribe docs/alerts.json y,
+   cuando renueva, docs/token.txt.
    ============================================================================ */
 
 const fs = require("node:fs");
 
-const KEY  = process.env.SCRAPFLY_KEY;
-const HOME = "https://www.smn.gob.ar/";
-const OUT  = "docs/alerts.json";
-const JWT_RE = /eyJ[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]{8,}/;
-
-// Endpoints a consultar en ws1 (con el token). shortterm = ACP (confirmado).
-// Para las SAT probamos varias rutas candidatas: la que dé 200 con array queda.
-const ENDPOINTS = [
-  { path: "warning/shortterm/", kind: "acp" },
-  { path: "warning/alert/",     kind: "sat" },
-  { path: "warning/",           kind: "sat" },
-  { path: "alert/",             kind: "sat" },
-  { path: "warning/area/",      kind: "sat" },
-  { path: "warning/alert/all/", kind: "sat" },
-];
+const KEY        = process.env.SCRAPFLY_KEY;
+const HOME       = "https://www.smn.gob.ar/";
+const OUT        = "docs/alerts.json";
+const TOKEN_FILE = "docs/token.txt";
+const JWT_RE     = /eyJ[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]{8,}/;
 
 async function scrapfly(url, extra = {}) {
-  const p = new URLSearchParams(Object.assign({
-    key: KEY, url, asp: "true", render_js: "true", rendering_wait: "9000",
-  }, extra));
+  const p = new URLSearchParams(Object.assign({ key: KEY, url, asp: "true" }, extra));
   const r = await fetch("https://api.scrapfly.io/scrape?" + p.toString(),
                         { headers: { accept: "application/json" } });
   let j = null; try { j = await r.json(); } catch (_) {}
   return { http: r.status, j };
+}
+
+// Consulta ws1 con el token (JWT). Gratis, sin Cloudflare.
+async function ws1(path, token) {
+  const r = await fetch("https://ws1.smn.gob.ar/v1/" + path, {
+    headers: { accept: "application/json", authorization: "JWT " + token },
+  });
+  let body = null;
+  try { body = await r.json(); } catch (_) {}
+  return { status: r.status, body };
+}
+
+// exp del JWT (para saber cuánto dura y afinar la frecuencia del cron).
+function jwtExp(t) {
+  try {
+    const seg = t.split(".")[1].replace(/-/g, "+").replace(/_/g, "/");
+    const p = JSON.parse(Buffer.from(seg, "base64").toString("utf8"));
+    if (p && p.exp) return { exp: p.exp, inMin: Math.round((p.exp * 1000 - Date.now()) / 60000) };
+  } catch (_) {}
+  return null;
+}
+
+// Renueva el token vía Scrapfly: barato primero (sin JS), caro si hace falta.
+async function refreshToken(diag) {
+  for (const js of ["false", "true"]) {
+    const extra = js === "true" ? { render_js: "true", rendering_wait: "9000" } : {};
+    const { http, j } = await scrapfly(HOME, extra);
+    const res = (j && j.result) ? j.result : {};
+    const html = res.content || "";
+    diag.scrapfly.push({
+      render_js: js, scrapflyHttp: http, pageStatus: res.status_code, htmlLen: html.length,
+      cf: /un momento|just a moment|checking your browser/i.test(html),
+    });
+    const m = html.match(JWT_RE);
+    if (m) return m[0];
+  }
+  return null;
 }
 
 function bbox(g) {
@@ -51,92 +81,69 @@ function bbox(g) {
 
 // Normaliza una alerta cruda del SMN a algo limpio y filtrable por zona.
 function norm(a, kind) {
-  const provinces = (a.provinces || []).map((p) => ({ id: p.id, name: p.name }));
-  const locationIds = [].concat(...(a.provinces || []).map((p) => p.locations || []));
   return {
     id: a.id,
-    source: kind,                          // "acp" (corto plazo) | "sat" (alerta)
+    source: kind,                          // "acp" (aviso a corto plazo)
     event: (a.title || "").trim(),
     severity: a.severity || "",
     from: a.date || a.onset || null,
     to: a.end_date || a.expires || null,
     region: a.region || "",
-    zones: a.zones || [],                  // ["PROVINCIA: deptos..."]
-    provinces,                             // para filtrar por provincia
-    locationIds,                           // para filtrar por localidad (preciso)
+    zones: a.zones || [],                  // ["PROVINCIA: deptos..."]  -> filtro por zona
+    provinces: (a.provinces || []).map((p) => ({ id: p.id, name: p.name })),
+    locationIds: [].concat(...(a.provinces || []).map((p) => p.locations || [])),
     instructions: a.instructions || "",
     images: (a.images || []).filter((i) => i && i.url).map((i) => ({ title: i.title, url: i.url })),
-    bbox: bbox(a.geometry),                // caja envolvente (sin el polígono completo)
+    bbox: bbox(a.geometry),
   };
 }
 
 async function main() {
   if (!KEY) throw new Error("Falta el secret SCRAPFLY_KEY en el repo.");
 
-  // 1) Homepage vía Scrapfly -> token
-  const home = await scrapfly(HOME);
-  const res = (home.j && home.j.result) ? home.j.result : {};
-  const html = res.content || "";
-  const diag = {
-    scrapflyHttp: home.http, pageStatus: res.status_code, success: res.success,
-    htmlLen: html.length,
-    cfChallenge: /un momento|just a moment|checking your browser|cf-challenge/i.test(html),
-  };
-  if (!html) diag.scrapflyResp = JSON.stringify(home.j).slice(0, 400);
+  const diag = { scrapfly: [], usedScrapfly: false, tokenSource: null };
 
-  let token = null, tokenSource = null;
-  const mt = html.match(JWT_RE);
-  if (mt) { token = mt[0]; tokenSource = "html"; }
-  diag.tokenFound = !!token; diag.tokenSource = tokenSource;
+  // 1) token cacheado -> probar ws1 gratis
+  let token = null;
+  try { if (fs.existsSync(TOKEN_FILE)) token = fs.readFileSync(TOKEN_FILE, "utf8").trim() || null; } catch (_) {}
+  diag.hadCachedToken = !!token;
 
-  // Pistas de endpoints que menciona el HTML (para descubrir rutas)
-  diag.apiHints = [...new Set((html.match(/\/v1\/[A-Za-z0-9/_-]+/g) || []))].slice(0, 30);
+  let acp = token ? await ws1("warning/shortterm/", token) : { status: 0 };
 
-  // 2) Consultar ws1 con el token (gratis, sin Cloudflare)
-  const captured = [];
-  const endpointStatus = {};
-  const getJson = async (path, scheme) => {
-    const headers = { accept: "application/json" };
-    if (token && scheme) headers.authorization = scheme + " " + token;
-    const r = await fetch("https://ws1.smn.gob.ar/v1/" + path, { headers });
-    let body = null;
-    try { body = await r.json(); } catch (_) { try { body = { _text: (await r.text()).slice(0, 160) }; } catch (e) {} }
-    return { status: r.status, body };
-  };
-  for (const ep of ENDPOINTS) {
-    if (!token) break;
-    let got = null;
-    for (const sch of ["JWT", "Bearer"]) {
-      try { got = await getJson(ep.path, sch); } catch (e) { got = { status: 0, body: { _error: String(e).slice(0, 120) } }; }
-      if (got.status === 200) break;
+  // 2) si el token venció (o no había), renovar con Scrapfly y reintentar
+  if (acp.status !== 200) {
+    diag.cachedTokenStatus = acp.status;
+    const fresh = await refreshToken(diag);
+    diag.usedScrapfly = true;
+    if (fresh) {
+      token = fresh; diag.tokenSource = "scrapfly";
+      try { fs.mkdirSync("docs", { recursive: true }); fs.writeFileSync(TOKEN_FILE, token); } catch (_) {}
+      acp = await ws1("warning/shortterm/", token);
     }
-    endpointStatus[ep.path] = got ? got.status : "err";
-    if (got && got.status === 200 && Array.isArray(got.body)) {
-      captured.push({ path: ep.path, kind: ep.kind, arr: got.body });
-    }
+  } else {
+    diag.tokenSource = "cache";
   }
-  diag.endpointStatus = endpointStatus;
 
-  // 3) Normalizar + dedup por (source,id)
-  const seen = new Set(); const alerts = [];
-  for (const c of captured) {
-    for (const a of c.arr) {
-      const key = c.kind + ":" + (a.id != null ? a.id : JSON.stringify(a).slice(0, 60));
-      if (seen.has(key)) continue; seen.add(key);
-      alerts.push(norm(a, c.kind));
-    }
+  diag.tokenFound = !!token;
+  diag.tokenExp = token ? jwtExp(token) : null;
+  diag.acpStatus = acp.status;
+
+  // 3) normalizar
+  const alerts = [];
+  if (acp.status === 200 && Array.isArray(acp.body)) {
+    for (const a of acp.body) alerts.push(norm(a, "acp"));
   }
 
   const out = {
     generated: new Date().toISOString(),
     count: alerts.length,
-    ok: alerts.length > 0,
+    ok: acp.status === 200,
     ...diag,
     alerts,
   };
   fs.mkdirSync("docs", { recursive: true });
   fs.writeFileSync(OUT, JSON.stringify(out, null, 1));
-  console.log(`count=${out.count} token=${out.tokenFound} scrapfly=${out.scrapflyHttp}/${out.pageStatus} endpoints=${JSON.stringify(endpointStatus)}`);
+  console.log(`count=${out.count} acp=${acp.status} tokenSource=${diag.tokenSource} scrapfly=${diag.usedScrapfly} exp=${diag.tokenExp ? diag.tokenExp.inMin + "min" : "?"}`);
 }
 
 main().catch((e) => {
