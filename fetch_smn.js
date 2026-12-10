@@ -36,7 +36,9 @@ async function main() {
            "--disable-blink-features=AutomationControlled"],
   });
   const ctx = await browser.newContext({ userAgent: UA, locale: "es-AR",
-    viewport: { width: 1366, height: 900 } });
+    timezoneId: "America/Argentina/Buenos_Aires",
+    viewport: { width: 1366, height: 900 },
+    extraHTTPHeaders: { "accept-language": "es-AR,es;q=0.9,en;q=0.8" } });
   const page = await ctx.newPage();
 
   page.on("request", (req) => {
@@ -54,12 +56,17 @@ async function main() {
     } catch (_) {}
   });
 
-  // 1) Homepage (pasa Cloudflare y dispara las llamadas con token)
+  // 1) Homepage: esperar a que Cloudflare resuelva el challenge "Un momento…"
   let homeTitle = "", cfChallenge = false, pageToken = null, lsToken = null;
-  try {
-    await page.goto(HOME, { waitUntil: "networkidle", timeout: 90000 });
-  } catch (_) {}
-  await page.waitForTimeout(9000);
+  const stillChallenge = (t) => !t || /momento|moment|just a|checking/i.test(t);
+  try { await page.goto(HOME, { waitUntil: "domcontentloaded", timeout: 90000 }); } catch (_) {}
+  for (let i = 0; i < 16; i++) {                 // hasta ~50 s, con un reload al medio
+    let t = ""; try { t = await page.title(); } catch (_) {}
+    if (!stillChallenge(t)) break;
+    if (i === 7) { try { await page.reload({ waitUntil: "domcontentloaded", timeout: 60000 }); } catch (_) {} }
+    await page.waitForTimeout(3000);
+  }
+  await page.waitForTimeout(6000);              // margen para que dispare las llamadas con token
   try { homeTitle = await page.title(); } catch (_) {}
   try {
     const html = await page.content();
