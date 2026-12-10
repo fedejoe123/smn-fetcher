@@ -1,10 +1,7 @@
 {
-  "name": "smn-fetcher-pw",
+  "name": "smn-fetcher-scrapfly",
   "private": true,
-  "version": "2.0.0",
-  "description": "Baja alertas del SMN desde su API interna (ws1.smn.gob.ar) con puppeteer-real-browser, pasando Cloudflare. Corre en GitHub Actions.",
-  "scripts": { "fetch": "node fetch_smn.js" },
-  "dependencies": {
-    "puppeteer-real-browser": "^1.3.0"
-  }
+  "version": "3.0.0",
+  "description": "Baja alertas del SMN desde su API interna (ws1.smn.gob.ar) usando Scrapfly para pasar Cloudflare. Corre en GitHub Actions. Sin dependencias (fetch nativo de Node 20).",
+  "scripts": { "fetch": "node fetch_smn.js" }
 }
