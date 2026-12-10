@@ -1,7 +1,13 @@
 {
- "generated": "2026-12-10T11:27:18.058Z",
+ "generated": "2026-12-10T11:48:30.508Z",
  "count": 0,
  "cfOk": false,
+ "tokenFound": false,
+ "tokenSource": null,
+ "tokenScheme": null,
+ "homeTitle": "Un momento…",
+ "cfChallenge": true,
+ "seenApi": [],
  "endpoints": [
   "v1/warning/shortterm/",
   "v1/warning/alert/"
@@ -10,14 +16,26 @@
  "_raw": [
   {
    "url": "v1/warning/shortterm/",
+   "status": 401,
+   "scheme": null,
    "json": {
-    "_httpStatus": 401
+    "timestamp": "2026-12-10T11:48:29.434+0000",
+    "status": 401,
+    "error": "Unauthorized",
+    "message": "Unauthorized",
+    "path": "/v1/warning/shortterm/"
    }
   },
   {
    "url": "v1/warning/alert/",
+   "status": 401,
+   "scheme": null,
    "json": {
-    "_httpStatus": 401
+    "timestamp": "2026-12-10T11:48:30.187+0000",
+    "status": 401,
+    "error": "Unauthorized",
+    "message": "Unauthorized",
+    "path": "/v1/warning/alert/"
    }
   }
  ]
