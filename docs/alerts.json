@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T19:41:38.050Z",
+ "generated": "2026-12-11T19:56:49.673Z",
  "count": 3,
  "ok": true,
  "acpStatus": 200,
@@ -58,21 +58,21 @@
    }
   },
   {
-   "id": 34942,
+   "id": 34945,
    "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO.",
    "severity": "N",
-   "from": "2026-12-11T14:52:00-03:00",
-   "to": "2026-12-11T16:52:00-03:00",
+   "from": "2026-12-11T16:42:00-03:00",
+   "to": "2026-12-11T17:42:00-03:00",
    "region": "Sector Norte",
    "zones": [
-    "CHACO: Mayor L. J. Fontana - Tapenaga.",
-    "SANTA FE: 9 de Julio - Gral Obligado - Vera."
+    "CHACO: San Fernando.",
+    "CORRIENTES: Empedrado."
    ],
    "provinces": [
     {
-     "id": 82,
-     "name": "Santa Fe"
+     "id": 18,
+     "name": "Corrientes"
     },
     {
      "id": 22,
@@ -80,26 +80,26 @@
     }
    ],
    "locationIds": [
-    1873,
-    1874,
-    1895,
-    1896,
-    1897,
-    1898,
-    1899,
-    1900,
+    7223,
+    7224,
+    7225,
+    7226,
+    5590,
     5591,
-    5641
+    5641,
+    5650,
+    5652,
+    5664
    ],
-   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
    "images": [
     {
      "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/KseGvxnXdtqf6Lz/avi_gral.gif"
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/TE7ytG5b2sj0xYF/avi_gral.gif"
     },
     {
      "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/KseGvxnXdtqf6Lz/aviso.gif"
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/TE7ytG5b2sj0xYF/aviso.gif"
     },
     {
      "title": "topes_nubosos",
@@ -107,10 +107,10 @@
     }
    ],
    "bbox": {
-    "w": -60.8,
-    "s": -28.55,
-    "e": -59.43,
-    "n": -27.72
+    "w": -60.21,
+    "s": -27.98,
+    "e": -58.73,
+    "n": -27.65
    }
   },
   {
