@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-11T01:41:37.547Z",
- "count": 2,
+ "generated": "2026-12-11T01:56:49.983Z",
+ "count": 3,
  "ok": true,
  "acpStatus": 200,
  "source": "home-flaresolverr",
@@ -690,6 +690,105 @@
     "s": -28.52,
     "e": -62.73,
     "n": -27
+   }
+  },
+  {
+   "id": 34937,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-10T22:39:00-03:00",
+   "to": "2026-12-11T00:39:00-03:00",
+   "region": "Sector Norte",
+   "zones": [
+    "SANTIAGO DEL ESTERO: Pellegrini."
+   ],
+   "provinces": [
+    {
+     "id": 86,
+     "name": "Santiago del Estero"
+    }
+   ],
+   "locationIds": [
+    2537,
+    2538,
+    2541,
+    2543,
+    2544,
+    2545,
+    2546,
+    2547,
+    2548,
+    2549,
+    2557,
+    2558,
+    2559,
+    2560,
+    2561,
+    2562,
+    2563,
+    2564,
+    2566,
+    2571,
+    2572,
+    2573,
+    2574,
+    2575,
+    2576,
+    2577,
+    2578,
+    2579,
+    2580,
+    2581,
+    2582,
+    2583,
+    2584,
+    2585,
+    2586,
+    2587,
+    2588,
+    2589,
+    2590,
+    2591,
+    2596,
+    2597,
+    2598,
+    2599,
+    2600,
+    2601,
+    2602,
+    2603,
+    2613,
+    2614,
+    2615,
+    2617,
+    2618,
+    2619,
+    2620,
+    2621,
+    2624,
+    2626
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/fqlIpHEFNAsnJrm/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/fqlIpHEFNAsnJrm/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -64.43,
+    "s": -26.69,
+    "e": -63.84,
+    "n": -25.78
    }
   }
  ]
