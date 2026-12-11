@@ -1,65 +1,8 @@
 {
- "generated": "2026-12-11T20:41:37.891Z",
- "count": 1,
+ "generated": "2026-12-11T20:56:48.653Z",
+ "count": 0,
  "ok": true,
  "acpStatus": 200,
  "source": "home-flaresolverr",
- "alerts": [
-  {
-   "id": 34945,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-11T16:42:00-03:00",
-   "to": "2026-12-11T17:42:00-03:00",
-   "region": "Sector Norte",
-   "zones": [
-    "CHACO: San Fernando.",
-    "CORRIENTES: Empedrado."
-   ],
-   "provinces": [
-    {
-     "id": 18,
-     "name": "Corrientes"
-    },
-    {
-     "id": 22,
-     "name": "Chaco"
-    }
-   ],
-   "locationIds": [
-    7223,
-    7224,
-    7225,
-    7226,
-    5590,
-    5591,
-    5641,
-    5650,
-    5652,
-    5664
-   ],
-   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/TE7ytG5b2sj0xYF/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/TE7ytG5b2sj0xYF/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -60.21,
-    "s": -27.98,
-    "e": -58.73,
-    "n": -27.65
-   }
-  }
- ]
+ "alerts": []
 }
