@@ -1,41 +1,32 @@
 {
- "generated": "2026-12-11T16:41:37.803Z",
+ "generated": "2026-12-11T16:56:53.064Z",
  "count": 1,
  "ok": true,
  "acpStatus": 200,
  "source": "home-flaresolverr",
  "alerts": [
   {
-   "id": 34940,
+   "id": 34941,
    "source": "acp",
    "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
    "severity": "N",
-   "from": "2026-12-11T12:55:00-03:00",
-   "to": "2026-12-11T13:55:00-03:00",
+   "from": "2026-12-11T13:54:00-03:00",
+   "to": "2026-12-11T14:54:00-03:00",
    "region": "Sector Norte",
    "zones": [
     "SANTA FE: 9 de Julio - Vera."
    ],
-   "provinces": [
-    {
-     "id": 82,
-     "name": "Santa Fe"
-    }
-   ],
-   "locationIds": [
-    1932,
-    1955,
-    1958
-   ],
+   "provinces": [],
+   "locationIds": [],
    "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
    "images": [
     {
      "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/ZAGVgfScCe4TINM/avi_gral.gif"
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/5UY9c7SJazsEfDF/avi_gral.gif"
     },
     {
      "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/ZAGVgfScCe4TINM/aviso.gif"
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/5UY9c7SJazsEfDF/aviso.gif"
     },
     {
      "title": "topes_nubosos",
@@ -43,10 +34,10 @@
     }
    ],
    "bbox": {
-    "w": -61.72,
-    "s": -29.02,
-    "e": -60.48,
-    "n": -28.1
+    "w": -61.09,
+    "s": -28.57,
+    "e": -60.1,
+    "n": -28.02
    }
   }
  ]
