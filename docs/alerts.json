@@ -1,54 +1,8 @@
 {
- "generated": "2026-12-11T22:56:48.389Z",
- "count": 1,
+ "generated": "2026-12-11T23:11:37.921Z",
+ "count": 0,
  "ok": true,
  "acpStatus": 200,
  "source": "home-flaresolverr",
- "alerts": [
-  {
-   "id": 34947,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS.",
-   "severity": "N",
-   "from": "2026-12-11T19:04:00-03:00",
-   "to": "2026-12-11T20:04:00-03:00",
-   "region": "Sector Centro",
-   "zones": [
-    "BUENOS AIRES: Gral Alvarado - Loberia."
-   ],
-   "provinces": [
-    {
-     "id": 6,
-     "name": "Buenos Aires"
-    }
-   ],
-   "locationIds": [
-    4467,
-    4468,
-    4469,
-    4496
-   ],
-   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/W7NlO1ygo4UCedB/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/W7NlO1ygo4UCedB/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -58.7,
-    "s": -38.53,
-    "e": -57.91,
-    "n": -38.13
-   }
-  }
- ]
+ "alerts": []
 }
