@@ -1,81 +1,10 @@
 {
- "generated": "2026-12-11T00:41:37.924Z",
- "count": 3,
+ "generated": "2026-12-11T00:56:56.300Z",
+ "count": 2,
  "ok": true,
  "acpStatus": 200,
  "source": "home-flaresolverr",
  "alerts": [
-  {
-   "id": 34932,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-10T19:47:00-03:00",
-   "to": "2026-12-10T21:47:00-03:00",
-   "region": "Sector Norte",
-   "zones": [
-    "FORMOSA: Pilagas - Pilcomayo."
-   ],
-   "provinces": [
-    {
-     "id": 34,
-     "name": "Formosa"
-    }
-   ],
-   "locationIds": [
-    8148,
-    8149,
-    8150,
-    8151,
-    8152,
-    8153,
-    8154,
-    8216,
-    8217,
-    8221,
-    8224,
-    8226,
-    8227,
-    8229,
-    8230,
-    8231,
-    8232,
-    8235,
-    8236,
-    8237,
-    8238,
-    8239,
-    8240,
-    8241,
-    8244,
-    8245,
-    8247,
-    8248,
-    8249,
-    10896
-   ],
-   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/d54xYkchfZRVmWC/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/d54xYkchfZRVmWC/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -58.85,
-    "s": -25.75,
-    "e": -57.51,
-    "n": -24.77
-   }
-  },
   {
    "id": 34933,
    "source": "acp",
