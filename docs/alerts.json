@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-11T00:26:38.050Z",
- "count": 2,
+ "generated": "2026-12-11T00:41:37.924Z",
+ "count": 3,
  "ok": true,
  "acpStatus": 200,
  "source": "home-flaresolverr",
@@ -335,6 +335,83 @@
     "s": -24.24,
     "e": -62.39,
     "n": -22.22
+   }
+  },
+  {
+   "id": 34934,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-10T21:35:00-03:00",
+   "to": "2026-12-10T22:35:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "MENDOZA: La Paz - Lavalle.",
+    "SAN LUIS: Belgrano - Juan M. de Pueyrredon."
+   ],
+   "provinces": [
+    {
+     "id": 50,
+     "name": "Mendoza"
+    },
+    {
+     "id": 74,
+     "name": "San Luis"
+    }
+   ],
+   "locationIds": [
+    9423,
+    9424,
+    9425,
+    9426,
+    9427,
+    9431,
+    1518,
+    1523,
+    1524,
+    1525,
+    1526,
+    1527,
+    1528,
+    1529,
+    1530,
+    1531,
+    1540,
+    1689,
+    1690,
+    1691,
+    1701,
+    1702,
+    1714,
+    1715,
+    1720,
+    1721,
+    1722,
+    1725,
+    1738,
+    1739,
+    10898
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrastrados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes.\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n6- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n7- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/zXcxl0FoBOu32v9/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/zXcxl0FoBOu32v9/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -67.64,
+    "s": -33.75,
+    "e": -66.37,
+    "n": -32.53
    }
   }
  ]
