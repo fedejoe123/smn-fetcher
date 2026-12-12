@@ -1,76 +1,10 @@
 {
- "generated": "2026-12-12T13:56:52.321Z",
+ "generated": "2026-12-12T14:11:38.284Z",
  "count": 2,
  "ok": true,
  "acpStatus": 200,
  "source": "home-flaresolverr",
  "alerts": [
-  {
-   "id": 34951,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-12T08:58:00-03:00",
-   "to": "2026-12-12T10:58:00-03:00",
-   "region": "Sector Centro",
-   "zones": [
-    "CORDOBA: Gral Roca.",
-    "LA PAMPA: Chapaleufu - Realico."
-   ],
-   "provinces": [
-    {
-     "id": 42,
-     "name": "La Pampa"
-    },
-    {
-     "id": 14,
-     "name": "Córdoba"
-    }
-   ],
-   "locationIds": [
-    8779,
-    8780,
-    8782,
-    8791,
-    8792,
-    8793,
-    8794,
-    8795,
-    8796,
-    8805,
-    8806,
-    8807,
-    8808,
-    7070,
-    7071,
-    7072,
-    7083,
-    7084,
-    7085,
-    7095
-   ],
-   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/ZgOpJF1sXjxS8Rb/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/ZgOpJF1sXjxS8Rb/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -64.48,
-    "s": -35.44,
-    "e": -63.4,
-    "n": -34.59
-   }
-  },
   {
    "id": 34954,
    "source": "acp",
@@ -122,6 +56,173 @@
     "s": -36.31,
     "e": -66.13,
     "n": -34.85
+   }
+  },
+  {
+   "id": 34955,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-12T10:57:00-03:00",
+   "to": "2026-12-12T12:57:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "CORDOBA: Colon - Cordoba - Rio Primero - Rio Segundo - San Justo - Santa Maria."
+   ],
+   "provinces": [
+    {
+     "id": 14,
+     "name": "Córdoba"
+    }
+   ],
+   "locationIds": [
+    6371,
+    6376,
+    6378,
+    6399,
+    6400,
+    6401,
+    6402,
+    6403,
+    6404,
+    6405,
+    6406,
+    6407,
+    6408,
+    6409,
+    6410,
+    6411,
+    6412,
+    6413,
+    6418,
+    6419,
+    6420,
+    6421,
+    6422,
+    6423,
+    6424,
+    6425,
+    6426,
+    6427,
+    6436,
+    6437,
+    6438,
+    6439,
+    6440,
+    6441,
+    6442,
+    6443,
+    6444,
+    6445,
+    6446,
+    6451,
+    6452,
+    6453,
+    6454,
+    6455,
+    6456,
+    6457,
+    6458,
+    6459,
+    6460,
+    6461,
+    6470,
+    6471,
+    6472,
+    6473,
+    6477,
+    6478,
+    6479,
+    6481,
+    6482,
+    6483,
+    6484,
+    6485,
+    6486,
+    6492,
+    6493,
+    6494,
+    6495,
+    6496,
+    6499,
+    6500,
+    6501,
+    6502,
+    6503,
+    6504,
+    6505,
+    6508,
+    6509,
+    6512,
+    6513,
+    6514,
+    6515,
+    6516,
+    6517,
+    6519,
+    6521,
+    6522,
+    6523,
+    6525,
+    6526,
+    6527,
+    6528,
+    6530,
+    6532,
+    6533,
+    6534,
+    6535,
+    6536,
+    6537,
+    6539,
+    6540,
+    6542,
+    6543,
+    6544,
+    6545,
+    6546,
+    6547,
+    6549,
+    6550,
+    6551,
+    6552,
+    6553,
+    6555,
+    6556,
+    6557,
+    6558,
+    6567,
+    6569,
+    7147,
+    7148,
+    7149,
+    10762,
+    10765,
+    10775,
+    10780,
+    10823,
+    10824
+   ],
+   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/jwhpfoabHr2Begk/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/jwhpfoabHr2Begk/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -64.44,
+    "s": -32,
+    "e": -62.17,
+    "n": -31.08
    }
   }
  ]
