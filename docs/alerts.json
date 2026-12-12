@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-12T17:56:48.961Z",
- "count": 3,
+ "generated": "2026-12-12T18:11:38.981Z",
+ "count": 4,
  "ok": true,
  "acpStatus": 200,
  "source": "home-flaresolverr",
@@ -229,6 +229,56 @@
     "s": -39.91,
     "e": -66.27,
     "n": -38.22
+   }
+  },
+  {
+   "id": 34963,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-12T14:55:00-03:00",
+   "to": "2026-12-12T16:55:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "MENDOZA: Rivadavia - San Carlos."
+   ],
+   "provinces": [
+    {
+     "id": 50,
+     "name": "Mendoza"
+    }
+   ],
+   "locationIds": [
+    9511,
+    9519,
+    9534,
+    9535,
+    9536,
+    9537,
+    9538,
+    9564,
+    9565
+   ],
+   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/ODUyb4huC3dZl1Q/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/ODUyb4huC3dZl1Q/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -69.27,
+    "s": -34.32,
+    "e": -68.32,
+    "n": -33.5
    }
   }
  ]
