@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-12T15:41:38.376Z",
- "count": 3,
+ "generated": "2026-12-12T15:56:56.292Z",
+ "count": 4,
  "ok": true,
  "acpStatus": 200,
  "source": "home-flaresolverr",
@@ -226,12 +226,12 @@
    }
   },
   {
-   "id": 34956,
+   "id": 34957,
    "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO.",
    "severity": "N",
-   "from": "2026-12-12T11:49:00-03:00",
-   "to": "2026-12-12T12:49:00-03:00",
+   "from": "2026-12-12T12:47:00-03:00",
+   "to": "2026-12-12T14:47:00-03:00",
    "region": "Sector Centro",
    "zones": [
     "NEUQUEN: Anelo - Confluencia.",
@@ -248,9 +248,8 @@
     }
    ],
    "locationIds": [
-    9894,
+    9813,
     9895,
-    9896,
     9897,
     9898,
     9899,
@@ -260,8 +259,6 @@
     9903,
     9904,
     9905,
-    9986,
-    9987,
     10,
     11,
     12,
@@ -269,22 +266,26 @@
     14,
     15,
     16,
+    17,
     18,
     19,
     20,
     21,
     22,
+    60,
+    63,
+    10702,
     10704
    ],
    "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
    "images": [
     {
      "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/4CK3qxOVbmp8NYQ/avi_gral.gif"
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/pMr5jvJfan9LUV7/avi_gral.gif"
     },
     {
      "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/4CK3qxOVbmp8NYQ/aviso.gif"
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/pMr5jvJfan9LUV7/aviso.gif"
     },
     {
      "title": "topes_nubosos",
@@ -292,10 +293,63 @@
     }
    ],
    "bbox": {
-    "w": -68.81,
-    "s": -39.36,
-    "e": -67.67,
-    "n": -38.37
+    "w": -68.78,
+    "s": -39.79,
+    "e": -67.26,
+    "n": -37.85
+   }
+  },
+  {
+   "id": 34958,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-12T12:54:00-03:00",
+   "to": "2026-12-12T13:54:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "SAN LUIS: Gral Pedernera."
+   ],
+   "provinces": [
+    {
+     "id": 74,
+     "name": "San Luis"
+    }
+   ],
+   "locationIds": [
+    1750,
+    1751,
+    1752,
+    1753,
+    1754,
+    1755,
+    1756,
+    1766,
+    1767,
+    1768,
+    1769,
+    1774
+   ],
+   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/uxA613TSWbCZ8MG/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/uxA613TSWbCZ8MG/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -65.99,
+    "s": -34.54,
+    "e": -65.13,
+    "n": -33.6
    }
   }
  ]
