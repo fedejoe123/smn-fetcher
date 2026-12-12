@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-12T21:56:51.867Z",
- "count": 6,
+ "generated": "2026-12-12T22:11:39.010Z",
+ "count": 7,
  "ok": true,
  "acpStatus": 200,
  "source": "home-flaresolverr",
@@ -475,6 +475,69 @@
     "s": -34.57,
     "e": -65.32,
     "n": -33.78
+   }
+  },
+  {
+   "id": 34978,
+   "source": "acp",
+   "event": "TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-12T19:07:00-03:00",
+   "to": "2026-12-12T20:07:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "SAN LUIS: Cnel Pringles - Gral Pedernera - Juan M. de Pueyrredon."
+   ],
+   "provinces": [
+    {
+     "id": 74,
+     "name": "San Luis"
+    }
+   ],
+   "locationIds": [
+    1696,
+    1719,
+    1741,
+    1742,
+    1743,
+    1744,
+    1745,
+    1746,
+    1747,
+    1748,
+    1749,
+    1755,
+    1756,
+    1757,
+    1758,
+    1759,
+    1760,
+    1761,
+    1762,
+    1765,
+    1770,
+    1771
+   ],
+   "instructions": "1- Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n4- Alejate de zonas inundables y no ingreses en calles anegadas.\n5- Retirá o asegurá objetos que puedan ser arrastrados por el viento.\n6- Cerrá y alejate de puertas y ventanas.\n7-  No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes.\n8- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n9- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n10- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/WQ2EmyrH9SAzUCj/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/WQ2EmyrH9SAzUCj/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -66.16,
+    "s": -33.69,
+    "e": -65.16,
+    "n": -32.99
    }
   }
  ]
