@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-12T20:41:38.690Z",
- "count": 7,
+ "generated": "2026-12-12T20:56:50.938Z",
+ "count": 8,
  "ok": true,
  "acpStatus": 200,
  "source": "home-flaresolverr",
@@ -646,6 +646,50 @@
     "s": -33.68,
     "e": -65.96,
     "n": -32.93
+   }
+  },
+  {
+   "id": 34973,
+   "source": "acp",
+   "event": "TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-12T17:45:00-03:00",
+   "to": "2026-12-12T18:45:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "SANTA FE: San Javier - San Justo."
+   ],
+   "provinces": [
+    {
+     "id": 82,
+     "name": "Santa Fe"
+    }
+   ],
+   "locationIds": [
+    2061,
+    2062,
+    2112
+   ],
+   "instructions": "1- Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n4- Alejate de zonas inundables y no ingreses en calles anegadas.\n5- Retirá o asegurá objetos que puedan ser arrastrados por el viento.\n6- Cerrá y alejate de puertas y ventanas.\n7-  No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes.\n8- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n9- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n10- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/XE4WYQtieozuLBV/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/XE4WYQtieozuLBV/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -60.4,
+    "s": -30.68,
+    "e": -59.7,
+    "n": -30.17
    }
   }
  ]
