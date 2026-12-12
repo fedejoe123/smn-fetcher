@@ -1,63 +1,10 @@
 {
- "generated": "2026-12-12T19:26:38.440Z",
- "count": 6,
+ "generated": "2026-12-12T19:41:39.129Z",
+ "count": 7,
  "ok": true,
  "acpStatus": 200,
  "source": "home-flaresolverr",
  "alerts": [
-  {
-   "id": 34962,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS.",
-   "severity": "N",
-   "from": "2026-12-12T14:40:00-03:00",
-   "to": "2026-12-12T16:40:00-03:00",
-   "region": "Sector Centro",
-   "zones": [
-    "RIO NEGRO: Avellaneda - El Cuy - Gral Roca."
-   ],
-   "provinces": [
-    {
-     "id": 62,
-     "name": "Río Negro"
-    }
-   ],
-   "locationIds": [
-    43,
-    45,
-    46,
-    47,
-    48,
-    49,
-    50,
-    51,
-    52,
-    53,
-    54,
-    55
-   ],
-   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/qdMgFIOZh5uTvbn/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/qdMgFIOZh5uTvbn/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -67.86,
-    "s": -39.91,
-    "e": -66.27,
-    "n": -38.22
-   }
-  },
   {
    "id": 34963,
    "source": "acp",
@@ -528,6 +475,138 @@
     "s": -30.68,
     "e": -60.25,
     "n": -30.16
+   }
+  },
+  {
+   "id": 34968,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-12T16:26:00-03:00",
+   "to": "2026-12-12T18:26:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "MENDOZA: La Paz - Rivadavia - San Carlos - Santa Rosa."
+   ],
+   "provinces": [
+    {
+     "id": 50,
+     "name": "Mendoza"
+    }
+   ],
+   "locationIds": [
+    9425,
+    9426,
+    9428,
+    9429,
+    9430,
+    9478,
+    9484,
+    9485,
+    9487,
+    9488,
+    9489,
+    9490,
+    9491,
+    9492,
+    9493,
+    9494,
+    9495,
+    9496,
+    9497,
+    9498,
+    9501,
+    9502,
+    9503,
+    9504,
+    9505,
+    9506,
+    9507,
+    9508,
+    9510,
+    10732
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/YGyhRLqICnmrfox/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/YGyhRLqICnmrfox/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -68.68,
+    "s": -33.73,
+    "e": -67.1,
+    "n": -33.13
+   }
+  },
+  {
+   "id": 34969,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS.",
+   "severity": "N",
+   "from": "2026-12-12T16:34:00-03:00",
+   "to": "2026-12-12T18:34:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "LA PAMPA: Curaco - Lihuel Calel.",
+    "RIO NEGRO: Avellaneda."
+   ],
+   "provinces": [
+    {
+     "id": 42,
+     "name": "La Pampa"
+    },
+    {
+     "id": 62,
+     "name": "Río Negro"
+    }
+   ],
+   "locationIds": [
+    8905,
+    8906,
+    9,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    37,
+    38,
+    39,
+    57,
+    58,
+    59
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/zlEXxdiFTy0fj51/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/zlEXxdiFTy0fj51/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -66.87,
+    "s": -39.89,
+    "e": -65.27,
+    "n": -37.74
    }
   }
  ]
