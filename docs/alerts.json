@@ -1,41 +1,67 @@
 {
- "generated": "2026-12-12T07:56:48.792Z",
+ "generated": "2026-12-12T08:11:38.626Z",
  "count": 1,
  "ok": true,
  "acpStatus": 200,
  "source": "home-flaresolverr",
  "alerts": [
   {
-   "id": 34948,
+   "id": 34949,
    "source": "acp",
    "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS.",
    "severity": "N",
-   "from": "2026-12-12T04:10:00-03:00",
-   "to": "2026-12-12T05:10:00-03:00",
+   "from": "2026-12-12T04:58:00-03:00",
+   "to": "2026-12-12T05:58:00-03:00",
    "region": "Sector Centro",
    "zones": [
-    "MENDOZA: Gral Alvear - San Rafael.",
-    "LA PAMPA: Chical Co."
+    "NEUQUEN: Anelo - Confluencia.",
+    "RIO NEGRO: El Cuy - Gral Roca."
    ],
    "provinces": [
     {
-     "id": 50,
-     "name": "Mendoza"
+     "id": 58,
+     "name": "Neuquén"
+    },
+    {
+     "id": 62,
+     "name": "Río Negro"
     }
    ],
    "locationIds": [
-    9283,
-    9284
+    9900,
+    9901,
+    9902,
+    9903,
+    9904,
+    9905,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    18,
+    19,
+    20,
+    21,
+    22,
+    43,
+    44,
+    45,
+    60,
+    10702,
+    10704
    ],
    "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
    "images": [
     {
      "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/WMKpL92hV1Yq8dt/avi_gral.gif"
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/wXUZAp7gxhNO4eF/avi_gral.gif"
     },
     {
      "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/WMKpL92hV1Yq8dt/aviso.gif"
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/wXUZAp7gxhNO4eF/aviso.gif"
     },
     {
      "title": "topes_nubosos",
@@ -43,10 +69,10 @@
     }
    ],
    "bbox": {
-    "w": -67.71,
-    "s": -36.57,
-    "e": -66.73,
-    "n": -35.09
+    "w": -68.48,
+    "s": -39.4,
+    "e": -67.26,
+    "n": -38.43
    }
   }
  ]
