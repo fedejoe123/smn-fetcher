@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-12T11:56:48.856Z",
- "count": 1,
+ "generated": "2026-12-12T12:11:38.546Z",
+ "count": 3,
  "ok": true,
  "acpStatus": 200,
  "source": "home-flaresolverr",
@@ -46,6 +46,121 @@
     "s": -35.97,
     "e": -66.54,
     "n": -35.39
+   }
+  },
+  {
+   "id": 34951,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-12T08:58:00-03:00",
+   "to": "2026-12-12T10:58:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "CORDOBA: Gral Roca.",
+    "LA PAMPA: Chapaleufu - Realico."
+   ],
+   "provinces": [
+    {
+     "id": 42,
+     "name": "La Pampa"
+    },
+    {
+     "id": 14,
+     "name": "Córdoba"
+    }
+   ],
+   "locationIds": [
+    8779,
+    8780,
+    8782,
+    8791,
+    8792,
+    8793,
+    8794,
+    8795,
+    8796,
+    8805,
+    8806,
+    8807,
+    8808,
+    7070,
+    7071,
+    7072,
+    7083,
+    7084,
+    7085,
+    7095
+   ],
+   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/ZgOpJF1sXjxS8Rb/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/ZgOpJF1sXjxS8Rb/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -64.48,
+    "s": -35.44,
+    "e": -63.4,
+    "n": -34.59
+   }
+  },
+  {
+   "id": 34952,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-12T09:05:00-03:00",
+   "to": "2026-12-12T10:05:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "MENDOZA: Gral Alvear - San Rafael."
+   ],
+   "provinces": [
+    {
+     "id": 50,
+     "name": "Mendoza"
+    }
+   ],
+   "locationIds": [
+    9542,
+    9557,
+    9558,
+    9559,
+    9560,
+    9561,
+    9562,
+    10730
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrastrados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes.\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n6- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n7- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/xlbH8JAjLXci04q/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/xlbH8JAjLXci04q/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -68.23,
+    "s": -35.17,
+    "e": -67.12,
+    "n": -34.43
    }
   }
  ]
