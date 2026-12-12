@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-12T12:41:38.244Z",
- "count": 2,
+ "generated": "2026-12-12T12:56:50.311Z",
+ "count": 3,
  "ok": true,
  "acpStatus": 200,
  "source": "home-flaresolverr",
@@ -118,6 +118,85 @@
     "s": -35.17,
     "e": -67.12,
     "n": -34.43
+   }
+  },
+  {
+   "id": 34953,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-12T09:43:00-03:00",
+   "to": "2026-12-12T10:43:00-03:00",
+   "region": "Sector Norte",
+   "zones": [
+    "CORDOBA: Colon - Rio Primero."
+   ],
+   "provinces": [
+    {
+     "id": 14,
+     "name": "Córdoba"
+    }
+   ],
+   "locationIds": [
+    6331,
+    6408,
+    6409,
+    6410,
+    6418,
+    6419,
+    6420,
+    6423,
+    6444,
+    6445,
+    6446,
+    6450,
+    6451,
+    6452,
+    6453,
+    6454,
+    6455,
+    6472,
+    6473,
+    6476,
+    6477,
+    6478,
+    6479,
+    6494,
+    6495,
+    6496,
+    6497,
+    6498,
+    6499,
+    6509,
+    6510,
+    6511,
+    6512,
+    6513,
+    6520,
+    6527,
+    10780,
+    10784
+   ],
+   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/xJhcX9ARCFfoi4G/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/xJhcX9ARCFfoi4G/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -64.38,
+    "s": -31.32,
+    "e": -63.02,
+    "n": -30.96
    }
   }
  ]
