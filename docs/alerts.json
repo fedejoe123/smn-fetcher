@@ -1,84 +1,10 @@
 {
- "generated": "2026-12-12T17:41:38.401Z",
+ "generated": "2026-12-12T17:56:48.961Z",
  "count": 3,
  "ok": true,
  "acpStatus": 200,
  "source": "home-flaresolverr",
  "alerts": [
-  {
-   "id": 34957,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-12T12:47:00-03:00",
-   "to": "2026-12-12T14:47:00-03:00",
-   "region": "Sector Centro",
-   "zones": [
-    "NEUQUEN: Anelo - Confluencia.",
-    "RIO NEGRO: El Cuy - Gral Roca."
-   ],
-   "provinces": [
-    {
-     "id": 58,
-     "name": "Neuquén"
-    },
-    {
-     "id": 62,
-     "name": "Río Negro"
-    }
-   ],
-   "locationIds": [
-    9813,
-    9895,
-    9897,
-    9898,
-    9899,
-    9900,
-    9901,
-    9902,
-    9903,
-    9904,
-    9905,
-    10,
-    11,
-    12,
-    13,
-    14,
-    15,
-    16,
-    17,
-    18,
-    19,
-    20,
-    21,
-    22,
-    60,
-    63,
-    10702,
-    10704
-   ],
-   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/pMr5jvJfan9LUV7/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/pMr5jvJfan9LUV7/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -68.78,
-    "s": -39.79,
-    "e": -67.26,
-    "n": -37.85
-   }
-  },
   {
    "id": 34960,
    "source": "acp",
@@ -250,6 +176,59 @@
     "s": -32.23,
     "e": -60.17,
     "n": -31.62
+   }
+  },
+  {
+   "id": 34962,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS.",
+   "severity": "N",
+   "from": "2026-12-12T14:40:00-03:00",
+   "to": "2026-12-12T16:40:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "RIO NEGRO: Avellaneda - El Cuy - Gral Roca."
+   ],
+   "provinces": [
+    {
+     "id": 62,
+     "name": "Río Negro"
+    }
+   ],
+   "locationIds": [
+    43,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/qdMgFIOZh5uTvbn/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/qdMgFIOZh5uTvbn/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -67.86,
+    "s": -39.91,
+    "e": -66.27,
+    "n": -38.22
    }
   }
  ]
