@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-12T18:41:38.740Z",
- "count": 4,
+ "generated": "2026-12-12T18:56:49.321Z",
+ "count": 5,
  "ok": true,
  "acpStatus": 200,
  "source": "home-flaresolverr",
@@ -320,6 +320,54 @@
     "s": -32.28,
     "e": -60.16,
     "n": -31.57
+   }
+  },
+  {
+   "id": 34965,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS.",
+   "severity": "N",
+   "from": "2026-12-12T15:47:00-03:00",
+   "to": "2026-12-12T16:47:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "LA PAMPA: Curaco.",
+    "RIO NEGRO: Gral Roca."
+   ],
+   "provinces": [
+    {
+     "id": 42,
+     "name": "La Pampa"
+    },
+    {
+     "id": 62,
+     "name": "Río Negro"
+    }
+   ],
+   "locationIds": [
+    8904,
+    8
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/iM8oPHyYUZ5GrJD/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/iM8oPHyYUZ5GrJD/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -67.29,
+    "s": -38.54,
+    "e": -66.7,
+    "n": -38
    }
   }
  ]
