@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13T20:26:39.002Z",
- "count": 3,
+ "generated": "2026-12-13T20:41:39.649Z",
+ "count": 5,
  "ok": true,
  "acpStatus": 200,
  "source": "home-flaresolverr",
@@ -320,6 +320,170 @@
     "s": -30.4,
     "e": -57.18,
     "n": -29.2
+   }
+  },
+  {
+   "id": 35013,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS.",
+   "severity": "N",
+   "from": "2026-12-13T17:24:00-03:00",
+   "to": "2026-12-13T19:24:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "CHACO: 12 de Octubre - 2 de Abril - 25 de Mayo - 9 de Julio - Chacabuco - Fray J. Maria de Oro - Gral Belgrano - Mayor L. J. Fontana - O Higgins - Pres de la Plaza - San Fernando - San Lorenzo - Tapenaga.",
+    "SANTA FE: Gral Obligado - Vera.",
+    "CORRIENTES: Bella Vista - Empedrado - Saladas."
+   ],
+   "provinces": [
+    {
+     "id": 18,
+     "name": "Corrientes"
+    },
+    {
+     "id": 82,
+     "name": "Santa Fe"
+    },
+    {
+     "id": 22,
+     "name": "Chaco"
+    }
+   ],
+   "locationIds": [
+    7285,
+    1874,
+    1875,
+    1876,
+    1877,
+    1878,
+    1879,
+    1880,
+    5580,
+    5581,
+    5582,
+    5583,
+    5584,
+    5585,
+    5586,
+    5587,
+    5588,
+    5589,
+    5590,
+    5591,
+    5592,
+    5593,
+    5594,
+    5595,
+    5596,
+    5597,
+    5598,
+    5599,
+    5600,
+    5601,
+    5602,
+    5606,
+    5607,
+    5612,
+    5613,
+    5616,
+    5619,
+    5620,
+    5621,
+    5622,
+    5623,
+    5624,
+    5625,
+    5626,
+    5627,
+    5628,
+    5629,
+    5630,
+    5631,
+    5632,
+    5634,
+    5635,
+    5636,
+    5637,
+    5638,
+    5639,
+    5641,
+    5642,
+    5646,
+    5649,
+    5650,
+    5651,
+    5652,
+    5664
+   ],
+   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/lSRhLFDnyciO1oA/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/lSRhLFDnyciO1oA/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -61.5,
+    "s": -28.31,
+    "e": -58.8,
+    "n": -26.99
+   }
+  },
+  {
+   "id": 35014,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-13T17:28:00-03:00",
+   "to": "2026-12-13T19:28:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "BUENOS AIRES: Mar Chiquita."
+   ],
+   "provinces": [
+    {
+     "id": 6,
+     "name": "Buenos Aires"
+    }
+   ],
+   "locationIds": [
+    4279,
+    4288,
+    4295,
+    4307,
+    4314,
+    4319,
+    10863,
+    10864
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/cJK9utIoA5067pS/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/cJK9utIoA5067pS/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -58.03,
+    "s": -37.81,
+    "e": -57.2,
+    "n": -37.27
    }
   }
  ]
