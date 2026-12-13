@@ -1,103 +1,50 @@
 {
- "generated": "2026-12-13T17:41:39.420Z",
+ "generated": "2026-12-13T17:56:48.861Z",
  "count": 1,
  "ok": true,
  "acpStatus": 200,
  "source": "home-flaresolverr",
  "alerts": [
   {
-   "id": 35006,
+   "id": 35007,
    "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS.",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
    "severity": "N",
-   "from": "2026-12-13T11:46:00-03:00",
-   "to": "2026-12-13T14:46:00-03:00",
+   "from": "2026-12-13T14:54:00-03:00",
+   "to": "2026-12-13T16:54:00-03:00",
    "region": "Sector Centro",
    "zones": [
-    "MISIONES: 25 de Mayo - Cainguas - Guarani - Ldor Gral San Martin - Montecarlo - Obera - San Ignacio - San Pedro."
+    "MENDOZA: Malargue - San Rafael.",
+    "LA PAMPA: Chical Co."
    ],
    "provinces": [
     {
-     "id": 54,
-     "name": "Misiones"
+     "id": 50,
+     "name": "Mendoza"
+    },
+    {
+     "id": 42,
+     "name": "La Pampa"
     }
    ],
    "locationIds": [
-    9590,
-    9594,
-    9595,
-    9603,
-    9604,
-    9606,
-    9637,
-    9638,
-    9639,
-    9640,
-    9641,
-    9665,
-    9666,
-    9667,
-    9668,
-    9682,
-    9683,
-    9684,
-    9685,
-    9686,
-    9687,
-    9688,
-    9689,
-    9690,
-    9691,
-    9699,
-    9700,
-    9701,
-    9702,
-    9703,
-    9704,
-    9705,
-    9706,
-    9707,
-    9708,
-    9710,
-    9711,
-    9713,
-    9714,
-    9724,
-    9728,
-    9730,
-    9731,
-    9736,
-    9737,
-    9738,
-    9739,
-    9744,
-    9747,
-    9750,
-    9755,
-    9757,
-    9758,
-    9762,
-    9766,
-    9767,
-    9768,
-    9769,
-    10716,
-    10717,
-    10719,
-    10722,
-    10724,
-    10725,
-    10727
+    9307,
+    9308,
+    9317,
+    9318,
+    9322,
+    8813,
+    8814
    ],
    "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
    "images": [
     {
      "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/eub9c5dvg7RPQWj/avi_gral.gif"
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/fvdpSq3BzQKisIA/avi_gral.gif"
     },
     {
      "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/eub9c5dvg7RPQWj/aviso.gif"
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/fvdpSq3BzQKisIA/aviso.gif"
     },
     {
      "title": "topes_nubosos",
@@ -105,10 +52,10 @@
     }
    ],
    "bbox": {
-    "w": -55.63,
-    "s": -27.58,
-    "e": -53.4,
-    "n": -26.34
+    "w": -68.7,
+    "s": -36.48,
+    "e": -67.18,
+    "n": -35.61
    }
   }
  ]
