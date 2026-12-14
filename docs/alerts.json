@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T21:41:39.803Z",
+ "generated": "2026-12-14T21:56:49.957Z",
  "count": 3,
  "ok": true,
  "acpStatus": 200,
@@ -103,60 +103,6 @@
    }
   },
   {
-   "id": 35064,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-14T16:42:00-03:00",
-   "to": "2026-12-14T18:42:00-03:00",
-   "region": "Sector Centro",
-   "zones": [
-    "BUENOS AIRES: Chascomus - Magdalena - Punta Indio.",
-    "RIO DE LA PLATA: Rio de la Plata Exterior - Rio de la Plata Interior."
-   ],
-   "provinces": [
-    {
-     "id": 6,
-     "name": "Buenos Aires"
-    }
-   ],
-   "locationIds": [
-    3815,
-    3816,
-    3821,
-    3822,
-    3825,
-    3826,
-    3828,
-    3829,
-    3830,
-    3831,
-    3832,
-    3833
-   ],
-   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/WuB5ltTC0RKEq3z/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/WuB5ltTC0RKEq3z/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -57.86,
-    "s": -35.72,
-    "e": -57.06,
-    "n": -34.98
-   }
-  },
-  {
    "id": 35065,
    "source": "acp",
    "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
@@ -242,6 +188,53 @@
     "s": -37.39,
     "e": -61.04,
     "n": -35.82
+   }
+  },
+  {
+   "id": 35066,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-14T18:50:00-03:00",
+   "to": "2026-12-14T19:50:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "BUENOS AIRES: Castelli - Dolores - Gral Guido - Lezama - Pila - Tordillo."
+   ],
+   "provinces": [
+    {
+     "id": 6,
+     "name": "Buenos Aires"
+    }
+   ],
+   "locationIds": [
+    3812,
+    4139,
+    4140,
+    4141,
+    4145,
+    4146
+   ],
+   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/7z3o0qTCkWILPB4/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/7z3o0qTCkWILPB4/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -58.27,
+    "s": -36.64,
+    "e": -57.36,
+    "n": -35.91
    }
   }
  ]
