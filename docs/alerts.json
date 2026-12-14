@@ -1,122 +1,10 @@
 {
- "generated": "2026-12-14T11:56:52.292Z",
- "count": 3,
+ "generated": "2026-12-14T12:11:39.786Z",
+ "count": 6,
  "ok": true,
  "acpStatus": 200,
  "source": "home-flaresolverr",
  "alerts": [
-  {
-   "id": 35049,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-14T07:07:00-03:00",
-   "to": "2026-12-14T09:07:00-03:00",
-   "region": "Sector Norte",
-   "zones": [
-    "CHACO: Gral Donovan - 1 de Mayo - 25 de Mayo - Bermejo - Cmte Fernandez - Ldor Gral S. Martin - Libertad - Maipu - Pres de la Plaza - Quitilipi - San Fernando - Sargento Cabral."
-   ],
-   "provinces": [
-    {
-     "id": 22,
-     "name": "Chaco"
-    }
-   ],
-   "locationIds": [
-    5517,
-    5518,
-    5519,
-    5520,
-    5521,
-    5522,
-    5524,
-    5526,
-    5527,
-    5528,
-    5529,
-    5530,
-    5531,
-    5532,
-    5533,
-    5534,
-    5535,
-    5536,
-    5537,
-    5538,
-    5539,
-    5540,
-    5541,
-    5542,
-    5543,
-    5544,
-    5545,
-    5549,
-    5562,
-    5565,
-    5566,
-    5567,
-    5568,
-    5569,
-    5570,
-    5571,
-    5572,
-    5573,
-    5574,
-    5575,
-    5576,
-    5577,
-    5644,
-    5647,
-    5648,
-    5658,
-    5659,
-    5660,
-    5661,
-    5662,
-    5665,
-    5666,
-    5667,
-    5668,
-    5669,
-    5670,
-    5671,
-    5672,
-    5673,
-    5674,
-    5689,
-    5690,
-    5691,
-    5692,
-    5701,
-    5702,
-    5705,
-    5748,
-    10562,
-    10801,
-    10874
-   ],
-   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/3zbxYhAfdOQI6ey/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/3zbxYhAfdOQI6ey/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -60.38,
-    "s": -27.51,
-    "e": -58.48,
-    "n": -26.21
-   }
-  },
   {
    "id": 35052,
    "source": "acp",
@@ -231,6 +119,334 @@
     "s": -29.92,
     "e": -65.54,
     "n": -29.18
+   }
+  },
+  {
+   "id": 35054,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-14T08:54:00-03:00",
+   "to": "2026-12-14T10:54:00-03:00",
+   "region": "Sector Norte",
+   "zones": [
+    "CHACO: 25 de Mayo - Almirante Brown - Gral Guemes - Ldor Gral S. Martin - Maipu - Quitilipi."
+   ],
+   "provinces": [
+    {
+     "id": 22,
+     "name": "Chaco"
+    }
+   ],
+   "locationIds": [
+    5480,
+    5481,
+    5490,
+    5491,
+    5509,
+    5517,
+    5673,
+    5685,
+    5686,
+    5687,
+    5688,
+    5689,
+    5690,
+    5691,
+    5692,
+    5693,
+    5694,
+    5695,
+    5696,
+    5697,
+    5698,
+    5699,
+    5700
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/cLF7Z1K46AaGeNm/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/cLF7Z1K46AaGeNm/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -61.08,
+    "s": -26.64,
+    "e": -59.92,
+    "n": -25.81
+   }
+  },
+  {
+   "id": 35055,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-14T08:59:00-03:00",
+   "to": "2026-12-14T10:59:00-03:00",
+   "region": "Sector Norte",
+   "zones": [
+    "CORRIENTES: Beron de Astrada - Corrientes - Empedrado - Gral Paz - Itati - San Cosme - San Luis del Palmar."
+   ],
+   "provinces": [
+    {
+     "id": 18,
+     "name": "Corrientes"
+    }
+   ],
+   "locationIds": [
+    7162,
+    7163,
+    7164,
+    7165,
+    7166,
+    7167,
+    7174,
+    7175,
+    7176,
+    7177,
+    7178,
+    7179,
+    7180,
+    7181,
+    7182,
+    7200,
+    7201,
+    7202,
+    7203,
+    7204,
+    7205,
+    7214,
+    7217,
+    7218,
+    7232,
+    7234,
+    7235,
+    7237,
+    7238,
+    7240,
+    7242,
+    7243,
+    10760,
+    10761
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/duNBf4cI7P9SMer/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/duNBf4cI7P9SMer/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -58.82,
+    "s": -27.72,
+    "e": -57.22,
+    "n": -27.25
+   }
+  },
+  {
+   "id": 35056,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-14T09:02:00-03:00",
+   "to": "2026-12-14T12:02:00-03:00",
+   "region": "Sector Norte",
+   "zones": [
+    "MISIONES: El Dorado - Gral Manuel Belgrano - Guarani - Iguazu - Montecarlo - San Pedro."
+   ],
+   "provinces": [
+    {
+     "id": 54,
+     "name": "Misiones"
+    }
+   ],
+   "locationIds": [
+    9572,
+    9573,
+    9574,
+    9575,
+    9576,
+    9577,
+    9578,
+    9580,
+    9581,
+    9582,
+    9583,
+    9584,
+    9585,
+    9586,
+    9587,
+    9588,
+    9589,
+    9590,
+    9591,
+    9592,
+    9593,
+    9594,
+    9595,
+    9596,
+    9647,
+    9649,
+    9650,
+    9651,
+    9652,
+    9653,
+    9654,
+    9655,
+    9656,
+    9657,
+    9658,
+    9659,
+    9660,
+    9669,
+    9670,
+    9671,
+    9672,
+    9673,
+    9674,
+    9675,
+    9676,
+    9677,
+    9678,
+    9679,
+    9680,
+    9681,
+    9685,
+    9686,
+    9687,
+    9688,
+    9689,
+    9690,
+    9691,
+    10713,
+    10715,
+    10716,
+    10860,
+    10880
+   ],
+   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/4mraSkXsWnZeLMV/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/4mraSkXsWnZeLMV/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -54.78,
+    "s": -26.96,
+    "e": -53.6,
+    "n": -25.53
+   }
+  },
+  {
+   "id": 35057,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-14T09:06:00-03:00",
+   "to": "2026-12-14T11:06:00-03:00",
+   "region": "Sector Norte",
+   "zones": [
+    "CHACO: Gral Donovan - 1 de Mayo - 25 de Mayo - Bermejo - Ldor Gral S. Martin - Pres de la Plaza - Sargento Cabral."
+   ],
+   "provinces": [
+    {
+     "id": 22,
+     "name": "Chaco"
+    }
+   ],
+   "locationIds": [
+    5518,
+    5534,
+    5535,
+    5536,
+    5537,
+    5538,
+    5539,
+    5540,
+    5541,
+    5542,
+    5543,
+    5544,
+    5545,
+    5546,
+    5547,
+    5548,
+    5549,
+    5550,
+    5551,
+    5552,
+    5553,
+    5556,
+    5562,
+    5563,
+    5564,
+    5565,
+    5566,
+    5567,
+    5568,
+    5569,
+    5570,
+    5571,
+    5572,
+    5573,
+    5574,
+    5575,
+    5576,
+    5577,
+    5660,
+    5661,
+    5662,
+    5672,
+    5748,
+    10800,
+    10874
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/EbzB3kdtVFQRDef/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/EbzB3kdtVFQRDef/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -60.11,
+    "s": -27.31,
+    "e": -58.39,
+    "n": -26.32
    }
   }
  ]
