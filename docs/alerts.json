@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T11:41:39.555Z",
- "count": 4,
+ "generated": "2026-12-14T11:56:52.292Z",
+ "count": 3,
  "ok": true,
  "acpStatus": 200,
  "source": "home-flaresolverr",
@@ -115,74 +115,6 @@
     "s": -27.51,
     "e": -58.48,
     "n": -26.21
-   }
-  },
-  {
-   "id": 35051,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-14T07:43:00-03:00",
-   "to": "2026-12-14T08:43:00-03:00",
-   "region": "Sector Norte",
-   "zones": [
-    "CHACO: Bermejo.",
-    "CORRIENTES: Beron de Astrada - Corrientes - Gral Paz - Itati - San Cosme - San Luis del Palmar."
-   ],
-   "provinces": [
-    {
-     "id": 18,
-     "name": "Corrientes"
-    },
-    {
-     "id": 22,
-     "name": "Chaco"
-    }
-   ],
-   "locationIds": [
-    7162,
-    7163,
-    7164,
-    7165,
-    7175,
-    7176,
-    7178,
-    7179,
-    7180,
-    7181,
-    7182,
-    7200,
-    7201,
-    7202,
-    7203,
-    7204,
-    7238,
-    7239,
-    7240,
-    7241,
-    7244,
-    10800
-   ],
-   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/tH8Gue9UzyJx53M/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/tH8Gue9UzyJx53M/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -58.77,
-    "s": -27.73,
-    "e": -57.45,
-    "n": -27.25
    }
   },
   {
