@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T12:56:51.092Z",
- "count": 5,
+ "generated": "2026-12-14T13:11:39.446Z",
+ "count": 6,
  "ok": true,
  "acpStatus": 200,
  "source": "home-flaresolverr",
@@ -384,6 +384,63 @@
     "s": -27.31,
     "e": -58.39,
     "n": -26.32
+   }
+  },
+  {
+   "id": 35058,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-14T10:06:00-03:00",
+   "to": "2026-12-14T12:06:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "LA RIOJA: Chamical - La Rioja."
+   ],
+   "provinces": [
+    {
+     "id": 46,
+     "name": "La Rioja"
+    }
+   ],
+   "locationIds": [
+    8958,
+    8960,
+    8961,
+    8978,
+    8979,
+    8980,
+    8988,
+    8989,
+    8999,
+    9000,
+    9047,
+    9048,
+    9049,
+    9050,
+    9051,
+    9052
+   ],
+   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/ZUdCTayrhPvlxqj/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/ZUdCTayrhPvlxqj/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -66.55,
+    "s": -30.17,
+    "e": -65.43,
+    "n": -29.11
    }
   }
  ]
