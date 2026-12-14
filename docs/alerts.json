@@ -1,73 +1,10 @@
 {
- "generated": "2026-12-14T06:26:39.291Z",
- "count": 5,
+ "generated": "2026-12-14T06:41:39.891Z",
+ "count": 4,
  "ok": true,
  "acpStatus": 200,
  "source": "home-flaresolverr",
  "alerts": [
-  {
-   "id": 35038,
-   "source": "acp",
-   "event": "TORMENTAS SEVERAS CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-14T01:33:00-03:00",
-   "to": "2026-12-14T03:33:00-03:00",
-   "region": "Sector Norte",
-   "zones": [
-    "CHACO: Mayor L. J. Fontana - San Lorenzo - Tapenaga.",
-    "SANTA FE: Gral Obligado - Vera."
-   ],
-   "provinces": [
-    {
-     "id": 82,
-     "name": "Santa Fe"
-    },
-    {
-     "id": 22,
-     "name": "Chaco"
-    }
-   ],
-   "locationIds": [
-    1873,
-    1874,
-    1883,
-    1895,
-    1896,
-    1897,
-    1898,
-    1899,
-    1900,
-    5587,
-    5588,
-    5589,
-    5590,
-    5591,
-    5641,
-    5642,
-    5646
-   ],
-   "instructions": "1- Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n4- Alejate de zonas inundables y no ingreses en calles anegadas.\n5- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n6- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n7- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/GYfjyHUaR0AuJkw/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/GYfjyHUaR0AuJkw/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -60.44,
-    "s": -28.42,
-    "e": -59.46,
-    "n": -27.26
-   }
-  },
   {
    "id": 35039,
    "source": "acp",
