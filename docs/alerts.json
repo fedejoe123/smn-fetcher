@@ -1,67 +1,116 @@
 {
- "generated": "2026-12-14T23:56:50.039Z",
+ "generated": "2026-12-15T00:11:40.186Z",
  "count": 4,
  "ok": true,
  "acpStatus": 200,
  "source": "home-flaresolverr",
  "alerts": [
   {
-   "id": 35068,
+   "id": 35072,
    "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS.",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
    "severity": "N",
-   "from": "2026-12-14T20:08:00-03:00",
-   "to": "2026-12-14T21:08:00-03:00",
-   "region": "Sector Centro",
+   "from": "2026-12-14T20:54:00-03:00",
+   "to": "2026-12-14T22:54:00-03:00",
+   "region": "Sector Norte",
    "zones": [
-    "BUENOS AIRES: Bolivar - Carlos Casares - Hipolito Yrigoyen - Olavarria - Pehuajo - Tapalque."
+    "JUJUY: Santa Barbara.",
+    "SALTA: Gral Jose de S. Martin - Oran - Rivadavia."
    ],
    "provinces": [
     {
-     "id": 6,
-     "name": "Buenos Aires"
+     "id": 66,
+     "name": "Salta"
+    },
+    {
+     "id": 38,
+     "name": "Jujuy"
     }
    ],
    "locationIds": [
-    3891,
-    3892,
-    3905,
-    3906,
-    3998,
-    3999,
-    4168,
-    4169,
-    4170,
-    4171,
-    4172,
-    4176,
-    4177,
-    4181,
-    4183,
-    4186,
-    4187,
-    4190
+    268,
+    269,
+    270,
+    271,
+    354,
+    355,
+    356,
+    358,
+    359,
+    360,
+    361,
+    362,
+    363,
+    364,
+    365,
+    366,
+    367,
+    368,
+    369,
+    370,
+    371,
+    372,
+    373,
+    374,
+    375,
+    378,
+    379,
+    380,
+    381,
+    382,
+    383,
+    384,
+    385,
+    386,
+    387,
+    388,
+    390,
+    391,
+    392,
+    393,
+    394,
+    395,
+    396,
+    399,
+    400,
+    402,
+    403,
+    404,
+    409,
+    410,
+    411,
+    412,
+    413,
+    414,
+    415,
+    417,
+    418,
+    419,
+    420,
+    426,
+    433,
+    8544
    ],
    "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
    "images": [
     {
      "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/oPRs4mSu28gqZHJ/avi_gral.gif"
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/HC0XBOEKL9mUP8g/avi_gral.gif"
     },
     {
      "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/oPRs4mSu28gqZHJ/aviso.gif"
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/HC0XBOEKL9mUP8g/aviso.gif"
     },
     {
      "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
     }
    ],
    "bbox": {
-    "w": -61.58,
-    "s": -36.86,
-    "e": -60.48,
-    "n": -35.74
+    "w": -64.6,
+    "s": -24.09,
+    "e": -62.95,
+    "n": -22.82
    }
   },
   {
