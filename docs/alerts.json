@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T21:41:40.973Z",
- "count": 1,
+ "generated": "2026-12-16T21:56:51.306Z",
+ "count": 2,
  "ok": true,
  "acpStatus": 200,
  "source": "home-flaresolverr",
@@ -45,6 +45,55 @@
     "s": -34.18,
     "e": -67.82,
     "n": -33.5
+   }
+  },
+  {
+   "id": 35079,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON RAFAGAS Y CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-16T18:44:00-03:00",
+   "to": "2026-12-16T19:44:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "MENDOZA: Gral Alvear.",
+    "SAN LUIS: Gdor Dupuy."
+   ],
+   "provinces": [
+    {
+     "id": 50,
+     "name": "Mendoza"
+    },
+    {
+     "id": 74,
+     "name": "San Luis"
+    }
+   ],
+   "locationIds": [
+    9287,
+    1498,
+    1786
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrastrados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes.\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n6- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n7- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/FpK7DS5wliJXrbE/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/FpK7DS5wliJXrbE/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -66.76,
+    "s": -35.52,
+    "e": -65.98,
+    "n": -34.81
    }
   }
  ]
