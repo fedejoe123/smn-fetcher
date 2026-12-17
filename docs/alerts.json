@@ -1,12 +1,17 @@
 {
- "generated": "2026-12-17T14:34:01.051Z",
- "count": 1,
+ "generated": "2026-12-17T14:38:40.225Z",
+ "count": 3,
  "acpCount": 1,
- "satCount": 0,
+ "satCount": 2,
  "ok": true,
  "acpStatus": 200,
  "sat": {
-  "error": "Unexpected non-whitespace character after JSON at position 306657 (line 174 column 2)"
+  "areaIds": [
+   762
+  ],
+  "status": 200,
+  "areasMatched": 1,
+  "emitted": 2
  },
  "source": "home-flaresolverr",
  "alerts": [
@@ -63,6 +68,88 @@
     "e": -61.61,
     "n": -37.8
    }
+  },
+  {
+   "id": "sat-762-2026-12-17-L3",
+   "source": "sat",
+   "event": "Tormentas",
+   "severity": "amarilla",
+   "level": 3,
+   "day": "2026-12-17",
+   "from": "2026-12-17T00:00:00-03:00",
+   "to": "2026-12-17T23:59:59-03:00",
+   "region": "CABA",
+   "zones": [
+    "Ciudad Autonoma de Buenos Aires"
+   ],
+   "provinces": [
+    {
+     "id": 762,
+     "name": "Ciudad Autonoma de Buenos Aires"
+    }
+   ],
+   "locationIds": [
+    762
+   ],
+   "instructions": "1- Evitá salir.\n2- No saques la basura y limpiá desagües y sumideros.\n3- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua\n4- Cerrá y alejate de puertas y ventanas.\n5- Retirá o asegurá objetos que puedan ser arrastrados por el viento.\n6- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n",
+   "description": "El área será afectada por lluvias y tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, caída de granizo, ráfagas intensas y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.",
+   "events": [
+    {
+     "id": 41,
+     "name": "Tormentas",
+     "level": 3,
+     "levels": {
+      "early_morning": null,
+      "morning": 1,
+      "afternoon": 1,
+      "night": 3
+     }
+    }
+   ],
+   "area_id": 762,
+   "images": [],
+   "bbox": null
+  },
+  {
+   "id": "sat-762-2026-12-18-L3",
+   "source": "sat",
+   "event": "Tormentas",
+   "severity": "amarilla",
+   "level": 3,
+   "day": "2026-12-18",
+   "from": "2026-12-18T00:00:00-03:00",
+   "to": "2026-12-18T23:59:59-03:00",
+   "region": "CABA",
+   "zones": [
+    "Ciudad Autonoma de Buenos Aires"
+   ],
+   "provinces": [
+    {
+     "id": 762,
+     "name": "Ciudad Autonoma de Buenos Aires"
+    }
+   ],
+   "locationIds": [
+    762
+   ],
+   "instructions": "1- Evitá salir.\n2- No saques la basura y limpiá desagües y sumideros.\n3- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua\n4- Cerrá y alejate de puertas y ventanas.\n5- Retirá o asegurá objetos que puedan ser arrastrados por el viento.\n6- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n",
+   "description": "El área será afectada por lluvias y tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, caída de granizo, ráfagas intensas y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.",
+   "events": [
+    {
+     "id": 41,
+     "name": "Tormentas",
+     "level": 3,
+     "levels": {
+      "early_morning": 3,
+      "morning": 1,
+      "afternoon": 1,
+      "night": 1
+     }
+    }
+   ],
+   "area_id": 762,
+   "images": [],
+   "bbox": null
   }
  ]
 }
