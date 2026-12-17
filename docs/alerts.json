@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17T14:53:23.620Z",
- "count": 3,
- "acpCount": 1,
+ "generated": "2026-12-17T15:08:24.149Z",
+ "count": 4,
+ "acpCount": 2,
  "satCount": 2,
  "ok": true,
  "acpStatus": 200,
@@ -70,6 +70,59 @@
    }
   },
   {
+   "id": 35103,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-17T11:52:00-03:00",
+   "to": "2026-12-17T12:52:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "BUENOS AIRES: Cnel Dorrego - Crel Pringles."
+   ],
+   "provinces": [
+    {
+     "id": 6,
+     "name": "Buenos Aires"
+    }
+   ],
+   "locationIds": [
+    4396,
+    4435,
+    4436,
+    4437,
+    4438,
+    4439,
+    4440,
+    4445,
+    4446,
+    4447,
+    4448,
+    4450
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/K68Dt3jbOkm5rzV/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/K68Dt3jbOkm5rzV/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -61.77,
+    "s": -38.8,
+    "e": -60.8,
+    "n": -38.09
+   }
+  },
+  {
    "id": "sat-762-2026-12-17-L3",
    "source": "sat",
    "event": "Tormentas",
@@ -100,7 +153,7 @@
      "level": 3,
      "levels": {
       "early_morning": null,
-      "morning": 1,
+      "morning": null,
       "afternoon": 1,
       "night": 3
      }
