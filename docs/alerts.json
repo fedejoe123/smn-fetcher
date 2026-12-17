@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17T21:25:35.905Z",
- "count": 6,
- "acpCount": 4,
+ "generated": "2026-12-17T21:40:36.055Z",
+ "count": 5,
+ "acpCount": 3,
  "satCount": 2,
  "ok": true,
  "acpStatus": 200,
@@ -15,103 +15,6 @@
  },
  "source": "home-flaresolverr",
  "alerts": [
-  {
-   "id": 35109,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-17T16:27:00-03:00",
-   "to": "2026-12-17T18:27:00-03:00",
-   "region": "Sector Centro",
-   "zones": [
-    "CORDOBA: Gral San Martin - Juarez Celman - Rio Cuarto - Tercero Arriba - Union."
-   ],
-   "provinces": [
-    {
-     "id": 14,
-     "name": "Córdoba"
-    }
-   ],
-   "locationIds": [
-    6807,
-    6809,
-    6810,
-    6811,
-    6812,
-    6813,
-    6814,
-    6815,
-    6816,
-    6855,
-    6862,
-    6868,
-    6869,
-    6871,
-    6872,
-    6873,
-    6874,
-    6875,
-    6880,
-    6881,
-    6882,
-    6887,
-    6888,
-    6889,
-    6890,
-    6891,
-    6892,
-    6894,
-    6899,
-    6900,
-    6901,
-    6902,
-    6903,
-    6904,
-    6905,
-    6906,
-    6907,
-    6908,
-    6909,
-    6910,
-    6911,
-    6912,
-    6913,
-    6914,
-    6915,
-    6916,
-    6917,
-    6918,
-    6919,
-    6920,
-    6921,
-    7012,
-    7016,
-    7017,
-    7018,
-    10787
-   ],
-   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/7TkRSpu3w1YJGKg/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/7TkRSpu3w1YJGKg/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -64.22,
-    "s": -33.15,
-    "e": -62.62,
-    "n": -32.05
-   }
-  },
   {
    "id": 35112,
    "source": "acp",
