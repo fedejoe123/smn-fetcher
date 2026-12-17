@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17T09:41:40.659Z",
- "count": 3,
+ "generated": "2026-12-17T09:56:49.417Z",
+ "count": 4,
  "ok": true,
  "acpStatus": 200,
  "source": "home-flaresolverr",
@@ -207,6 +207,54 @@
     "s": -33.32,
     "e": -65.68,
     "n": -32.87
+   }
+  },
+  {
+   "id": 35099,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-17T06:40:00-03:00",
+   "to": "2026-12-17T07:40:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "LA PAMPA: Conhelo - Santa Rosa - Toay."
+   ],
+   "provinces": [
+    {
+     "id": 42,
+     "name": "La Pampa"
+    }
+   ],
+   "locationIds": [
+    8822,
+    8824,
+    8828,
+    8842,
+    8843,
+    8844,
+    8850
+   ],
+   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/rFNLlwq79PexKIS/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/rFNLlwq79PexKIS/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -65.08,
+    "s": -36.6,
+    "e": -63.96,
+    "n": -36.05
    }
   }
  ]
