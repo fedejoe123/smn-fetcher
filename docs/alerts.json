@@ -1,8 +1,13 @@
 {
- "generated": "2026-12-17T14:26:40.432Z",
+ "generated": "2026-12-17T14:32:53.731Z",
  "count": 1,
+ "acpCount": 1,
+ "satCount": 0,
  "ok": true,
  "acpStatus": 200,
+ "sat": {
+  "error": "Unexpected non-whitespace character after JSON at position 306657 (line 174 column 2)"
+ },
  "source": "home-flaresolverr",
  "alerts": [
   {
