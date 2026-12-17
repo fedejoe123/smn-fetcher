@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17T10:11:40.807Z",
- "count": 4,
+ "generated": "2026-12-17T10:26:40.597Z",
+ "count": 3,
  "ok": true,
  "acpStatus": 200,
  "source": "home-flaresolverr",
@@ -139,74 +139,6 @@
     "s": -36.15,
     "e": -63.43,
     "n": -35.02
-   }
-  },
-  {
-   "id": 35098,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-17T06:11:00-03:00",
-   "to": "2026-12-17T07:11:00-03:00",
-   "region": "Sector Centro",
-   "zones": [
-    "SAN LUIS: Belgrano - Cnel Pringles - Juan M. de Pueyrredon."
-   ],
-   "provinces": [
-    {
-     "id": 74,
-     "name": "San Luis"
-    }
-   ],
-   "locationIds": [
-    1535,
-    1594,
-    1693,
-    1695,
-    1696,
-    1697,
-    1698,
-    1699,
-    1703,
-    1704,
-    1705,
-    1706,
-    1707,
-    1708,
-    1709,
-    1710,
-    1712,
-    1740,
-    1741,
-    1742,
-    1743,
-    1746,
-    1747,
-    1770,
-    1787,
-    10686,
-    10866
-   ],
-   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/ewQ3i0ytFYluBKR/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/ewQ3i0ytFYluBKR/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -66.42,
-    "s": -33.32,
-    "e": -65.68,
-    "n": -32.87
    }
   },
   {
