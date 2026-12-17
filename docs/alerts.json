@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-17T10:41:40.655Z",
- "count": 2,
+ "generated": "2026-12-17T10:56:49.602Z",
+ "count": 1,
  "ok": true,
  "acpStatus": 200,
  "source": "home-flaresolverr",
  "alerts": [
   {
-   "id": 35096,
+   "id": 35100,
    "source": "acp",
    "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO.",
    "severity": "N",
-   "from": "2026-12-17T05:50:00-03:00",
-   "to": "2026-12-17T07:50:00-03:00",
+   "from": "2026-12-17T07:45:00-03:00",
+   "to": "2026-12-17T09:45:00-03:00",
    "region": "Sector Centro",
    "zones": [
-    "LA PAMPA: Chalileo - Loventue."
+    "LA PAMPA: Catrilo - Conhelo - Quemu Quemu - Santa Rosa - Toay."
    ],
    "provinces": [
     {
@@ -23,27 +23,28 @@
     }
    ],
    "locationIds": [
-    8815,
-    8816,
-    8817,
-    8818,
-    8819,
-    8820,
-    8832,
-    8833,
-    8834,
-    8835,
-    8836
+    8828,
+    8840,
+    8841,
+    8842,
+    8843,
+    8844,
+    8845,
+    8847,
+    8848,
+    8849,
+    8850,
+    10735
    ],
    "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
    "images": [
     {
      "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/FPbA0hEVjr4XlWK/avi_gral.gif"
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/ynS3GBKvY9HMh2z/avi_gral.gif"
     },
     {
      "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/FPbA0hEVjr4XlWK/aviso.gif"
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/ynS3GBKvY9HMh2z/aviso.gif"
     },
     {
      "title": "topes_nubosos",
@@ -51,94 +52,10 @@
     }
    ],
    "bbox": {
-    "w": -66.74,
-    "s": -36.8,
-    "e": -65.16,
-    "n": -36.06
-   }
-  },
-  {
-   "id": 35097,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-17T05:56:00-03:00",
-   "to": "2026-12-17T07:56:00-03:00",
-   "region": "Sector Centro",
-   "zones": [
-    "LA PAMPA: Chapaleufu - Conhelo - Maraco - Parera - Quemu Quemu - Realico - Trenel."
-   ],
-   "provinces": [
-    {
-     "id": 42,
-     "name": "La Pampa"
-    }
-   ],
-   "locationIds": [
-    8766,
-    8768,
-    8769,
-    8771,
-    8772,
-    8773,
-    8775,
-    8776,
-    8777,
-    8778,
-    8779,
-    8780,
-    8781,
-    8782,
-    8783,
-    8784,
-    8785,
-    8786,
-    8787,
-    8788,
-    8789,
-    8790,
-    8791,
-    8792,
-    8793,
-    8796,
-    8797,
-    8798,
-    8799,
-    8800,
-    8801,
-    8802,
-    8803,
-    8804,
-    8805,
-    8808,
-    8809,
-    8811,
-    8823,
-    8829,
-    8838,
-    8839,
-    8860
-   ],
-   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/6UXCfohs1jL29Wq/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/6UXCfohs1jL29Wq/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -65.05,
-    "s": -36.15,
-    "e": -63.43,
-    "n": -35.02
+    "w": -64.67,
+    "s": -36.61,
+    "e": -63.42,
+    "n": -36.09
    }
   }
  ]
