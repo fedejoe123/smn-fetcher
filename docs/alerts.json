@@ -1,61 +1,10 @@
 {
- "generated": "2026-12-17T04:11:40.621Z",
- "count": 3,
+ "generated": "2026-12-17T04:26:40.466Z",
+ "count": 2,
  "ok": true,
  "acpStatus": 200,
  "source": "home-flaresolverr",
  "alerts": [
-  {
-   "id": 35087,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-17T00:19:00-03:00",
-   "to": "2026-12-17T01:19:00-03:00",
-   "region": "Sector Centro",
-   "zones": [
-    "MENDOZA: Gral Alvear - San Rafael.",
-    "SAN LUIS: Gdor Dupuy."
-   ],
-   "provinces": [
-    {
-     "id": 50,
-     "name": "Mendoza"
-    },
-    {
-     "id": 74,
-     "name": "San Luis"
-    }
-   ],
-   "locationIds": [
-    9286,
-    9287,
-    9315,
-    1498,
-    1499
-   ],
-   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/59o2WKkQ10lwBYZ/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/59o2WKkQ10lwBYZ/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -67.89,
-    "s": -35.65,
-    "e": -66.01,
-    "n": -35.03
-   }
-  },
   {
    "id": 35088,
    "source": "acp",
