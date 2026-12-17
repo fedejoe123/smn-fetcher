@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T15:38:32.513Z",
+ "generated": "2026-12-17T15:53:24.432Z",
  "count": 4,
  "acpCount": 2,
  "satCount": 2,
@@ -70,15 +70,15 @@
    }
   },
   {
-   "id": 35103,
+   "id": 35104,
    "source": "acp",
    "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
    "severity": "N",
-   "from": "2026-12-17T11:52:00-03:00",
-   "to": "2026-12-17T12:52:00-03:00",
+   "from": "2026-12-17T12:43:00-03:00",
+   "to": "2026-12-17T13:43:00-03:00",
    "region": "Sector Centro",
    "zones": [
-    "BUENOS AIRES: Cnel Dorrego - Crel Pringles."
+    "BUENOS AIRES: Gral Alvarado - Gral Pueyrredon."
    ],
    "provinces": [
     {
@@ -87,28 +87,27 @@
     }
    ],
    "locationIds": [
-    4396,
-    4435,
-    4436,
-    4437,
-    4438,
-    4439,
-    4440,
-    4445,
-    4446,
-    4447,
-    4448,
-    4450
+    4475,
+    4477,
+    4478,
+    4482,
+    4484,
+    4485,
+    4486,
+    4487,
+    4488,
+    4882,
+    10575
    ],
    "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
    "images": [
     {
      "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/K68Dt3jbOkm5rzV/avi_gral.gif"
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/S5QK1AonPBYeuZd/avi_gral.gif"
     },
     {
      "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/K68Dt3jbOkm5rzV/aviso.gif"
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/S5QK1AonPBYeuZd/aviso.gif"
     },
     {
      "title": "topes_nubosos",
@@ -116,10 +115,10 @@
     }
    ],
    "bbox": {
-    "w": -61.77,
-    "s": -38.8,
-    "e": -60.8,
-    "n": -38.09
+    "w": -57.95,
+    "s": -38.36,
+    "e": -57.48,
+    "n": -38.01
    }
   },
   {
