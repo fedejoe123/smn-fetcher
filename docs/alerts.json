@@ -1,84 +1,10 @@
 {
- "generated": "2026-12-17T03:56:49.709Z",
- "count": 2,
+ "generated": "2026-12-17T04:11:40.621Z",
+ "count": 3,
  "ok": true,
  "acpStatus": 200,
  "source": "home-flaresolverr",
  "alerts": [
-  {
-   "id": 35086,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-17T00:07:00-03:00",
-   "to": "2026-12-17T01:07:00-03:00",
-   "region": "Sector Centro",
-   "zones": [
-    "MENDOZA: La Paz - Lavalle.",
-    "SAN LUIS: Belgrano - Juan M. de Pueyrredon."
-   ],
-   "provinces": [
-    {
-     "id": 50,
-     "name": "Mendoza"
-    },
-    {
-     "id": 74,
-     "name": "San Luis"
-    }
-   ],
-   "locationIds": [
-    9423,
-    9425,
-    9426,
-    9427,
-    9456,
-    9490,
-    9491,
-    1518,
-    1524,
-    1525,
-    1526,
-    1527,
-    1528,
-    1529,
-    1530,
-    1531,
-    1539,
-    1540,
-    1543,
-    1544,
-    1689,
-    1690,
-    1691,
-    1701,
-    1702,
-    1714,
-    1715,
-    1738
-   ],
-   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/RiuzyBjFeIUEoYq/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/RiuzyBjFeIUEoYq/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -67.66,
-    "s": -33.52,
-    "e": -66.57,
-    "n": -32.61
-   }
-  },
   {
    "id": 35087,
    "source": "acp",
@@ -128,6 +54,134 @@
     "s": -35.65,
     "e": -66.01,
     "n": -35.03
+   }
+  },
+  {
+   "id": 35088,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-17T00:58:00-03:00",
+   "to": "2026-12-17T01:58:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "MENDOZA: La Paz - San Carlos - Santa Rosa."
+   ],
+   "provinces": [
+    {
+     "id": 50,
+     "name": "Mendoza"
+    }
+   ],
+   "locationIds": [
+    9428,
+    9429,
+    9430,
+    9431,
+    9501,
+    9504,
+    9505,
+    9506,
+    9507,
+    9508,
+    9509,
+    9512,
+    9513,
+    9514
+   ],
+   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/dNbFPMoT3gjhDHU/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/dNbFPMoT3gjhDHU/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -68.67,
+    "s": -33.97,
+    "e": -67.07,
+    "n": -33.41
+   }
+  },
+  {
+   "id": 35089,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-17T01:05:00-03:00",
+   "to": "2026-12-17T02:05:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "MENDOZA: Lavalle.",
+    "SAN LUIS: Belgrano."
+   ],
+   "provinces": [
+    {
+     "id": 50,
+     "name": "Mendoza"
+    },
+    {
+     "id": 74,
+     "name": "San Luis"
+    }
+   ],
+   "locationIds": [
+    9422,
+    9423,
+    9424,
+    1518,
+    1522,
+    1523,
+    1524,
+    1525,
+    1526,
+    1527,
+    1528,
+    1529,
+    1530,
+    1531,
+    1538,
+    1539,
+    1540,
+    1542,
+    1543,
+    1544,
+    1552,
+    1553,
+    1559,
+    1560,
+    1691,
+    1692,
+    10898
+   ],
+   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/Tdrv4JHCZzLI1Gu/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/Tdrv4JHCZzLI1Gu/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -67.73,
+    "s": -33.06,
+    "e": -66.43,
+    "n": -32.45
    }
   }
  ]
