@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T02:55:46.402Z",
+ "generated": "2026-12-18T03:10:38.324Z",
  "source": "home-flaresolverr",
  "location": {
   "name": "Parque Patricios",
@@ -14,22 +14,21 @@
   "smnDept": "CABA"
  },
  "now": {
-  "date": "2026-12-17T23:00:00-03:00",
-  "temp": 20.6,
-  "humidity": 92,
-  "pressure": 1004.5,
+  "date": "2026-12-18T00:00:00-03:00",
+  "temp": 20.7,
+  "humidity": 93,
+  "pressure": 1003.4,
   "feels_like": null,
-  "visibility": 9,
-  "desc": "Cubierto con lluvia débil",
+  "visibility": 10,
+  "desc": "Cubierto con lluvia en la hora anterior",
   "wind": {
-   "direction": "Calma",
-   "deg": null,
-   "speed": null
+   "direction": "Norte",
+   "deg": 360,
+   "speed": 6
   },
-  "line": "Ahora: 21C, Cubierto con lluvia debil, hum 92%, v Calma nullkm/h"
+  "line": "Ahora: 21C, Cubierto con lluvia en la hora anterior, hum 93%, v Nor"
  },
  "lines": [
-  "Jue 17/12: null/nullC Tormentas fuertes, lluvia 70%, v S",
   "Vie 18/12: 20/30C Parcialmente nublado, lluvia 70%, v E",
   "Sab 19/12: 20/29C Parcialmente nublado, v E",
   "Dom 20/12: 22/31C Mayormente nublado, lluvia 10%, v NE",
@@ -38,45 +37,9 @@
   "Mie 23/12: 22/29C Parcialmente nublado, v E",
   "Jue 24/12: 22/29C Mayormente nublado, v SO"
  ],
- "dias": 8,
- "fileDate": "2026-12-17",
+ "dias": 7,
+ "fileDate": "2026-12-18",
  "forecast": [
-  {
-   "date": "2026-12-17",
-   "temp_min": null,
-   "temp_max": null,
-   "humidity_min": null,
-   "humidity_max": null,
-   "early_morning": null,
-   "morning": null,
-   "afternoon": null,
-   "night": {
-    "humidity": 47,
-    "rain_prob_range": [
-     40,
-     70
-    ],
-    "gust_range": null,
-    "temperature": 28,
-    "visibility": "Muy mala",
-    "rain06h": 0,
-    "feels_like": null,
-    "weather": {
-     "description": "Tormentas fuertes",
-     "id": 89
-    },
-    "wind": {
-     "direction": "S",
-     "deg": 202.5,
-     "speed_range": [
-      13,
-      22
-     ]
-    },
-    "river": null,
-    "border": null
-   }
-  },
   {
    "date": "2026-12-18",
    "temp_min": 20,
