@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-18T13:27:43.933Z",
- "count": 4,
- "acpCount": 4,
+ "generated": "2026-12-18T13:42:44.798Z",
+ "count": 3,
+ "acpCount": 3,
  "satCount": 0,
  "ok": true,
  "acpStatus": 200,
@@ -225,99 +225,6 @@
     "s": -30.93,
     "e": -57.66,
     "n": -28.83
-   }
-  },
-  {
-   "id": 35133,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-18T08:29:00-03:00",
-   "to": "2026-12-18T10:29:00-03:00",
-   "region": "Sector Centro",
-   "zones": [
-    "CORDOBA: Colon - Cruz del Eje - Minas - Pocho - Punilla - San alberto - Santa Maria."
-   ],
-   "provinces": [
-    {
-     "id": 14,
-     "name": "Córdoba"
-    }
-   ],
-   "locationIds": [
-    6369,
-    6370,
-    6371,
-    6372,
-    6373,
-    6374,
-    6375,
-    6376,
-    6377,
-    6378,
-    6614,
-    6615,
-    6616,
-    6675,
-    6676,
-    6677,
-    6678,
-    6679,
-    6680,
-    6681,
-    6682,
-    6683,
-    6684,
-    6690,
-    6720,
-    6721,
-    6722,
-    6723,
-    6724,
-    6729,
-    6730,
-    6736,
-    6737,
-    6738,
-    6765,
-    6766,
-    6767,
-    6768,
-    6769,
-    6770,
-    6771,
-    6772,
-    6773,
-    6774,
-    6775,
-    6776,
-    6777,
-    6780,
-    6781,
-    6784,
-    10764,
-    10789
-   ],
-   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/4aDejYlkMNVSyPK/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/4aDejYlkMNVSyPK/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -65.45,
-    "s": -31.48,
-    "e": -64.36,
-    "n": -31.16
    }
   },
   {
