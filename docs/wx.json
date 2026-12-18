@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T03:10:38.324Z",
+ "generated": "2026-12-18T03:25:37.611Z",
  "source": "home-flaresolverr",
  "location": {
   "name": "Parque Patricios",
@@ -54,12 +54,12 @@
     ],
     "gust_range": null,
     "temperature": 20,
-    "visibility": "Muy mala",
+    "visibility": "Regular",
     "rain06h": 6.9,
     "feels_like": null,
     "weather": {
-     "description": "Tormentas fuertes",
-     "id": 89
+     "description": "Chaparrones",
+     "id": 74
     },
     "wind": {
      "direction": "SE",
@@ -75,17 +75,17 @@
    "morning": {
     "humidity": 78,
     "rain_prob_range": [
-     10,
-     40
+     0,
+     10
     ],
     "gust_range": null,
     "temperature": 24,
-    "visibility": "Regular",
+    "visibility": "Buena",
     "rain06h": 0.6,
     "feels_like": null,
     "weather": {
-     "description": "Chaparrones",
-     "id": 74
+     "description": "Mayormente nublado",
+     "id": 37
     },
     "wind": {
      "direction": "SO",
