@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T20:42:44.104Z",
+ "generated": "2026-12-18T20:57:53.355Z",
  "count": 7,
  "acpCount": 7,
  "satCount": 0,
@@ -15,65 +15,6 @@
  },
  "source": "home-flaresolverr",
  "alerts": [
-  {
-   "id": 35162,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-18T15:51:00-03:00",
-   "to": "2026-12-18T17:51:00-03:00",
-   "region": "Sector Norte",
-   "zones": [
-    "CHACO: Gral Donovan - 1 de Mayo - Libertad - San Fernando - Tapenaga."
-   ],
-   "provinces": [
-    {
-     "id": 22,
-     "name": "Chaco"
-    }
-   ],
-   "locationIds": [
-    5643,
-    5647,
-    5648,
-    5649,
-    5650,
-    5652,
-    5653,
-    5654,
-    5655,
-    5656,
-    5657,
-    5663,
-    5664,
-    5670,
-    5671,
-    10562,
-    10801,
-    10802
-   ],
-   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/iw4S8IeAYMWj6qX/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/iw4S8IeAYMWj6qX/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -59.85,
-    "s": -27.97,
-    "e": -58.93,
-    "n": -27.17
-   }
-  },
   {
    "id": 35164,
    "source": "acp",
@@ -594,6 +535,42 @@
     "s": -32.59,
     "e": -65.3,
     "n": -31.9
+   }
+  },
+  {
+   "id": 35170,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-18T17:47:00-03:00",
+   "to": "2026-12-18T18:47:00-03:00",
+   "region": "Sector Norte",
+   "zones": [
+    "CORRIENTES: Ituzaingo.",
+    "MISIONES: Posadas."
+   ],
+   "provinces": [],
+   "locationIds": [],
+   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/nad587rPIE6NT3D/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/nad587rPIE6NT3D/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -56.48,
+    "s": -27.78,
+    "e": -55.95,
+    "n": -27.33
    }
   }
  ]
