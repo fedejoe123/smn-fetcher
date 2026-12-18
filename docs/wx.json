@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T14:57:55.131Z",
+ "generated": "2026-12-18T15:12:46.525Z",
  "source": "home-flaresolverr",
  "location": {
   "name": "Parque Patricios",
@@ -14,19 +14,19 @@
   "smnDept": "CABA"
  },
  "now": {
-  "date": "2026-12-18T11:00:00-03:00",
-  "temp": 26.2,
-  "humidity": 68,
+  "date": "2026-12-18T12:00:00-03:00",
+  "temp": 28.1,
+  "humidity": 59,
   "pressure": 1004.9,
-  "feels_like": 27.5,
+  "feels_like": 29.5,
   "visibility": 10,
-  "desc": "Parcialmente nublado",
+  "desc": "Algo nublado",
   "wind": {
    "direction": "Norte",
    "deg": 360,
-   "speed": 6
+   "speed": 12
   },
-  "line": "Ahora: 26C, Parcialmente nublado, hum 68%, v Norte 6km/h"
+  "line": "Ahora: 28C, Algo nublado, hum 59%, v Norte 12km/h"
  },
  "lines": [
   "Vie 18/12: 19/30C Parcialmente nublado, lluvia 10%, v N",
@@ -47,32 +47,7 @@
    "humidity_min": 58,
    "humidity_max": 95,
    "early_morning": null,
-   "morning": {
-    "humidity": 78,
-    "rain_prob_range": [
-     0,
-     0
-    ],
-    "gust_range": null,
-    "temperature": 19,
-    "visibility": "Buena",
-    "rain06h": 0.6,
-    "feels_like": null,
-    "weather": {
-     "description": "Parcialmente nublado",
-     "id": 25
-    },
-    "wind": {
-     "direction": "SO",
-     "deg": 247.5,
-     "speed_range": [
-      7,
-      12
-     ]
-    },
-    "river": null,
-    "border": null
-   },
+   "morning": null,
    "afternoon": {
     "humidity": 58,
     "rain_prob_range": [
