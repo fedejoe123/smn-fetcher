@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-18T21:57:52.804Z",
- "count": 6,
- "acpCount": 6,
+ "generated": "2026-12-18T22:12:44.764Z",
+ "count": 7,
+ "acpCount": 7,
  "satCount": 0,
  "ok": true,
  "acpStatus": 200,
@@ -634,6 +634,48 @@
     "s": -26.88,
     "e": -57.9,
     "n": -25.88
+   }
+  },
+  {
+   "id": 35176,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-18T19:01:00-03:00",
+   "to": "2026-12-18T20:01:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "BUENOS AIRES: Gral Guido - Gral J Madariaga - Maipu."
+   ],
+   "provinces": [
+    {
+     "id": 6,
+     "name": "Buenos Aires"
+    }
+   ],
+   "locationIds": [
+    4296
+   ],
+   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/zf9kGP2JhBmNjVe/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/zf9kGP2JhBmNjVe/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -58.05,
+    "s": -37.42,
+    "e": -57.13,
+    "n": -36.85
    }
   }
  ]
