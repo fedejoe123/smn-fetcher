@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-19T17:00:27.555Z",
- "count": 3,
- "acpCount": 3,
+ "generated": "2026-12-19T17:15:22.922Z",
+ "count": 1,
+ "acpCount": 1,
  "satCount": 0,
  "ok": true,
  "acpStatus": 200,
@@ -15,60 +15,6 @@
  },
  "source": "home-flaresolverr",
  "alerts": [
-  {
-   "id": 35222,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS.",
-   "severity": "N",
-   "from": "2026-12-19T12:02:00-03:00",
-   "to": "2026-12-19T14:02:00-03:00",
-   "region": "Sector Centro",
-   "zones": [
-    "SAN LUIS: Gral Pedernera."
-   ],
-   "provinces": [
-    {
-     "id": 74,
-     "name": "San Luis"
-    }
-   ],
-   "locationIds": [
-    1732,
-    1750,
-    1751,
-    1752,
-    1753,
-    1754,
-    1755,
-    1756,
-    1765,
-    1766,
-    1767,
-    1768,
-    1769
-   ],
-   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/K0cG4edSazBmhn7/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/K0cG4edSazBmhn7/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -66.08,
-    "s": -34.2,
-    "e": -65.13,
-    "n": -33.54
-   }
-  },
   {
    "id": 35223,
    "source": "acp",
@@ -128,41 +74,6 @@
     "s": -35.66,
     "e": -64.27,
     "n": -35.01
-   }
-  },
-  {
-   "id": 35224,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS.",
-   "severity": "N",
-   "from": "2026-12-19T13:12:00-03:00",
-   "to": "2026-12-19T14:12:00-03:00",
-   "region": "Sector Centro",
-   "zones": [
-    "SAN LUIS: Gral Pedernera."
-   ],
-   "provinces": [],
-   "locationIds": [],
-   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/RgYlPN01Fx3KVtm/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/RgYlPN01Fx3KVtm/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -66.05,
-    "s": -34.65,
-    "e": -65.13,
-    "n": -34.27
    }
   }
  ]
