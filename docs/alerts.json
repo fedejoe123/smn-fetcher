@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T14:30:15.688Z",
+ "generated": "2026-12-19T14:45:15.715Z",
  "count": 1,
  "acpCount": 1,
  "satCount": 0,
@@ -16,43 +16,37 @@
  "source": "home-flaresolverr",
  "alerts": [
   {
-   "id": 35220,
+   "id": 35221,
    "source": "acp",
    "event": "TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
    "severity": "N",
-   "from": "2026-12-19T09:39:00-03:00",
-   "to": "2026-12-19T11:39:00-03:00",
+   "from": "2026-12-19T11:41:00-03:00",
+   "to": "2026-12-19T13:41:00-03:00",
    "region": "Sector Centro",
    "zones": [
-    "MENDOZA: Gral Alvear.",
-    "SAN LUIS: Gdor Dupuy.",
-    "LA PAMPA: Chalileo - Loventue."
+    "SAN LUIS: Gdor Dupuy."
    ],
    "provinces": [
-    {
-     "id": 42,
-     "name": "La Pampa"
-    },
     {
      "id": 74,
      "name": "San Luis"
     }
    ],
    "locationIds": [
-    8835,
-    1496,
-    1497,
-    1500
+    1500,
+    1504,
+    1505,
+    1506
    ],
    "instructions": "1- Retirá o asegurá objetos que puedan ser arrastrados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes.\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n6- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n7- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
    "images": [
     {
      "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/5NPvEc1jyqCaWdJ/avi_gral.gif"
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/uOnlMEQGJSLbPHk/avi_gral.gif"
     },
     {
      "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/5NPvEc1jyqCaWdJ/aviso.gif"
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/uOnlMEQGJSLbPHk/aviso.gif"
     },
     {
      "title": "topes_nubosos",
@@ -60,10 +54,10 @@
     }
    ],
    "bbox": {
-    "w": -66.75,
-    "s": -36.48,
-    "e": -65.43,
-    "n": -35.43
+    "w": -66.33,
+    "s": -35.99,
+    "e": -65.11,
+    "n": -35.42
    }
   }
  ]
