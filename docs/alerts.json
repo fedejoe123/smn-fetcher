@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-19T18:15:16.141Z",
- "count": 1,
- "acpCount": 1,
+ "generated": "2026-12-19T18:30:15.677Z",
+ "count": 2,
+ "acpCount": 2,
  "satCount": 0,
  "ok": true,
  "acpStatus": 200,
@@ -69,6 +69,55 @@
     "s": -35.44,
     "e": -63.96,
     "n": -35.01
+   }
+  },
+  {
+   "id": 35226,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-19T15:20:00-03:00",
+   "to": "2026-12-19T16:20:00-03:00",
+   "region": "Sector Norte",
+   "zones": [
+    "MENDOZA: Lavalle.",
+    "SAN LUIS: Ayacucho."
+   ],
+   "provinces": [
+    {
+     "id": 50,
+     "name": "Mendoza"
+    }
+   ],
+   "locationIds": [
+    9414,
+    9415,
+    9416,
+    9417,
+    9419,
+    9420,
+    9422
+   ],
+   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/qpOR9gdx2XBErUM/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/qpOR9gdx2XBErUM/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -68.49,
+    "s": -32.72,
+    "e": -67.26,
+    "n": -32.22
    }
   }
  ]
