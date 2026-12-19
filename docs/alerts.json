@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T19:15:16.238Z",
+ "generated": "2026-12-19T19:30:15.786Z",
  "count": 3,
  "acpCount": 3,
  "satCount": 0,
@@ -72,55 +72,6 @@
    }
   },
   {
-   "id": 35226,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-19T15:20:00-03:00",
-   "to": "2026-12-19T16:20:00-03:00",
-   "region": "Sector Norte",
-   "zones": [
-    "MENDOZA: Lavalle.",
-    "SAN LUIS: Ayacucho."
-   ],
-   "provinces": [
-    {
-     "id": 50,
-     "name": "Mendoza"
-    }
-   ],
-   "locationIds": [
-    9414,
-    9415,
-    9416,
-    9417,
-    9419,
-    9420,
-    9422
-   ],
-   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/qpOR9gdx2XBErUM/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/qpOR9gdx2XBErUM/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -68.49,
-    "s": -32.72,
-    "e": -67.26,
-    "n": -32.22
-   }
-  },
-  {
    "id": 35227,
    "source": "acp",
    "event": "TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
@@ -161,6 +112,54 @@
     "s": -39.05,
     "e": -60.02,
     "n": -38.7
+   }
+  },
+  {
+   "id": 35228,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-19T16:17:00-03:00",
+   "to": "2026-12-19T18:17:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "CORDOBA: Gral Roca."
+   ],
+   "provinces": [
+    {
+     "id": 14,
+     "name": "Córdoba"
+    }
+   ],
+   "locationIds": [
+    7070,
+    7071,
+    7072,
+    7083,
+    7084,
+    7085,
+    7095
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/vndtaCFheYXi4y9/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/vndtaCFheYXi4y9/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -64.57,
+    "s": -34.99,
+    "e": -63.41,
+    "n": -34.57
    }
   }
  ]
