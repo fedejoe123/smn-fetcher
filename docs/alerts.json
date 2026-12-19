@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-19T04:57:52.959Z",
- "count": 6,
- "acpCount": 6,
+ "generated": "2026-12-19T05:12:44.188Z",
+ "count": 5,
+ "acpCount": 5,
  "satCount": 0,
  "ok": true,
  "acpStatus": 200,
@@ -15,60 +15,6 @@
  },
  "source": "home-flaresolverr",
  "alerts": [
-  {
-   "id": 35202,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-19T00:06:00-03:00",
-   "to": "2026-12-19T02:06:00-03:00",
-   "region": "Sector Centro",
-   "zones": [
-    "MENDOZA: Gral Alvear.",
-    "SAN LUIS: Gdor Dupuy.",
-    "LA PAMPA: Chalileo - Loventue."
-   ],
-   "provinces": [
-    {
-     "id": 42,
-     "name": "La Pampa"
-    },
-    {
-     "id": 74,
-     "name": "San Luis"
-    }
-   ],
-   "locationIds": [
-    8816,
-    8817,
-    8819,
-    1496,
-    1497,
-    1500,
-    1506
-   ],
-   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/ikZfP1Bh6Eboqr7/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/ikZfP1Bh6Eboqr7/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -67.2,
-    "s": -36.44,
-    "e": -65.14,
-    "n": -35.45
-   }
-  },
   {
    "id": 35203,
    "source": "acp",
@@ -141,192 +87,6 @@
     "s": -25.78,
     "e": -57.49,
     "n": -24.74
-   }
-  },
-  {
-   "id": 35204,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS.",
-   "severity": "N",
-   "from": "2026-12-19T00:57:00-03:00",
-   "to": "2026-12-19T01:57:00-03:00",
-   "region": "Sector Norte",
-   "zones": [
-    "SANTIAGO DEL ESTERO: Alberdi - Figueroa - Juan F. Ibarra - Moreno."
-   ],
-   "provinces": [
-    {
-     "id": 22,
-     "name": "Chaco"
-    },
-    {
-     "id": 86,
-     "name": "Santiago del Estero"
-    }
-   ],
-   "locationIds": [
-    5444,
-    5445,
-    2688,
-    2689,
-    2691,
-    2692,
-    2696,
-    2737,
-    2738,
-    2739,
-    2740,
-    2741,
-    2749,
-    2755,
-    3141,
-    3143,
-    3144,
-    3145,
-    3146,
-    3147,
-    3149,
-    3150,
-    3151,
-    3152,
-    3153,
-    3154,
-    3155,
-    3156,
-    3158,
-    3161,
-    3165,
-    3166,
-    3167,
-    3171,
-    3176,
-    3178,
-    3179,
-    3180,
-    3181,
-    3182,
-    3183,
-    3184,
-    3185,
-    3186,
-    3187,
-    3194,
-    3195,
-    3196,
-    3197,
-    3198,
-    3199,
-    3201,
-    3202,
-    3203,
-    3204,
-    3205,
-    3206,
-    3207,
-    3209,
-    3210,
-    3211,
-    3213,
-    3214,
-    3215,
-    3216,
-    3217,
-    3218,
-    3219,
-    3220,
-    3222,
-    3223,
-    3224,
-    3225,
-    3226,
-    3227,
-    3228,
-    3229,
-    3230,
-    3232,
-    3233,
-    3234,
-    3235,
-    3237,
-    3238,
-    3239,
-    3240,
-    3241,
-    3242,
-    3243,
-    3244,
-    3245,
-    3246,
-    3247,
-    3248,
-    3249,
-    3250,
-    3251,
-    3252,
-    3253,
-    3254,
-    3255,
-    3256,
-    3257,
-    3258,
-    3259,
-    3260,
-    3261,
-    3262,
-    3263,
-    3264,
-    3265,
-    3266,
-    3267,
-    3268,
-    3269,
-    3270,
-    3271,
-    3272,
-    3273,
-    3275,
-    3276,
-    3277,
-    3278,
-    3279,
-    3280,
-    3281,
-    3282,
-    3288,
-    3289,
-    3290,
-    3291,
-    3292,
-    3293,
-    3294,
-    3295,
-    3296,
-    3297,
-    3298,
-    3299,
-    3300,
-    3780
-   ],
-   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/hs8ktBLdjNwMn2e/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/hs8ktBLdjNwMn2e/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -63.35,
-    "s": -27.98,
-    "e": -61.63,
-    "n": -26.47
    }
   },
   {
@@ -617,6 +377,87 @@
     "s": -36.19,
     "e": -64.63,
     "n": -34.82
+   }
+  },
+  {
+   "id": 35208,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS.",
+   "severity": "N",
+   "from": "2026-12-19T01:58:00-03:00",
+   "to": "2026-12-19T02:58:00-03:00",
+   "region": "Sector Norte",
+   "zones": [
+    "SANTIAGO DEL ESTERO: Figueroa - Robles - San Martin - Sarmiento - Silipica."
+   ],
+   "provinces": [
+    {
+     "id": 86,
+     "name": "Santiago del Estero"
+    }
+   ],
+   "locationIds": [
+    3037,
+    3038,
+    3039,
+    3040,
+    3041,
+    3042,
+    3043,
+    3062,
+    3063,
+    3064,
+    3407,
+    3408,
+    3409,
+    3410,
+    3411,
+    3412,
+    3413,
+    3414,
+    3415,
+    3417,
+    3438,
+    3439,
+    3440,
+    3441,
+    3442,
+    3443,
+    3444,
+    3445,
+    3446,
+    3447,
+    3466,
+    3467,
+    3468,
+    3469,
+    3470,
+    3471,
+    3472,
+    3494,
+    3495,
+    3496
+   ],
+   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/1GJ253vQNg6tH4l/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/1GJ253vQNg6tH4l/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -64.16,
+    "s": -28.32,
+    "e": -63.43,
+    "n": -27.76
    }
   }
  ]
