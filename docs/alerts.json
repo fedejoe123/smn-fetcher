@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-19T20:00:25.376Z",
- "count": 6,
- "acpCount": 6,
+ "generated": "2026-12-19T20:15:15.937Z",
+ "count": 5,
+ "acpCount": 5,
  "satCount": 0,
  "ok": true,
  "acpStatus": 200,
@@ -15,62 +15,6 @@
  },
  "source": "home-flaresolverr",
  "alerts": [
-  {
-   "id": 35225,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-19T15:06:00-03:00",
-   "to": "2026-12-19T17:06:00-03:00",
-   "region": "Sector Centro",
-   "zones": [
-    "LA PAMPA: Parera - Realico."
-   ],
-   "provinces": [
-    {
-     "id": 42,
-     "name": "La Pampa"
-    }
-   ],
-   "locationIds": [
-    8773,
-    8774,
-    8775,
-    8778,
-    8779,
-    8780,
-    8781,
-    8782,
-    8783,
-    8791,
-    8792,
-    8793,
-    8796,
-    8797,
-    8811
-   ],
-   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/OboZqFnW0GEvCJk/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/OboZqFnW0GEvCJk/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -64.94,
-    "s": -35.44,
-    "e": -63.96,
-    "n": -35.01
-   }
-  },
   {
    "id": 35227,
    "source": "acp",
