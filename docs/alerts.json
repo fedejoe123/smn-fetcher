@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-19T22:45:15.820Z",
- "count": 7,
- "acpCount": 6,
+ "generated": "2026-12-19T23:00:26.409Z",
+ "count": 6,
+ "acpCount": 5,
  "satCount": 1,
  "ok": true,
  "acpStatus": 200,
@@ -125,50 +125,6 @@
     "s": -39.04,
     "e": -59.62,
     "n": -38.59
-   }
-  },
-  {
-   "id": 35236,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON RAFAGAS.",
-   "severity": "N",
-   "from": "2026-12-19T18:49:00-03:00",
-   "to": "2026-12-19T19:49:00-03:00",
-   "region": "Sector Centro",
-   "zones": [
-    "BUENOS AIRES: Loberia - Necochea - San Cayetano."
-   ],
-   "provinces": [
-    {
-     "id": 6,
-     "name": "Buenos Aires"
-    }
-   ],
-   "locationIds": [
-    4502,
-    4503,
-    4504
-   ],
-   "instructions": "1- Retirá o asegurá objetos que puedan ser arrastrados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n4- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes.\n5- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n6- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n7- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/fQWRzpsybVFJY29/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/fQWRzpsybVFJY29/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -59.59,
-    "s": -38.88,
-    "e": -58.22,
-    "n": -38.44
    }
   },
   {
