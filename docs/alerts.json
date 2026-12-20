@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-20T15:45:16.164Z",
- "count": 0,
- "acpCount": 0,
+ "generated": "2026-12-20T16:00:16.146Z",
+ "count": 1,
+ "acpCount": 1,
  "satCount": 0,
  "ok": true,
  "acpStatus": 200,
@@ -14,5 +14,59 @@
   "emitted": 0
  },
  "source": "home-flaresolverr",
- "alerts": []
+ "alerts": [
+  {
+   "id": 35263,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-20T12:54:00-03:00",
+   "to": "2026-12-20T13:54:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "BUENOS AIRES: Chascomus - Punta Indio.",
+    "RIO DE LA PLATA: Rio de la Plata Exterior - Rio de la Plata Interior."
+   ],
+   "provinces": [
+    {
+     "id": 6,
+     "name": "Buenos Aires"
+    }
+   ],
+   "locationIds": [
+    3808,
+    3809,
+    3815,
+    3816,
+    3826,
+    3828,
+    3829,
+    3830,
+    3831,
+    3832,
+    3833
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/Z4qjmfWFsySbYRr/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/Z4qjmfWFsySbYRr/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -58.09,
+    "s": -35.71,
+    "e": -57.07,
+    "n": -35.24
+   }
+  }
+ ]
 }
