@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-20T04:00:15.927Z",
- "count": 4,
- "acpCount": 3,
+ "generated": "2026-12-20T04:15:25.453Z",
+ "count": 5,
+ "acpCount": 4,
  "satCount": 1,
  "ok": true,
  "acpStatus": 200,
@@ -266,6 +266,67 @@
     "s": -36.41,
     "e": -63.87,
     "n": -34.26
+   }
+  },
+  {
+   "id": 35248,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS.",
+   "severity": "N",
+   "from": "2026-12-20T01:03:00-03:00",
+   "to": "2026-12-20T02:03:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "BUENOS AIRES: 9 de Julio - Bragado - Gral Viamonte - Junin - Lincoln."
+   ],
+   "provinces": [
+    {
+     "id": 6,
+     "name": "Buenos Aires"
+    }
+   ],
+   "locationIds": [
+    3857,
+    3897,
+    3900,
+    3908,
+    3909,
+    3910,
+    3913,
+    3919,
+    3950,
+    3965,
+    3966,
+    3978,
+    3979,
+    3980,
+    4684,
+    4685,
+    4720,
+    4727,
+    4728,
+    4729
+   ],
+   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/3sr2UCJ8j4Gv0tb/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/3sr2UCJ8j4Gv0tb/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -61.55,
+    "s": -35.36,
+    "e": -60.49,
+    "n": -34.67
    }
   },
   {
