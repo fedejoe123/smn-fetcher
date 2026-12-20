@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T08:45:17.777Z",
+ "generated": "2026-12-20T09:00:18.264Z",
  "source": "home-flaresolverr",
  "location": {
   "name": "Parque Patricios",
@@ -29,64 +29,39 @@
   "line": "Ahora: 24C, Algo nublado con tormenta sin precipitacion, hum 75%, v"
  },
  "lines": [
-  "Dom 20/12: 23/30C Chaparrones, lluvia 70%, v NE",
-  "Lun 21/12: 21/30C Tormentas aisladas, lluvia 70%, v NE",
-  "Mar 22/12: 22/31C Mayormente nublado, lluvia 10%, v E",
+  "Dom 20/12: 22/31C Mayormente nublado, lluvia 40%, v NE",
+  "Lun 21/12: 23/32C Tormentas aisladas, lluvia 70%, v NE",
+  "Mar 22/12: 22/31C Tormentas aisladas, lluvia 40%, v E",
   "Mie 23/12: 22/29C Mayormente nublado, lluvia 10%, v SO",
   "Jue 24/12: 22/29C Mayormente nublado, v NE",
   "Vie 25/12: 21/29C Parcialmente nublado, v SO",
   "Sab 26/12: 20/30C Parcialmente nublado, v SO"
  ],
- "compact": "Hoy 23/30 lluv; Lun 21/30 torm",
+ "compact": "Hoy 22/31 nub; Lun 23/32 torm",
  "dias": 7,
  "fileDate": "2026-12-20",
  "forecast": [
   {
    "date": "2026-12-20",
-   "temp_min": 23,
-   "temp_max": 30,
+   "temp_min": 22,
+   "temp_max": 31,
    "humidity_min": 58,
    "humidity_max": 96,
-   "early_morning": {
-    "humidity": 87,
-    "rain_prob_range": [
-     40,
-     70
-    ],
-    "gust_range": null,
-    "temperature": 23,
-    "visibility": "Muy mala",
-    "rain06h": 3.1,
-    "feels_like": null,
-    "weather": {
-     "description": "Tormentas fuertes",
-     "id": 89
-    },
-    "wind": {
-     "direction": "N",
-     "deg": 22.5,
-     "speed_range": [
-      13,
-      22
-     ]
-    },
-    "river": null,
-    "border": null
-   },
+   "early_morning": null,
    "morning": {
     "humidity": 96,
     "rain_prob_range": [
-     40,
-     70
+     10,
+     40
     ],
     "gust_range": null,
-    "temperature": 23,
-    "visibility": "Muy mala",
+    "temperature": 25,
+    "visibility": "Regular",
     "rain06h": 17.1,
     "feels_like": null,
     "weather": {
-     "description": "Tormentas fuertes",
-     "id": 89
+     "description": "Tormentas aisladas",
+     "id": 76
     },
     "wind": {
      "direction": "N",
@@ -102,17 +77,17 @@
    "afternoon": {
     "humidity": 58,
     "rain_prob_range": [
-     10,
-     40
+     0,
+     10
     ],
     "gust_range": null,
-    "temperature": 30,
-    "visibility": "Regular",
+    "temperature": 31,
+    "visibility": "Buena",
     "rain06h": 0.6,
     "feels_like": null,
     "weather": {
-     "description": "Chaparrones",
-     "id": 74
+     "description": "Mayormente nublado",
+     "id": 37
     },
     "wind": {
      "direction": "NE",
@@ -132,7 +107,7 @@
      0
     ],
     "gust_range": null,
-    "temperature": 23,
+    "temperature": 25,
     "visibility": "Buena",
     "rain06h": 0,
     "feels_like": null,
@@ -154,18 +129,18 @@
   },
   {
    "date": "2026-12-21",
-   "temp_min": 21,
-   "temp_max": 30,
+   "temp_min": 23,
+   "temp_max": 32,
    "humidity_min": 33,
    "humidity_max": 78,
    "early_morning": {
     "humidity": 78,
     "rain_prob_range": [
      0,
-     0
+     10
     ],
     "gust_range": null,
-    "temperature": 22,
+    "temperature": 23,
     "visibility": "Buena",
     "rain06h": 0,
     "feels_like": null,
@@ -187,17 +162,17 @@
    "morning": {
     "humidity": 65,
     "rain_prob_range": [
-     0,
-     10
+     10,
+     40
     ],
     "gust_range": null,
-    "temperature": 21,
-    "visibility": "Buena",
+    "temperature": 26,
+    "visibility": "Regular",
     "rain06h": 0,
     "feels_like": null,
     "weather": {
-     "description": "Mayormente nublado",
-     "id": 37
+     "description": "Tormentas aisladas",
+     "id": 76
     },
     "wind": {
      "direction": "NE",
@@ -217,7 +192,7 @@
      40
     ],
     "gust_range": null,
-    "temperature": 30,
+    "temperature": 32,
     "visibility": "Regular",
     "rain06h": 0,
     "feels_like": null,
@@ -229,8 +204,8 @@
      "direction": "NE",
      "deg": 45,
      "speed_range": [
-      23,
-      31
+      13,
+      22
      ]
     },
     "river": null,
@@ -243,13 +218,13 @@
      70
     ],
     "gust_range": null,
-    "temperature": 24,
-    "visibility": "Mala",
+    "temperature": 26,
+    "visibility": "Regular",
     "rain06h": 0,
     "feels_like": null,
     "weather": {
-     "description": "Tormentas",
-     "id": 81
+     "description": "Tormentas aisladas",
+     "id": 76
     },
     "wind": {
      "direction": "N",
@@ -274,7 +249,7 @@
     "humidity": 84,
     "rain_prob_range": [
      0,
-     10
+     0
     ],
     "gust_range": null,
     "temperature": 22,
@@ -299,17 +274,17 @@
    "afternoon": {
     "humidity": 86,
     "rain_prob_range": [
-     0,
-     10
+     10,
+     40
     ],
     "gust_range": null,
     "temperature": 31,
-    "visibility": "Buena",
+    "visibility": "Regular",
     "rain06h": 57.9,
     "feels_like": null,
     "weather": {
-     "description": "Mayormente nublado",
-     "id": 37
+     "description": "Tormentas aisladas",
+     "id": 76
     },
     "wind": {
      "direction": "E",
