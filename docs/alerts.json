@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-20T02:30:16.026Z",
- "count": 4,
- "acpCount": 3,
+ "generated": "2026-12-20T02:45:15.884Z",
+ "count": 5,
+ "acpCount": 4,
  "satCount": 1,
  "ok": true,
  "acpStatus": 200,
@@ -224,6 +224,54 @@
     "s": -35.42,
     "e": -65.17,
     "n": -34.24
+   }
+  },
+  {
+   "id": 35246,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-19T23:32:00-03:00",
+   "to": "2026-12-20T01:32:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "LA PAMPA: Curaco - Limay Mahuida - Puelen."
+   ],
+   "provinces": [
+    {
+     "id": 42,
+     "name": "La Pampa"
+    }
+   ],
+   "locationIds": [
+    8867,
+    8876,
+    8877,
+    8878,
+    8879,
+    8880,
+    8881
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrastrados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes.\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n6- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n7- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/VcZ4OG1Be0DtUnX/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/VcZ4OG1Be0DtUnX/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -68.17,
+    "s": -38.1,
+    "e": -66.1,
+    "n": -37.03
    }
   },
   {
