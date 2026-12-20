@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-20T20:30:16.186Z",
- "count": 1,
+ "generated": "2026-12-20T20:45:16.216Z",
+ "count": 2,
  "acpCount": 1,
- "satCount": 0,
+ "satCount": 1,
  "ok": true,
  "acpStatus": 200,
  "sat": {
@@ -11,7 +11,7 @@
   ],
   "status": 200,
   "areasMatched": 1,
-  "emitted": 0
+  "emitted": 1
  },
  "source": "home-flaresolverr",
  "alerts": [
@@ -72,6 +72,47 @@
     "e": -64.28,
     "n": -33.22
    }
+  },
+  {
+   "id": "sat-762-2026-12-21-L3",
+   "source": "sat",
+   "event": "Tormentas",
+   "severity": "amarilla",
+   "level": 3,
+   "day": "2026-12-21",
+   "from": "2026-12-21T00:00:00-03:00",
+   "to": "2026-12-21T23:59:59-03:00",
+   "region": "CABA",
+   "zones": [
+    "Ciudad Autonoma de Buenos Aires"
+   ],
+   "provinces": [
+    {
+     "id": 762,
+     "name": "Ciudad Autonoma de Buenos Aires"
+    }
+   ],
+   "locationIds": [
+    762
+   ],
+   "instructions": "1- Evitá salir.\n2- No saques la basura y limpiá desagües y sumideros.\n3- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua\n4- Cerrá y alejate de puertas y ventanas.\n5- Retirá o asegurá objetos que puedan ser arrastrados por el viento.\n6- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n",
+   "description": "El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 40 y 70 mm, que pueden ser superados en forma puntual.",
+   "events": [
+    {
+     "id": 41,
+     "name": "Tormentas",
+     "level": 3,
+     "levels": {
+      "early_morning": 1,
+      "morning": 1,
+      "afternoon": 1,
+      "night": 3
+     }
+    }
+   ],
+   "area_id": 762,
+   "images": [],
+   "bbox": null
   }
  ]
 }
