@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T16:15:34.452Z",
+ "generated": "2026-12-20T16:30:17.731Z",
  "source": "home-flaresolverr",
  "location": {
   "name": "Parque Patricios",
@@ -14,19 +14,19 @@
   "smnDept": "CABA"
  },
  "now": {
-  "date": "2026-12-20T12:00:00-03:00",
-  "temp": 27.7,
-  "humidity": 65,
-  "pressure": 1009.7,
-  "feels_like": 29.5,
+  "date": "2026-12-20T13:00:00-03:00",
+  "temp": 29,
+  "humidity": 63,
+  "pressure": 1009.4,
+  "feels_like": 31.5,
   "visibility": 10,
-  "desc": "Algo nublado",
+  "desc": "Ligeramente nublado",
   "wind": {
-   "direction": "Noreste",
-   "deg": 45,
+   "direction": "Norte",
+   "deg": 360,
    "speed": 8
   },
-  "line": "Ahora: 28C, Algo nublado, hum 65%, v Noreste 8km/h"
+  "line": "Ahora: 29C, Ligeramente nublado, hum 63%, v Norte 8km/h"
  },
  "lines": [
   "Dom 20/12: 22/31C Parcialmente nublado, lluvia 10%, v NE",
