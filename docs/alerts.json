@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-20T06:15:24.696Z",
- "count": 4,
- "acpCount": 3,
+ "generated": "2026-12-20T06:30:16.083Z",
+ "count": 3,
+ "acpCount": 2,
  "satCount": 1,
  "ok": true,
  "acpStatus": 200,
@@ -15,62 +15,6 @@
  },
  "source": "home-flaresolverr",
  "alerts": [
-  {
-   "id": 35249,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-20T01:27:00-03:00",
-   "to": "2026-12-20T03:27:00-03:00",
-   "region": "Sector Centro",
-   "zones": [
-    "LA PAMPA: Atreuco - Curaco - Guatrache - Lihuel Calel - Limay Mahuida - Puelen - Utracan."
-   ],
-   "provinces": [
-    {
-     "id": 42,
-     "name": "La Pampa"
-    }
-   ],
-   "locationIds": [
-    8831,
-    8869,
-    8870,
-    8871,
-    8872,
-    8873,
-    8874,
-    8875,
-    8876,
-    8877,
-    8878,
-    8879,
-    8880,
-    8881,
-    8886
-   ],
-   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/rXfHeip2BujJyIv/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/rXfHeip2BujJyIv/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -67.62,
-    "s": -38.14,
-    "e": -64.05,
-    "n": -36.86
-   }
-  },
   {
    "id": 35253,
    "source": "acp",
