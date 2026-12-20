@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-20T18:45:16.431Z",
- "count": 1,
- "acpCount": 1,
+ "generated": "2026-12-20T19:00:16.148Z",
+ "count": 2,
+ "acpCount": 2,
  "satCount": 0,
  "ok": true,
  "acpStatus": 200,
@@ -61,6 +61,58 @@
     "s": -37.71,
     "e": -57.83,
     "n": -36.68
+   }
+  },
+  {
+   "id": 35268,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-20T15:47:00-03:00",
+   "to": "2026-12-20T16:47:00-03:00",
+   "region": "Sector Norte",
+   "zones": [
+    "ENTRE RIOS: Federal - La Paz - S. J. de Feliciano."
+   ],
+   "provinces": [
+    {
+     "id": 30,
+     "name": "Entre Ríos"
+    }
+   ],
+   "locationIds": [
+    7506,
+    7507,
+    7509,
+    7510,
+    7519,
+    7520,
+    7521,
+    7536,
+    7595,
+    7596,
+    7597
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/Grgx2HLAsWye5mF/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/Grgx2HLAsWye5mF/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -59.35,
+    "s": -31.19,
+    "e": -58.5,
+    "n": -30.53
    }
   }
  ]
