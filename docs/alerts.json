@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-20T21:00:16.708Z",
- "count": 1,
- "acpCount": 0,
+ "generated": "2026-12-20T21:15:28.209Z",
+ "count": 3,
+ "acpCount": 2,
  "satCount": 1,
  "ok": true,
  "acpStatus": 200,
@@ -15,6 +15,102 @@
  },
  "source": "home-flaresolverr",
  "alerts": [
+  {
+   "id": 35270,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-20T18:03:00-03:00",
+   "to": "2026-12-20T19:03:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "BUENOS AIRES: Dolores - Gral Guido - Gral Lavalle - Maipu - Partido de la Costa - Tordillo.",
+    "RIO DE LA PLATA: Rio de la Plata Exterior."
+   ],
+   "provinces": [
+    {
+     "id": 6,
+     "name": "Buenos Aires"
+    }
+   ],
+   "locationIds": [
+    4142,
+    4144,
+    4147,
+    4148,
+    4153,
+    4156,
+    4157,
+    10873
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/lIvwVxoZ1hbA4GU/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/lIvwVxoZ1hbA4GU/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -58.19,
+    "s": -36.94,
+    "e": -56.66,
+    "n": -36.21
+   }
+  },
+  {
+   "id": 35271,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-20T18:09:00-03:00",
+   "to": "2026-12-20T19:09:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "BUENOS AIRES: Balcarce - Gral Alvarado - Gral Pueyrredon - Loberia."
+   ],
+   "provinces": [
+    {
+     "id": 6,
+     "name": "Buenos Aires"
+    }
+   ],
+   "locationIds": [
+    4283,
+    4309,
+    4467,
+    4474,
+    4475
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/sJiLy5SmHVCcb4h/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/sJiLy5SmHVCcb4h/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -58.54,
+    "s": -38.28,
+    "e": -57.71,
+    "n": -37.85
+   }
+  },
   {
    "id": "sat-762-2026-12-21-L3",
    "source": "sat",
