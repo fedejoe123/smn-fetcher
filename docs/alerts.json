@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T20:45:17.561Z",
+ "generated": "2026-12-21T21:00:17.484Z",
  "count": 6,
  "acpCount": 5,
  "satCount": 1,
@@ -499,7 +499,7 @@
      "levels": {
       "early_morning": null,
       "morning": null,
-      "afternoon": 1,
+      "afternoon": null,
       "night": 3
      }
     }
