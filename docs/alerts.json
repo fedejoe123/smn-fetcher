@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-21T07:45:16.484Z",
- "count": 3,
- "acpCount": 2,
+ "generated": "2026-12-21T08:00:16.536Z",
+ "count": 4,
+ "acpCount": 3,
  "satCount": 1,
  "ok": true,
  "acpStatus": 200,
@@ -174,6 +174,61 @@
     "s": -35.01,
     "e": -59.31,
     "n": -33.56
+   }
+  },
+  {
+   "id": 35288,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-21T04:44:00-03:00",
+   "to": "2026-12-21T06:44:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "MENDOZA: Gral Alvear.",
+    "SAN LUIS: Gdor Dupuy."
+   ],
+   "provinces": [
+    {
+     "id": 50,
+     "name": "Mendoza"
+    },
+    {
+     "id": 74,
+     "name": "San Luis"
+    }
+   ],
+   "locationIds": [
+    9285,
+    9286,
+    9287,
+    9542,
+    9543,
+    9560,
+    9562,
+    1784,
+    1786
+   ],
+   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/jpzdOeU9bV7DlGm/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/jpzdOeU9bV7DlGm/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -67.72,
+    "s": -35.2,
+    "e": -66.32,
+    "n": -34.65
    }
   },
   {
