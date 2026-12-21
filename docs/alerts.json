@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-21T00:00:16.295Z",
- "count": 6,
- "acpCount": 5,
+ "generated": "2026-12-21T00:15:27.470Z",
+ "count": 5,
+ "acpCount": 4,
  "satCount": 1,
  "ok": true,
  "acpStatus": 200,
@@ -210,60 +210,6 @@
     "s": -34.61,
     "e": -64.24,
     "n": -33.29
-   }
-  },
-  {
-   "id": 35277,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-20T20:05:00-03:00",
-   "to": "2026-12-20T21:05:00-03:00",
-   "region": "Sector Centro",
-   "zones": [
-    "BUENOS AIRES: Mar Chiquita."
-   ],
-   "provinces": [
-    {
-     "id": 6,
-     "name": "Buenos Aires"
-    }
-   ],
-   "locationIds": [
-    4279,
-    4288,
-    4295,
-    4304,
-    4306,
-    4307,
-    4312,
-    4314,
-    10838,
-    10853,
-    10863,
-    10864,
-    10950
-   ],
-   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/c5CKiWnmb0xMjgr/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/c5CKiWnmb0xMjgr/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -57.77,
-    "s": -37.92,
-    "e": -57.17,
-    "n": -37.35
    }
   },
   {
