@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-21T13:15:25.429Z",
- "count": 2,
- "acpCount": 1,
+ "generated": "2026-12-21T13:30:17.107Z",
+ "count": 1,
+ "acpCount": 0,
  "satCount": 1,
  "ok": true,
  "acpStatus": 200,
@@ -15,120 +15,6 @@
  },
  "source": "home-flaresolverr",
  "alerts": [
-  {
-   "id": 35292,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-21T08:25:00-03:00",
-   "to": "2026-12-21T10:25:00-03:00",
-   "region": "Sector Centro",
-   "zones": [
-    "CORDOBA: Gral Roca - Pres Roque S. Pena.",
-    "SAN LUIS: Gdor Dupuy - Gral Pedernera - Juan M. de Pueyrredon.",
-    "LA PAMPA: Chapaleufu - Parera - Realico - Trenel."
-   ],
-   "provinces": [
-    {
-     "id": 42,
-     "name": "La Pampa"
-    },
-    {
-     "id": 74,
-     "name": "San Luis"
-    },
-    {
-     "id": 14,
-     "name": "Córdoba"
-    }
-   ],
-   "locationIds": [
-    8766,
-    8767,
-    8773,
-    8774,
-    8775,
-    8776,
-    8777,
-    8778,
-    8779,
-    8780,
-    8781,
-    8782,
-    8783,
-    8791,
-    8792,
-    8793,
-    8794,
-    8795,
-    8811,
-    1498,
-    1499,
-    1501,
-    1502,
-    1503,
-    1504,
-    1507,
-    1772,
-    1773,
-    1775,
-    1784,
-    1785,
-    1786,
-    7068,
-    7069,
-    7070,
-    7071,
-    7072,
-    7076,
-    7079,
-    7080,
-    7082,
-    7083,
-    7108,
-    7109,
-    7110,
-    7111,
-    7112,
-    7113,
-    7114,
-    7115,
-    7116,
-    7117,
-    7118,
-    7119,
-    7120,
-    7121,
-    7139,
-    7140,
-    7141,
-    7142,
-    7143,
-    7144,
-    7145
-   ],
-   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/gCxi1DHjkpeT9I2/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/gCxi1DHjkpeT9I2/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -66.75,
-    "s": -35.67,
-    "e": -63.81,
-    "n": -34.28
-   }
-  },
   {
    "id": "sat-762-2026-12-21-L3",
    "source": "sat",
