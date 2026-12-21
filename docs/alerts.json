@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-21T12:30:16.697Z",
- "count": 3,
- "acpCount": 2,
+ "generated": "2026-12-21T12:45:16.686Z",
+ "count": 2,
+ "acpCount": 1,
  "satCount": 1,
  "ok": true,
  "acpStatus": 200,
@@ -130,49 +130,6 @@
    }
   },
   {
-   "id": 35293,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-21T08:30:00-03:00",
-   "to": "2026-12-21T09:30:00-03:00",
-   "region": "Sector Centro",
-   "zones": [
-    "ENTRE RIOS: Gualeguaychu."
-   ],
-   "provinces": [
-    {
-     "id": 30,
-     "name": "Entre Ríos"
-    }
-   ],
-   "locationIds": [
-    7844,
-    7867
-   ],
-   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/URtMynzqJAmLk2b/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/URtMynzqJAmLk2b/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -58.81,
-    "s": -33.53,
-    "e": -58.15,
-    "n": -32.98
-   }
-  },
-  {
    "id": "sat-762-2026-12-21-L3",
    "source": "sat",
    "event": "Tormentas",
@@ -203,7 +160,7 @@
      "level": 3,
      "levels": {
       "early_morning": null,
-      "morning": 3,
+      "morning": 1,
       "afternoon": 1,
       "night": 3
      }
