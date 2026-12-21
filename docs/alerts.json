@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T00:15:27.470Z",
+ "generated": "2026-12-21T00:30:16.251Z",
  "count": 5,
  "acpCount": 4,
  "satCount": 1,
@@ -60,60 +60,6 @@
     "s": -37.59,
     "e": -65.39,
     "n": -36.52
-   }
-  },
-  {
-   "id": 35275,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-20T19:20:00-03:00",
-   "to": "2026-12-20T21:20:00-03:00",
-   "region": "Sector Centro",
-   "zones": [
-    "SAN LUIS: Cnel Pringles - Gral Pedernera - Juan M. de Pueyrredon."
-   ],
-   "provinces": [
-    {
-     "id": 74,
-     "name": "San Luis"
-    }
-   ],
-   "locationIds": [
-    1717,
-    1718,
-    1719,
-    1723,
-    1731,
-    1748,
-    1749,
-    1754,
-    1755,
-    1756,
-    1757,
-    1765,
-    1771
-   ],
-   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/9JF5MVruzneqiwZ/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/9JF5MVruzneqiwZ/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -66.37,
-    "s": -33.77,
-    "e": -65.16,
-    "n": -33.09
    }
   },
   {
@@ -263,6 +209,75 @@
     "s": -36.84,
     "e": -65.13,
     "n": -36.04
+   }
+  },
+  {
+   "id": 35279,
+   "source": "acp",
+   "event": "TORMENTAS SEVERAS CON CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-20T21:13:00-03:00",
+   "to": "2026-12-20T23:13:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "CORDOBA: Rio Cuarto."
+   ],
+   "provinces": [
+    {
+     "id": 14,
+     "name": "Córdoba"
+    }
+   ],
+   "locationIds": [
+    6866,
+    6867,
+    6969,
+    6970,
+    6971,
+    6972,
+    6973,
+    6984,
+    6985,
+    6987,
+    7006,
+    7007,
+    7008,
+    7021,
+    7048,
+    7049,
+    7050,
+    7051,
+    7052,
+    7053,
+    7054,
+    7055,
+    7056,
+    7058,
+    7059,
+    7060,
+    7061,
+    7062
+   ],
+   "instructions": "1- Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones.\n2- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n3- Evitá circular por calles inundadas o afectadas.\n4- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes.\n5- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n6- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n7- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/JVIioKYmP3uX4jM/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/JVIioKYmP3uX4jM/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -65.11,
+    "s": -33.81,
+    "e": -64.07,
+    "n": -32.52
    }
   },
   {
