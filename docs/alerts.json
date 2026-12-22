@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-22T04:15:26.949Z",
- "count": 7,
- "acpCount": 7,
+ "generated": "2026-12-22T04:30:17.532Z",
+ "count": 8,
+ "acpCount": 8,
  "satCount": 0,
  "ok": true,
  "acpStatus": 200,
@@ -1056,6 +1056,80 @@
     "s": -30.62,
     "e": -57.99,
     "n": -28.86
+   }
+  },
+  {
+   "id": 35347,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-22T01:26:00-03:00",
+   "to": "2026-12-22T03:26:00-03:00",
+   "region": "Sector Norte",
+   "zones": [
+    "SAN LUIS: Ayacucho - Belgrano - Chacabuco - Cnel Pringles - Juan M. de Pueyrredon - Ldor Gral San Martin."
+   ],
+   "provinces": [
+    {
+     "id": 74,
+     "name": "San Luis"
+    }
+   ],
+   "locationIds": [
+    1537,
+    1545,
+    1546,
+    1547,
+    1548,
+    1549,
+    1550,
+    1551,
+    1554,
+    1557,
+    1558,
+    1595,
+    1596,
+    1597,
+    1598,
+    1615,
+    1616,
+    1618,
+    1619,
+    1637,
+    1638,
+    1639,
+    1640,
+    1643,
+    1644,
+    1645,
+    1646,
+    1647,
+    1683,
+    1686,
+    1688,
+    10687,
+    10867
+   ],
+   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/WBODt5SQGw0hx8M/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/WBODt5SQGw0hx8M/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -66.44,
+    "s": -32.91,
+    "e": -64.93,
+    "n": -32.51
    }
   }
  ]
