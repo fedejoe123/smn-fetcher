@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T02:45:19.262Z",
+ "generated": "2026-12-22T03:15:27.055Z",
  "source": "home-flaresolverr",
  "location": {
   "name": "Parque Patricios",
@@ -14,22 +14,21 @@
   "smnDept": "CABA"
  },
  "now": {
-  "date": "2026-12-21T23:00:00-03:00",
-  "temp": 25.6,
-  "humidity": 77,
-  "pressure": 1004,
+  "date": "2026-12-22T00:00:00-03:00",
+  "temp": 25.8,
+  "humidity": 80,
+  "pressure": 1002.6,
   "feels_like": null,
-  "visibility": 9,
-  "desc": "Nublado con lluvia débil",
+  "visibility": 10,
+  "desc": "Nublado con lluvia en la hora anterior",
   "wind": {
-   "direction": "Norte",
-   "deg": 360,
-   "speed": 10
+   "direction": "Sudeste",
+   "deg": 135,
+   "speed": 4
   },
-  "line": "Ahora: 26C, Nublado con lluvia debil, hum 77%, v Norte 10km/h"
+  "line": "Ahora: 26C, Nublado con lluvia en la hora anterior, hum 80%, v Sude"
  },
  "lines": [
-  "Lun 21/12: 26/26C Tormentas fuertes, lluvia 70%, v N",
   "Mar 22/12: 23/31C Tormentas aisladas, lluvia 40%, v E",
   "Mie 23/12: 22/30C Mayormente nublado, lluvia 40%, v NE",
   "Jue 24/12: 23/30C Parcialmente nublado, lluvia 40%, v NE",
@@ -38,46 +37,10 @@
   "Dom 27/12: 20/30C Parcialmente nublado, v NE",
   "Lun 28/12: 20/31C Parcialmente nublado, v N"
  ],
- "compact": "Hoy 26/26 torm; Mar 23/31 torm",
- "dias": 8,
- "fileDate": "2026-12-21",
+ "compact": "Hoy 23/31 torm; Mie 22/30 nub",
+ "dias": 7,
+ "fileDate": "2026-12-22",
  "forecast": [
-  {
-   "date": "2026-12-21",
-   "temp_min": null,
-   "temp_max": null,
-   "humidity_min": null,
-   "humidity_max": null,
-   "early_morning": null,
-   "morning": null,
-   "afternoon": null,
-   "night": {
-    "humidity": 73,
-    "rain_prob_range": [
-     40,
-     70
-    ],
-    "gust_range": null,
-    "temperature": 26,
-    "visibility": "Muy mala",
-    "rain06h": 0,
-    "feels_like": null,
-    "weather": {
-     "description": "Tormentas fuertes",
-     "id": 89
-    },
-    "wind": {
-     "direction": "N",
-     "deg": 22.5,
-     "speed_range": [
-      13,
-      22
-     ]
-    },
-    "river": null,
-    "border": null
-   }
-  },
   {
    "date": "2026-12-22",
    "temp_min": 23,
