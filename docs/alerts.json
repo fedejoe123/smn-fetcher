@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-22T09:00:17.147Z",
- "count": 4,
+ "generated": "2026-12-22T09:15:29.408Z",
+ "count": 5,
  "acpCount": 4,
- "satCount": 0,
+ "satCount": 1,
  "ok": true,
  "acpStatus": 200,
  "sat": {
@@ -11,7 +11,7 @@
   ],
   "status": 200,
   "areasMatched": 1,
-  "emitted": 0
+  "emitted": 1
  },
  "source": "home-flaresolverr",
  "alerts": [
@@ -239,76 +239,6 @@
    }
   },
   {
-   "id": 35362,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-22T05:08:00-03:00",
-   "to": "2026-12-22T06:08:00-03:00",
-   "region": "Sector Norte",
-   "zones": [
-    "CORDOBA: Colon - Rio Primero - Totoral."
-   ],
-   "provinces": [
-    {
-     "id": 14,
-     "name": "Córdoba"
-    }
-   ],
-   "locationIds": [
-    6253,
-    6269,
-    6270,
-    6271,
-    6272,
-    6300,
-    6335,
-    6449,
-    6450,
-    6452,
-    6472,
-    6473,
-    6474,
-    6475,
-    6476,
-    6477,
-    6478,
-    6479,
-    6494,
-    6495,
-    6496,
-    6497,
-    6498,
-    6499,
-    6509,
-    6510,
-    6512,
-    6513,
-    6527
-   ],
-   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/yR2eJf8uWtAVH5K/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/yR2eJf8uWtAVH5K/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -64.08,
-    "s": -31.33,
-    "e": -63.21,
-    "n": -30.82
-   }
-  },
-  {
    "id": 35363,
    "source": "acp",
    "event": "TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO.",
@@ -524,6 +454,141 @@
     "e": -58.02,
     "n": -28.82
    }
+  },
+  {
+   "id": 35364,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-22T06:13:00-03:00",
+   "to": "2026-12-22T08:13:00-03:00",
+   "region": "Sector Norte",
+   "zones": [
+    "CORDOBA: Calamuchita - San alberto - San Javier - Santa Maria - Tercero Arriba."
+   ],
+   "provinces": [
+    {
+     "id": 14,
+     "name": "Córdoba"
+    }
+   ],
+   "locationIds": [
+    6392,
+    6393,
+    6394,
+    6395,
+    6430,
+    6431,
+    6432,
+    6433,
+    6637,
+    6643,
+    6644,
+    6703,
+    6704,
+    6705,
+    6706,
+    6707,
+    6708,
+    6709,
+    6710,
+    6711,
+    6712,
+    6783,
+    6840,
+    6841,
+    6842,
+    6843,
+    6844,
+    6845,
+    6846,
+    6847,
+    6848,
+    6849,
+    6850,
+    6851,
+    6852,
+    6884,
+    6887,
+    6951,
+    6952,
+    6953,
+    6954,
+    6955,
+    6956,
+    6957,
+    6958,
+    6959,
+    10769,
+    10770,
+    10771,
+    10772,
+    10774,
+    10777,
+    10782
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/7kUgXM9CmBwyjFL/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/7kUgXM9CmBwyjFL/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -65.06,
+    "s": -32.27,
+    "e": -64.04,
+    "n": -31.75
+   }
+  },
+  {
+   "id": "sat-762-2026-12-22-L3",
+   "source": "sat",
+   "event": "Tormentas",
+   "severity": "amarilla",
+   "level": 3,
+   "day": "2026-12-22",
+   "from": "2026-12-22T00:00:00-03:00",
+   "to": "2026-12-22T23:59:59-03:00",
+   "region": "CABA",
+   "zones": [
+    "Ciudad Autonoma de Buenos Aires"
+   ],
+   "provinces": [
+    {
+     "id": 762,
+     "name": "Ciudad Autonoma de Buenos Aires"
+    }
+   ],
+   "locationIds": [
+    762
+   ],
+   "instructions": "1- Evitá salir.\n2- No saques la basura y limpiá desagües y sumideros.\n3- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua\n4- Cerrá y alejate de puertas y ventanas.\n5- Retirá o asegurá objetos que puedan ser arrastrados por el viento.\n6- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n",
+   "description": "El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 40 y 70 mm, que pueden ser superados en forma puntual.",
+   "events": [
+    {
+     "id": 41,
+     "name": "Tormentas",
+     "level": 3,
+     "levels": {
+      "early_morning": null,
+      "morning": 1,
+      "afternoon": 1,
+      "night": 3
+     }
+    }
+   ],
+   "area_id": 762,
+   "images": [],
+   "bbox": null
   }
  ]
 }
