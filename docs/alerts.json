@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T01:00:16.912Z",
+ "generated": "2026-12-22T01:15:27.232Z",
  "count": 9,
  "acpCount": 8,
  "satCount": 1,
@@ -422,16 +422,105 @@
    }
   },
   {
-   "id": 35320,
+   "id": 35331,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS.",
+   "severity": "N",
+   "from": "2026-12-21T21:58:00-03:00",
+   "to": "2026-12-21T22:58:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "BUENOS AIRES: Almirante Brown - Berazategui - Berisso - Brandsen - Ensenada - Esteban Echeverria - Florencio Varela - La Plata - Lomas de Zamora - Pte Peron - Quilmes - San Vicente."
+   ],
+   "provinces": [
+    {
+     "id": 6,
+     "name": "Buenos Aires"
+    }
+   ],
+   "locationIds": [
+    3804,
+    3805,
+    4841,
+    4855,
+    4856,
+    4857,
+    4858,
+    4859,
+    4860,
+    4861,
+    4866,
+    4869,
+    4870,
+    4873,
+    4874,
+    4876,
+    4878,
+    4879,
+    10552,
+    10566,
+    10567,
+    10568,
+    10569,
+    10570,
+    10571,
+    10572,
+    10577,
+    10578,
+    10579,
+    10580,
+    10581,
+    10582,
+    10587,
+    10588,
+    10589,
+    10590,
+    10591,
+    10592,
+    10593,
+    10595,
+    10598,
+    10599,
+    10616,
+    10617,
+    10618,
+    10632,
+    10633,
+    10634
+   ],
+   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/xrAsJ2H7oeM58pF/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/xrAsJ2H7oeM58pF/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -58.54,
+    "s": -35.14,
+    "e": -57.83,
+    "n": -34.69
+   }
+  },
+  {
+   "id": 35332,
    "source": "acp",
    "event": "TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO.",
    "severity": "N",
-   "from": "2026-12-21T20:04:00-03:00",
-   "to": "2026-12-21T22:04:00-03:00",
+   "from": "2026-12-21T22:03:00-03:00",
+   "to": "2026-12-22T00:03:00-03:00",
    "region": "Sector Centro",
    "zones": [
-    "SANTA FE: Belgrano - San Martin.",
-    "CORDOBA: Gral San Martin - Marcos Juarez - Rio Segundo - San Justo - Tercero Arriba - Union."
+    "SANTA FE: San Martin.",
+    "CORDOBA: Gral San Martin - Marcos Juarez - Rio Primero - Rio Segundo - San Justo - Tercero Arriba - Union."
    ],
    "provinces": [
     {
@@ -444,36 +533,69 @@
     }
    ],
    "locationIds": [
+    2121,
     2122,
     2123,
     2154,
-    2157,
     2238,
     2239,
     2240,
-    2241,
-    2242,
-    2246,
-    2250,
-    2252,
-    2253,
-    2254,
-    2255,
+    6485,
+    6486,
+    6487,
+    6488,
+    6489,
+    6490,
+    6491,
+    6503,
+    6504,
+    6505,
+    6506,
+    6507,
+    6508,
+    6512,
+    6513,
+    6514,
+    6515,
+    6516,
+    6517,
+    6518,
+    6519,
+    6521,
+    6522,
+    6523,
     6524,
     6525,
+    6526,
+    6529,
+    6530,
+    6532,
+    6533,
+    6534,
     6535,
     6536,
     6537,
+    6539,
+    6540,
     6541,
     6542,
     6543,
+    6544,
+    6545,
+    6546,
+    6547,
+    6549,
+    6550,
+    6551,
     6552,
+    6556,
+    6557,
+    6558,
     6567,
+    6569,
     6786,
     6787,
     6788,
-    6789,
-    6790,
     6791,
     6792,
     6793,
@@ -484,58 +606,27 @@
     6798,
     6799,
     6800,
-    6801,
-    6802,
-    6803,
-    6804,
-    6808,
-    6809,
-    6810,
-    6811,
-    6817,
-    6818,
-    6819,
     6820,
-    6822,
-    6823,
-    6824,
-    6825,
-    6826,
-    6827,
-    6828,
-    6829,
-    6833,
-    6834,
-    6835,
     6836,
     6837,
-    6839,
-    6894,
+    6879,
+    6883,
     6895,
     6896,
     6897,
-    6898,
-    6899,
-    6900,
-    6901,
-    6902,
-    6903,
-    6904,
-    6905,
-    6908,
-    6909,
-    6910,
-    6921
+    7149,
+    10780,
+    10784
    ],
    "instructions": "1- Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n4- Alejate de zonas inundables y no ingreses en calles anegadas.\n5- Retirá o asegurá objetos que puedan ser arrastrados por el viento.\n6- Cerrá y alejate de puertas y ventanas.\n7-  No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes.\n8- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n9- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n10- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
    "images": [
     {
      "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/vWqEPk1jgf76FK4/avi_gral.gif"
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/iVoxvmZptkPMndY/avi_gral.gif"
     },
     {
      "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/vWqEPk1jgf76FK4/aviso.gif"
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/iVoxvmZptkPMndY/aviso.gif"
     },
     {
      "title": "topes_nubosos",
@@ -543,77 +634,10 @@
     }
    ],
    "bbox": {
-    "w": -63.5,
-    "s": -32.92,
-    "e": -61.56,
-    "n": -31.62
-   }
-  },
-  {
-   "id": 35321,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-21T20:12:00-03:00",
-   "to": "2026-12-21T22:12:00-03:00",
-   "region": "Sector Centro",
-   "zones": [
-    "BUENOS AIRES: A. Gonzales Chaves - Balcarce - Gral Alvarado - Loberia - Necochea - San Cayetano - Tres Arroyos."
-   ],
-   "provinces": [
-    {
-     "id": 6,
-     "name": "Buenos Aires"
-    }
-   ],
-   "locationIds": [
-    4461,
-    4463,
-    4465,
-    4466,
-    4467,
-    4469,
-    4474,
-    4489,
-    4491,
-    4492,
-    4493,
-    4494,
-    4495,
-    4496,
-    4497,
-    4498,
-    4499,
-    4500,
-    4501,
-    4503,
-    4504,
-    4505,
-    4506,
-    4507,
-    4508,
-    4509
-   ],
-   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/rVQixuKzAEZM8Xw/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/rVQixuKzAEZM8Xw/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -60.27,
-    "s": -38.71,
-    "e": -57.88,
-    "n": -37.97
+    "w": -63.86,
+    "s": -32.47,
+    "e": -61.77,
+    "n": -31.11
    }
   },
   {
