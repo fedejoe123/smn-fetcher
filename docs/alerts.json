@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-22T06:15:26.485Z",
- "count": 7,
- "acpCount": 7,
+ "generated": "2026-12-22T06:30:17.119Z",
+ "count": 8,
+ "acpCount": 8,
  "satCount": 0,
  "ok": true,
  "acpStatus": 200,
@@ -15,80 +15,6 @@
  },
  "source": "home-flaresolverr",
  "alerts": [
-  {
-   "id": 35347,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-22T01:26:00-03:00",
-   "to": "2026-12-22T03:26:00-03:00",
-   "region": "Sector Norte",
-   "zones": [
-    "SAN LUIS: Ayacucho - Belgrano - Chacabuco - Cnel Pringles - Juan M. de Pueyrredon - Ldor Gral San Martin."
-   ],
-   "provinces": [
-    {
-     "id": 74,
-     "name": "San Luis"
-    }
-   ],
-   "locationIds": [
-    1537,
-    1545,
-    1546,
-    1547,
-    1548,
-    1549,
-    1550,
-    1551,
-    1554,
-    1557,
-    1558,
-    1595,
-    1596,
-    1597,
-    1598,
-    1615,
-    1616,
-    1618,
-    1619,
-    1637,
-    1638,
-    1639,
-    1640,
-    1643,
-    1644,
-    1645,
-    1646,
-    1647,
-    1683,
-    1686,
-    1688,
-    10687,
-    10867
-   ],
-   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/WBODt5SQGw0hx8M/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/WBODt5SQGw0hx8M/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -66.44,
-    "s": -32.91,
-    "e": -64.93,
-    "n": -32.51
-   }
-  },
   {
    "id": 35348,
    "source": "acp",
@@ -848,6 +774,147 @@
     "s": -31.7,
     "e": -63.17,
     "n": -30.99
+   }
+  },
+  {
+   "id": 35355,
+   "source": "acp",
+   "event": "TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-22T03:18:00-03:00",
+   "to": "2026-12-22T05:18:00-03:00",
+   "region": "Sector Norte",
+   "zones": [
+    "SANTA FE: San Cristobal - San Javier - San Justo - Vera.",
+    "CORRIENTES: Esquina - Goya.",
+    "ENTRE RIOS: La Paz."
+   ],
+   "provinces": [
+    {
+     "id": 18,
+     "name": "Corrientes"
+    },
+    {
+     "id": 82,
+     "name": "Santa Fe"
+    },
+    {
+     "id": 30,
+     "name": "Entre Ríos"
+    }
+   ],
+   "locationIds": [
+    7383,
+    7384,
+    7466,
+    7467,
+    7468,
+    7474,
+    1979,
+    2030,
+    2031,
+    2032,
+    2061,
+    2062,
+    2088,
+    2090,
+    2091,
+    2092,
+    2093,
+    2102,
+    2103,
+    2104,
+    2105,
+    2106,
+    2107,
+    2108,
+    2109,
+    2110,
+    2111,
+    2112,
+    7522
+   ],
+   "instructions": "1- Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n4- Alejate de zonas inundables y no ingreses en calles anegadas.\n5- Retirá o asegurá objetos que puedan ser arrastrados por el viento.\n6- Cerrá y alejate de puertas y ventanas.\n7-  No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes.\n8- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n9- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n10- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/8FQ6HC9EbvD2Bnr/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/8FQ6HC9EbvD2Bnr/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -61.06,
+    "s": -30.66,
+    "e": -59.29,
+    "n": -29.55
+   }
+  },
+  {
+   "id": 35356,
+   "source": "acp",
+   "event": "TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-22T03:22:00-03:00",
+   "to": "2026-12-22T04:22:00-03:00",
+   "region": "Sector Norte",
+   "zones": [
+    "CORRIENTES: Gral Alvear - Mercedes - Paso de los Libres - San Martin."
+   ],
+   "provinces": [
+    {
+     "id": 18,
+     "name": "Corrientes"
+    }
+   ],
+   "locationIds": [
+    7324,
+    7348,
+    7410,
+    7414,
+    7415,
+    7418,
+    7419,
+    7423,
+    7424,
+    7425,
+    7426,
+    7456,
+    7457,
+    7458,
+    7459,
+    7460,
+    7461,
+    7462,
+    7463,
+    7465
+   ],
+   "instructions": "1- Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n4- Alejate de zonas inundables y no ingreses en calles anegadas.\n5- Retirá o asegurá objetos que puedan ser arrastrados por el viento.\n6- Cerrá y alejate de puertas y ventanas.\n7-  No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes.\n8- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n9- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n10- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/24RiHJrkhyUuwfO/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/24RiHJrkhyUuwfO/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -57.95,
+    "s": -29.58,
+    "e": -56.39,
+    "n": -28.74
    }
   }
  ]
