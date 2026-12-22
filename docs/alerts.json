@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T22:30:17.971Z",
+ "generated": "2026-12-22T22:45:17.402Z",
  "count": 6,
  "acpCount": 5,
  "satCount": 1,
@@ -225,15 +225,15 @@
    }
   },
   {
-   "id": 35390,
+   "id": 35395,
    "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO.",
+   "event": "TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
    "severity": "N",
-   "from": "2026-12-22T18:40:00-03:00",
-   "to": "2026-12-22T19:40:00-03:00",
+   "from": "2026-12-22T19:29:00-03:00",
+   "to": "2026-12-22T20:29:00-03:00",
    "region": "Sector Centro",
    "zones": [
-    "BUENOS AIRES: Gral J Madariaga - Gral Lavalle - Partido de la Costa - Pinamar."
+    "BUENOS AIRES: Ayacucho - Gral Guido - Maipu - Mar Chiquita."
    ],
    "provinces": [
     {
@@ -242,24 +242,21 @@
     }
    ],
    "locationIds": [
-    4161,
-    4162,
-    4163,
-    4164,
-    4165,
-    4166,
-    4167,
-    10869
+    4143,
+    4289,
+    4293,
+    4294,
+    4310
    ],
-   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrastrados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes.\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n6- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n7- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
    "images": [
     {
      "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/69Bu2T5hMDJRLAi/avi_gral.gif"
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/5jHsYFalxqRS6vV/avi_gral.gif"
     },
     {
      "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/69Bu2T5hMDJRLAi/aviso.gif"
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/5jHsYFalxqRS6vV/aviso.gif"
     },
     {
      "title": "topes_nubosos",
@@ -267,10 +264,10 @@
     }
    ],
    "bbox": {
-    "w": -57.17,
-    "s": -37.06,
-    "e": -56.63,
-    "n": -36.62
+    "w": -58.48,
+    "s": -37.33,
+    "e": -57.68,
+    "n": -36.91
    }
   },
   {
