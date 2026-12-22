@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T16:00:17.997Z",
+ "generated": "2026-12-22T16:15:27.146Z",
  "count": 7,
  "acpCount": 6,
  "satCount": 1,
@@ -15,160 +15,6 @@
  },
  "source": "home-flaresolverr",
  "alerts": [
-  {
-   "id": 35376,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-22T11:11:00-03:00",
-   "to": "2026-12-22T13:11:00-03:00",
-   "region": "Sector Norte",
-   "zones": [
-    "SANTA FE: Castellanos - Garay - La Capital - Las Colonias - San Cristobal - San Javier - San Justo - Vera.",
-    "CORDOBA: Rio Primero - San Justo."
-   ],
-   "provinces": [
-    {
-     "id": 82,
-     "name": "Santa Fe"
-    },
-    {
-     "id": 14,
-     "name": "Córdoba"
-    }
-   ],
-   "locationIds": [
-    2037,
-    2038,
-    2045,
-    2046,
-    2047,
-    2050,
-    2051,
-    2052,
-    2056,
-    2057,
-    2058,
-    2059,
-    2060,
-    2061,
-    2062,
-    2064,
-    2065,
-    2066,
-    2067,
-    2068,
-    2069,
-    2070,
-    2071,
-    2073,
-    2074,
-    2075,
-    2076,
-    2081,
-    2082,
-    2083,
-    2084,
-    2085,
-    2086,
-    2087,
-    2088,
-    2089,
-    2092,
-    2093,
-    2094,
-    2095,
-    2096,
-    2097,
-    2098,
-    2099,
-    2100,
-    2101,
-    2102,
-    2103,
-    2104,
-    2105,
-    2106,
-    2107,
-    2108,
-    2111,
-    2112,
-    2113,
-    2114,
-    2115,
-    2116,
-    2136,
-    2137,
-    2138,
-    2140,
-    2181,
-    2182,
-    2185,
-    2187,
-    2198,
-    2208,
-    10683,
-    6324,
-    6325,
-    6326,
-    6327,
-    6328,
-    6329,
-    6330,
-    6331,
-    6345,
-    6346,
-    6347,
-    6348,
-    6349,
-    6352,
-    6353,
-    6354,
-    6355,
-    6356,
-    6357,
-    6358,
-    6359,
-    6360,
-    6361,
-    6362,
-    6511,
-    6512,
-    6520,
-    6531,
-    6532,
-    6538,
-    6548,
-    6559,
-    6560,
-    6561,
-    6570,
-    6571,
-    10780,
-    10784
-   ],
-   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/UCfyP8X3J0LGWd7/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/UCfyP8X3J0LGWd7/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -63.49,
-    "s": -31.24,
-    "e": -59.71,
-    "n": -30.01
-   }
-  },
   {
    "id": 35377,
    "source": "acp",
@@ -549,6 +395,66 @@
     "s": -32.09,
     "e": -64.39,
     "n": -31.74
+   }
+  },
+  {
+   "id": 35382,
+   "source": "acp",
+   "event": "TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-22T13:07:00-03:00",
+   "to": "2026-12-22T14:07:00-03:00",
+   "region": "Sector Norte",
+   "zones": [
+    "CORDOBA: Calamuchita - Rio Segundo - Santa Maria."
+   ],
+   "provinces": [
+    {
+     "id": 14,
+     "name": "Córdoba"
+    }
+   ],
+   "locationIds": [
+    6392,
+    6393,
+    6394,
+    6395,
+    6430,
+    6431,
+    6432,
+    6433,
+    6434,
+    6463,
+    6464,
+    6465,
+    6466,
+    6467,
+    6468,
+    6469,
+    10769,
+    10774,
+    10782
+   ],
+   "instructions": "1- Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n4- Alejate de zonas inundables y no ingreses en calles anegadas.\n5- Retirá o asegurá objetos que puedan ser arrastrados por el viento.\n6- Cerrá y alejate de puertas y ventanas.\n7-  No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes.\n8- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n9- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n10- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/AUrZ8iuJ9qsYmLk/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/AUrZ8iuJ9qsYmLk/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -64.48,
+    "s": -32,
+    "e": -63.83,
+    "n": -31.65
    }
   },
   {
