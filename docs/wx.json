@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T09:00:19.233Z",
+ "generated": "2026-12-22T09:15:32.040Z",
  "source": "home-flaresolverr",
  "location": {
   "name": "Parque Patricios",
@@ -14,36 +14,36 @@
   "smnDept": "CABA"
  },
  "now": {
-  "date": "2026-12-22T05:00:00-03:00",
-  "temp": 24.2,
-  "humidity": 90,
-  "pressure": 1001.2,
+  "date": "2026-12-22T06:00:00-03:00",
+  "temp": 25.2,
+  "humidity": 91,
+  "pressure": 1002.5,
   "feels_like": null,
   "visibility": 10,
   "desc": "Parcialmente nublado",
   "wind": {
    "direction": "Sudeste",
    "deg": 135,
-   "speed": 4
+   "speed": 8
   },
-  "line": "Ahora: 24C, Parcialmente nublado, hum 90%, v Sudeste 4km/h"
+  "line": "Ahora: 25C, Parcialmente nublado, hum 91%, v Sudeste 8km/h"
  },
  "lines": [
-  "Mar 22/12: 23/31C Tormentas aisladas, lluvia 40%, v E",
-  "Mie 23/12: 22/30C Mayormente nublado, lluvia 40%, v NE",
-  "Jue 24/12: 23/30C Parcialmente nublado, lluvia 40%, v NE",
-  "Vie 25/12: 23/29C Mayormente nublado, lluvia 10%, v S",
+  "Mar 22/12: 24/31C Tormentas aisladas, lluvia 70%, v E",
+  "Mie 23/12: 23/30C Mayormente nublado, lluvia 70%, v NE",
+  "Jue 24/12: 24/30C Parcialmente nublado, lluvia 70%, v NE",
+  "Vie 25/12: 23/28C Mayormente nublado, lluvia 10%, v S",
   "Sab 26/12: 18/30C Algo nublado, v SO",
-  "Dom 27/12: 20/30C Parcialmente nublado, v NE",
+  "Dom 27/12: 20/29C Parcialmente nublado, v NE",
   "Lun 28/12: 20/31C Parcialmente nublado, v N"
  ],
- "compact": "Hoy 23/31 torm; Mie 22/30 nub",
+ "compact": "Hoy 24/31 torm; Mie 23/30 nub",
  "dias": 7,
  "fileDate": "2026-12-22",
  "forecast": [
   {
    "date": "2026-12-22",
-   "temp_min": 23,
+   "temp_min": 24,
    "temp_max": 31,
    "humidity_min": 84,
    "humidity_max": 90,
@@ -103,17 +103,17 @@
    "night": {
     "humidity": 89,
     "rain_prob_range": [
-     10,
-     40
+     40,
+     70
     ],
     "gust_range": null,
     "temperature": 27,
-    "visibility": "Regular",
+    "visibility": "Muy mala",
     "rain06h": 0.4,
     "feels_like": null,
     "weather": {
-     "description": "Tormentas aisladas",
-     "id": 76
+     "description": "Tormentas fuertes",
+     "id": 89
     },
     "wind": {
      "direction": "NE",
@@ -129,18 +129,18 @@
   },
   {
    "date": "2026-12-23",
-   "temp_min": 22,
+   "temp_min": 23,
    "temp_max": 30,
    "humidity_min": 76,
    "humidity_max": 95,
    "early_morning": {
     "humidity": 95,
     "rain_prob_range": [
-     10,
-     40
+     40,
+     70
     ],
     "gust_range": null,
-    "temperature": 24,
+    "temperature": 23,
     "visibility": "Regular",
     "rain06h": 10.7,
     "feels_like": null,
@@ -166,13 +166,13 @@
      40
     ],
     "gust_range": null,
-    "temperature": 22,
+    "temperature": 23,
     "visibility": "Regular",
     "rain06h": 3.9,
     "feels_like": null,
     "weather": {
-     "description": "Tormentas aisladas",
-     "id": 76
+     "description": "Chaparrones",
+     "id": 74
     },
     "wind": {
      "direction": "E",
@@ -240,7 +240,7 @@
   },
   {
    "date": "2026-12-24",
-   "temp_min": 23,
+   "temp_min": 24,
    "temp_max": 30,
    "humidity_min": 68,
    "humidity_max": 87,
@@ -248,11 +248,11 @@
    "morning": {
     "humidity": 87,
     "rain_prob_range": [
-     10,
-     40
+     40,
+     70
     ],
     "gust_range": null,
-    "temperature": 23,
+    "temperature": 24,
     "visibility": "Regular",
     "rain06h": 0.6,
     "feels_like": null,
@@ -302,7 +302,7 @@
   {
    "date": "2026-12-25",
    "temp_min": 23,
-   "temp_max": 29,
+   "temp_max": 28,
    "humidity_min": 46,
    "humidity_max": 85,
    "early_morning": null,
@@ -339,7 +339,7 @@
      10
     ],
     "gust_range": null,
-    "temperature": 29,
+    "temperature": 28,
     "visibility": "Buena",
     "rain06h": 0.1,
     "feels_like": null,
@@ -424,7 +424,7 @@
   {
    "date": "2026-12-27",
    "temp_min": 20,
-   "temp_max": 30,
+   "temp_max": 29,
    "humidity_min": 52,
    "humidity_max": 52,
    "early_morning": null,
@@ -461,7 +461,7 @@
      0
     ],
     "gust_range": null,
-    "temperature": 30,
+    "temperature": 29,
     "visibility": "Buena",
     "rain06h": 0,
     "feels_like": null,
