@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T08:45:20.299Z",
+ "generated": "2026-12-23T09:00:20.041Z",
  "source": "home-flaresolverr",
  "location": {
   "name": "Parque Patricios",
@@ -29,7 +29,7 @@
   "line": "Ahora: 24C, Nublado, hum 84%, v Noroeste 10km/h"
  },
  "lines": [
-  "Mie 23/12: 23/30C Mayormente nublado, lluvia 70%, v NE",
+  "Mie 23/12: 23/30C Mayormente nublado, lluvia 40%, v NE",
   "Jue 24/12: 24/30C Parcialmente nublado, lluvia 70%, v NE",
   "Vie 25/12: 23/28C Tormentas aisladas, lluvia 40%, v S",
   "Sab 26/12: 18/30C Algo nublado, v SO",
@@ -47,32 +47,7 @@
    "temp_max": 30,
    "humidity_min": 76,
    "humidity_max": 95,
-   "early_morning": {
-    "humidity": 95,
-    "rain_prob_range": [
-     40,
-     70
-    ],
-    "gust_range": null,
-    "temperature": 23,
-    "visibility": "Muy mala",
-    "rain06h": 10.7,
-    "feels_like": null,
-    "weather": {
-     "description": "Tormentas fuertes",
-     "id": 89
-    },
-    "wind": {
-     "direction": "SE",
-     "deg": 135,
-     "speed_range": [
-      23,
-      31
-     ]
-    },
-    "river": null,
-    "border": null
-   },
+   "early_morning": null,
    "morning": {
     "humidity": 82,
     "rain_prob_range": [
