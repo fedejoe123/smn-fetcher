@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T12:45:20.197Z",
+ "generated": "2026-12-23T13:00:19.736Z",
  "source": "home-flaresolverr",
  "location": {
   "name": "Parque Patricios",
@@ -60,15 +60,15 @@
     "rain06h": 3.9,
     "feels_like": null,
     "weather": {
-     "description": "Tormentas aisladas",
-     "id": 76
+     "description": "Chaparrones",
+     "id": 74
     },
     "wind": {
-     "direction": "E",
-     "deg": 90,
+     "direction": "NE",
+     "deg": 67.5,
      "speed_range": [
-      13,
-      22
+      7,
+      12
      ]
     },
     "river": null,
