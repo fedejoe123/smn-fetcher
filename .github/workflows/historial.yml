@@ -1,0 +1,39 @@
+name: Historial del tiempo LU4AFJ-13
+
+on:
+  schedule:
+    # 3, 9, 15 y 21 h de Argentina (UTC-3). Arranca antes porque la baliza sale cada 30 min.
+    - cron: "43 5,11,17,23 * * *"
+  workflow_dispatch: {}
+  push:
+    branches: [historial-wx]
+    paths: ["wx/**", ".github/workflows/historial.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: historial-wx
+  cancel-in-progress: false
+
+jobs:
+  guardar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Esperar la baliza en APRS-IS
+        run: node wx/historial.js
+      - name: Guardar
+        run: |
+          git add docs/historial.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "historial: nuevo reporte"
+          # El fetcher del SMN también escribe en este repo: si se cruzan, reintenta.
+          for i in 1 2 3 4 5; do
+            git push && exit 0
+            git pull --rebase && sleep 2
+          done
+          exit 1
