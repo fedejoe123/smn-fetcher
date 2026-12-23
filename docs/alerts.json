@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-23T02:15:17.544Z",
- "count": 13,
- "acpCount": 11,
+ "generated": "2026-12-23T02:30:27.115Z",
+ "count": 12,
+ "acpCount": 10,
  "satCount": 2,
  "ok": true,
  "acpStatus": 200,
@@ -418,223 +418,6 @@
     "s": -27.2,
     "e": -63.88,
     "n": -25.8
-   }
-  },
-  {
-   "id": 35404,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-22T21:17:00-03:00",
-   "to": "2026-12-22T23:17:00-03:00",
-   "region": "Sector Centro",
-   "zones": [
-    "SANTA FE: Caseros - Constitucion - Gral Lopez - Rosario - San Lorenzo.",
-    "ENTRE RIOS: Gualeguay - Victoria.",
-    "BUENOS AIRES: Colon - Pergamino - San Nicolas."
-   ],
-   "provinces": [
-    {
-     "id": 82,
-     "name": "Santa Fe"
-    },
-    {
-     "id": 6,
-     "name": "Buenos Aires"
-    }
-   ],
-   "locationIds": [
-    2259,
-    2278,
-    2322,
-    2323,
-    2324,
-    2325,
-    2326,
-    2327,
-    2328,
-    2329,
-    2337,
-    2338,
-    2342,
-    2343,
-    2344,
-    2345,
-    2346,
-    2347,
-    2348,
-    2349,
-    2350,
-    2351,
-    2352,
-    2353,
-    2354,
-    2355,
-    2356,
-    2357,
-    2358,
-    2359,
-    2361,
-    2362,
-    2363,
-    2364,
-    2365,
-    2366,
-    2367,
-    2370,
-    2371,
-    2372,
-    2373,
-    2374,
-    2375,
-    2376,
-    2380,
-    2381,
-    2382,
-    2383,
-    2384,
-    2385,
-    2386,
-    2387,
-    2388,
-    2389,
-    2390,
-    2391,
-    2392,
-    2393,
-    2394,
-    2395,
-    2396,
-    2397,
-    2398,
-    2399,
-    2400,
-    2401,
-    2402,
-    2403,
-    2404,
-    2405,
-    2406,
-    2407,
-    2408,
-    2409,
-    2410,
-    2411,
-    2413,
-    2415,
-    2416,
-    2435,
-    10674,
-    10677,
-    10678,
-    10680,
-    10681,
-    4590,
-    4598,
-    4601,
-    4607,
-    4880,
-    4881
-   ],
-   "instructions": "1- Retirá o asegurá objetos que puedan ser arrastrados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes.\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n6- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n7- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/gRcVfeToNaILAj9/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/gRcVfeToNaILAj9/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -61.97,
-    "s": -33.89,
-    "e": -59.92,
-    "n": -32.72
-   }
-  },
-  {
-   "id": 35405,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-22T21:21:00-03:00",
-   "to": "2026-12-22T23:21:00-03:00",
-   "region": "Sector Centro",
-   "zones": [
-    "BUENOS AIRES: 25 de Mayo - Alberti - Bragado - Chacabuco - Chivilcoy - Gral Viamonte - Junin."
-   ],
-   "provinces": [
-    {
-     "id": 6,
-     "name": "Buenos Aires"
-    }
-   ],
-   "locationIds": [
-    3928,
-    3929,
-    3930,
-    3943,
-    3944,
-    3945,
-    3946,
-    3957,
-    3958,
-    3959,
-    3960,
-    3961,
-    3964,
-    3973,
-    3974,
-    3977,
-    3980,
-    3981,
-    3982,
-    3983,
-    3984,
-    3985,
-    3986,
-    4044,
-    4046,
-    4653,
-    4654,
-    4675,
-    4682,
-    4686,
-    4719,
-    4720,
-    4723,
-    4724,
-    4725,
-    4727,
-    4728,
-    10553
-   ],
-   "instructions": "1- Retirá o asegurá objetos que puedan ser arrastrados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes.\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n6- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n7- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/CXwgAOq8T4n39Ib/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/CXwgAOq8T4n39Ib/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -60.92,
-    "s": -35.34,
-    "e": -59.87,
-    "n": -34.57
    }
   },
   {
@@ -1414,6 +1197,129 @@
     "s": -37.66,
     "e": -62.2,
     "n": -36.05
+   }
+  },
+  {
+   "id": 35414,
+   "source": "acp",
+   "event": "TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-22T23:20:00-03:00",
+   "to": "2026-12-23T01:20:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "SANTA FE: Castellanos - La Capital - Las Colonias - San Jeronimo - San Martin.",
+    "CORDOBA: San Justo."
+   ],
+   "provinces": [
+    {
+     "id": 82,
+     "name": "Santa Fe"
+    },
+    {
+     "id": 14,
+     "name": "Córdoba"
+    }
+   ],
+   "locationIds": [
+    2117,
+    2118,
+    2119,
+    2120,
+    2121,
+    2122,
+    2123,
+    2124,
+    2125,
+    2126,
+    2127,
+    2128,
+    2129,
+    2130,
+    2131,
+    2132,
+    2145,
+    2146,
+    2147,
+    2148,
+    2149,
+    2150,
+    2151,
+    2152,
+    2154,
+    2155,
+    2156,
+    2157,
+    2158,
+    2160,
+    2161,
+    2162,
+    2163,
+    2164,
+    2165,
+    2166,
+    2167,
+    2168,
+    2172,
+    2178,
+    2179,
+    2180,
+    2200,
+    2201,
+    2202,
+    2203,
+    2204,
+    2205,
+    2211,
+    2212,
+    2213,
+    2214,
+    2215,
+    2216,
+    2217,
+    2218,
+    2219,
+    2220,
+    2222,
+    2234,
+    2235,
+    2237,
+    2252,
+    2266,
+    2286,
+    2292,
+    2293,
+    2294,
+    2295,
+    2434,
+    6553,
+    6554,
+    6555,
+    6563,
+    6564,
+    6565,
+    6566
+   ],
+   "instructions": "1- Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n4- Alejate de zonas inundables y no ingreses en calles anegadas.\n5- Retirá o asegurá objetos que puedan ser arrastrados por el viento.\n6- Cerrá y alejate de puertas y ventanas.\n7-  No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes.\n8- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n9- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n10- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/a9GnedWrHCRyYc6/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/a9GnedWrHCRyYc6/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -62.33,
+    "s": -32.24,
+    "e": -60.75,
+    "n": -31.29
    }
   },
   {
