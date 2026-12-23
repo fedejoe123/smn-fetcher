@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T08:00:19.977Z",
+ "generated": "2026-12-23T08:15:19.567Z",
  "source": "home-flaresolverr",
  "location": {
   "name": "Parque Patricios",
@@ -14,10 +14,10 @@
   "smnDept": "CABA"
  },
  "now": {
-  "date": "2026-12-23T04:00:00-03:00",
+  "date": "2026-12-23T05:00:00-03:00",
   "temp": 24.4,
   "humidity": 84,
-  "pressure": 998.1,
+  "pressure": 998.6,
   "feels_like": null,
   "visibility": 10,
   "desc": "Nublado",
