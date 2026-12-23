@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-23T09:45:17.612Z",
- "count": 7,
- "acpCount": 7,
+ "generated": "2026-12-23T10:00:17.639Z",
+ "count": 6,
+ "acpCount": 6,
  "satCount": 0,
  "ok": true,
  "acpStatus": 200,
@@ -15,110 +15,6 @@
  },
  "source": "home-flaresolverr",
  "alerts": [
-  {
-   "id": 35441,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-23T04:45:00-03:00",
-   "to": "2026-12-23T06:45:00-03:00",
-   "region": "Sector Centro",
-   "zones": [
-    "CORDOBA: Juarez Celman - Rio Cuarto.",
-    "SAN LUIS: Cnel Pringles - Gral Pedernera."
-   ],
-   "provinces": [
-    {
-     "id": 74,
-     "name": "San Luis"
-    },
-    {
-     "id": 14,
-     "name": "Córdoba"
-    }
-   ],
-   "locationIds": [
-    1697,
-    1708,
-    1719,
-    1745,
-    1746,
-    1747,
-    1748,
-    1749,
-    1754,
-    1755,
-    1756,
-    1757,
-    1760,
-    1761,
-    1762,
-    1764,
-    1765,
-    1771,
-    6973,
-    6974,
-    6975,
-    6981,
-    6982,
-    6983,
-    6984,
-    6985,
-    6986,
-    6987,
-    6988,
-    6990,
-    6991,
-    6992,
-    6993,
-    6994,
-    6995,
-    7006,
-    7007,
-    7008,
-    7010,
-    7013,
-    7021,
-    7022,
-    7046,
-    7048,
-    7049,
-    7050,
-    7051,
-    7052,
-    7053,
-    7054,
-    7055,
-    7056,
-    7058,
-    7059,
-    7060,
-    7061,
-    7062,
-    7063
-   ],
-   "instructions": "1- Retirá o asegurá objetos que puedan ser arrastrados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes.\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n6- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n7- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/Y9tORd5Xm8ihCxW/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/Y9tORd5Xm8ihCxW/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -66.1,
-    "s": -33.76,
-    "e": -63.29,
-    "n": -32.99
-   }
-  },
   {
    "id": 35442,
    "source": "acp",
