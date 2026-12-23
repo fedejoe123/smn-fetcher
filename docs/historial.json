@@ -1,4 +1,5 @@
 [
 {"t":"2026-12-23T11:23Z","temp":23.9,"hum":70,"pres":1014.9,"viento":4.8,"rafaga":6.4,"dir":180,"lluvia24":0,"lluviaDia":0},
-{"t":"2026-12-23T12:23Z","temp":23.9,"hum":70,"pres":1014.9,"viento":4.8,"rafaga":6.4,"dir":180,"lluvia24":0,"lluviaDia":0}
+{"t":"2026-12-23T12:23Z","temp":23.9,"hum":70,"pres":1014.9,"viento":4.8,"rafaga":6.4,"dir":180,"lluvia24":0,"lluviaDia":0},
+{"t":"2026-12-23T18:44Z","temp":33.9,"hum":90,"pres":1014,"viento":8,"rafaga":8,"dir":157,"lluvia24":0,"lluviaDia":46.5}
 ]
