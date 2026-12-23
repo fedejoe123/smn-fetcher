@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-23T20:30:27.525Z",
- "count": 1,
- "acpCount": 1,
+ "generated": "2026-12-23T20:45:18.087Z",
+ "count": 3,
+ "acpCount": 3,
  "satCount": 0,
  "ok": true,
  "acpStatus": 200,
@@ -15,6 +15,102 @@
  },
  "source": "home-flaresolverr",
  "alerts": [
+  {
+   "id": 35456,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON RAFAGAS Y CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-23T17:40:00-03:00",
+   "to": "2026-12-23T18:40:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "BUENOS AIRES: Avellaneda - Gral Rodriguez - Gral San Martin - Hurlingham - Ituzaingo - La Matanza - Lanus - Lujan - Marcos Paz - Merlo - Moreno - Moron - Tres de Febrero - Vicente Lopez.",
+    "CAPITAL FEDERAL: CABA."
+   ],
+   "provinces": [
+    {
+     "id": 2,
+     "name": "CABA"
+    },
+    {
+     "id": 6,
+     "name": "Buenos Aires"
+    }
+   ],
+   "locationIds": [
+    4864,
+    10821,
+    4735,
+    4800,
+    4801,
+    4814,
+    4824,
+    4829,
+    4834,
+    4835,
+    4843,
+    4848,
+    4849,
+    4850,
+    4851,
+    4862,
+    4871,
+    10584,
+    10586,
+    10600,
+    10601,
+    10602,
+    10603,
+    10604,
+    10605,
+    10606,
+    10607,
+    10608,
+    10609,
+    10611,
+    10612,
+    10619,
+    10624,
+    10625,
+    10626,
+    10627,
+    10628,
+    10629,
+    10630,
+    10631,
+    10642,
+    10647,
+    10648,
+    10649,
+    10650,
+    10651,
+    10652,
+    10653,
+    10655,
+    10819
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrastrados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes.\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n6- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n7- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/NQ0h3TwbD4Z1Cqi/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/NQ0h3TwbD4Z1Cqi/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -59.22,
+    "s": -34.72,
+    "e": -58.27,
+    "n": -34.52
+   }
+  },
   {
    "id": 35454,
    "source": "acp",
@@ -84,6 +180,144 @@
     "s": -34.72,
     "e": -58.64,
     "n": -34.46
+   }
+  },
+  {
+   "id": 35455,
+   "source": "acp",
+   "event": "TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-23T17:32:00-03:00",
+   "to": "2026-12-23T18:32:00-03:00",
+   "region": "Sector Norte",
+   "zones": [
+    "LA RIOJA: Chamical - Gral A. V. Penaloza - Gral Belgrano - Gral Juan F. Quiroga - Gral Ocampo."
+   ],
+   "provinces": [
+    {
+     "id": 46,
+     "name": "La Rioja"
+    }
+   ],
+   "locationIds": [
+    9092,
+    9093,
+    9094,
+    9095,
+    9096,
+    9097,
+    9098,
+    9099,
+    9100,
+    9101,
+    9109,
+    9115,
+    9116,
+    9117,
+    9118,
+    9119,
+    9120,
+    9123,
+    9124,
+    9125,
+    9126,
+    9127,
+    9128,
+    9129,
+    9130,
+    9131,
+    9132,
+    9133,
+    9134,
+    9135,
+    9136,
+    9137,
+    9139,
+    9140,
+    9141,
+    9142,
+    9143,
+    9144,
+    9145,
+    9146,
+    9147,
+    9148,
+    9154,
+    9155,
+    9156,
+    9157,
+    9158,
+    9159,
+    9160,
+    9161,
+    9162,
+    9163,
+    9164,
+    9165,
+    9166,
+    9167,
+    9168,
+    9169,
+    9170,
+    9171,
+    9172,
+    9173,
+    9174,
+    9175,
+    9178,
+    9179,
+    9180,
+    9181,
+    9182,
+    9183,
+    9184,
+    9185,
+    9186,
+    9187,
+    9188,
+    9189,
+    9190,
+    9191,
+    9192,
+    9193,
+    9194,
+    9195,
+    9196,
+    9197,
+    9199,
+    9200,
+    9201,
+    9202,
+    9203,
+    9204,
+    9205,
+    9206,
+    9246,
+    9257,
+    9258,
+    9259,
+    10733
+   ],
+   "instructions": "1- Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n4- Alejate de zonas inundables y no ingreses en calles anegadas.\n5- Retirá o asegurá objetos que puedan ser arrastrados por el viento.\n6- Cerrá y alejate de puertas y ventanas.\n7-  No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes.\n8- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n9- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n10- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/EdkhScAa1v9qDmj/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/EdkhScAa1v9qDmj/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -66.95,
+    "s": -31.19,
+    "e": -65.67,
+    "n": -30.18
    }
   }
  ]
