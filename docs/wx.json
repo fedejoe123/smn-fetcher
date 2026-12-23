@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T20:45:20.045Z",
+ "generated": "2026-12-23T21:00:19.940Z",
  "source": "home-flaresolverr",
  "location": {
   "name": "Parque Patricios",
@@ -49,32 +49,7 @@
    "humidity_max": 95,
    "early_morning": null,
    "morning": null,
-   "afternoon": {
-    "humidity": 76,
-    "rain_prob_range": [
-     10,
-     40
-    ],
-    "gust_range": null,
-    "temperature": 30,
-    "visibility": "Regular",
-    "rain06h": 0.2,
-    "feels_like": null,
-    "weather": {
-     "description": "Tormentas aisladas",
-     "id": 76
-    },
-    "wind": {
-     "direction": "NE",
-     "deg": 67.5,
-     "speed_range": [
-      7,
-      12
-     ]
-    },
-    "river": null,
-    "border": null
-   },
+   "afternoon": null,
    "night": {
     "humidity": 88,
     "rain_prob_range": [
