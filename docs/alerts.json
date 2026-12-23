@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-23T04:00:17.538Z",
- "count": 12,
- "acpCount": 11,
+ "generated": "2026-12-23T04:15:17.579Z",
+ "count": 11,
+ "acpCount": 10,
  "satCount": 1,
  "ok": true,
  "acpStatus": 200,
@@ -15,123 +15,6 @@
  },
  "source": "home-flaresolverr",
  "alerts": [
-  {
-   "id": 35413,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-22T23:12:00-03:00",
-   "to": "2026-12-23T01:12:00-03:00",
-   "region": "Sector Centro",
-   "zones": [
-    "BUENOS AIRES: Adolfo Alsina - Guamini - Pellegrini - Puan - Salliquelo - Trenque Lauquen - Tres Lomas.",
-    "LA PAMPA: Atreuco - Catrilo - Conhelo - Guatrache - Quemu Quemu - Santa Rosa - Toay - Utracan."
-   ],
-   "provinces": [
-    {
-     "id": 6,
-     "name": "Buenos Aires"
-    },
-    {
-     "id": 42,
-     "name": "La Pampa"
-    }
-   ],
-   "locationIds": [
-    4057,
-    4058,
-    4059,
-    4060,
-    4061,
-    4062,
-    4063,
-    4064,
-    4065,
-    4067,
-    4068,
-    4069,
-    4070,
-    4071,
-    4072,
-    4073,
-    4074,
-    4075,
-    4076,
-    4077,
-    4078,
-    4086,
-    4087,
-    4208,
-    4209,
-    4210,
-    4211,
-    4212,
-    4213,
-    4214,
-    4215,
-    4216,
-    4217,
-    4223,
-    4224,
-    4320,
-    4321,
-    4322,
-    4332,
-    4333,
-    4334,
-    4335,
-    8825,
-    8827,
-    8840,
-    8845,
-    8846,
-    8847,
-    8848,
-    8849,
-    8850,
-    8851,
-    8852,
-    8853,
-    8854,
-    8855,
-    8856,
-    8857,
-    8858,
-    8859,
-    8861,
-    8882,
-    8883,
-    8884,
-    8885,
-    8887,
-    8888,
-    8897,
-    8901,
-    8902,
-    10735
-   ],
-   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/hwMlpCo53nVXdeY/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/hwMlpCo53nVXdeY/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -65.05,
-    "s": -37.66,
-    "e": -62.2,
-    "n": -36.05
-   }
-  },
   {
    "id": 35414,
    "source": "acp",
