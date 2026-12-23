@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-23T08:45:18.172Z",
- "count": 10,
- "acpCount": 9,
- "satCount": 1,
+ "generated": "2026-12-23T09:00:17.620Z",
+ "count": 8,
+ "acpCount": 8,
+ "satCount": 0,
  "ok": true,
  "acpStatus": 200,
  "sat": {
@@ -11,7 +11,7 @@
   ],
   "status": 200,
   "areasMatched": 1,
-  "emitted": 1
+  "emitted": 0
  },
  "source": "home-flaresolverr",
  "alerts": [
@@ -151,78 +151,6 @@
     "s": -31.35,
     "e": -57.87,
     "n": -29.83
-   }
-  },
-  {
-   "id": 35437,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-23T03:45:00-03:00",
-   "to": "2026-12-23T05:45:00-03:00",
-   "region": "Sector Centro",
-   "zones": [
-    "BUENOS AIRES: Adolfo Alsina - Bolivar - Daireaux - Guamini - Hipolito Yrigoyen - Pehuajo - Trenque Lauquen."
-   ],
-   "provinces": [
-    {
-     "id": 6,
-     "name": "Buenos Aires"
-    }
-   ],
-   "locationIds": [
-    3885,
-    3893,
-    4075,
-    4079,
-    4080,
-    4081,
-    4082,
-    4083,
-    4085,
-    4086,
-    4088,
-    4089,
-    4090,
-    4091,
-    4092,
-    4093,
-    4094,
-    4095,
-    4096,
-    4097,
-    4098,
-    4100,
-    4101,
-    4102,
-    4103,
-    4104,
-    4105,
-    4106,
-    4107,
-    4110,
-    4111
-   ],
-   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/3sLG4fNevHID9oz/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/3sLG4fNevHID9oz/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -62.85,
-    "s": -36.85,
-    "e": -61.35,
-    "n": -35.83
    }
   },
   {
@@ -851,47 +779,6 @@
     "e": -56.9,
     "n": -29.24
    }
-  },
-  {
-   "id": "sat-762-2026-12-23-L3",
-   "source": "sat",
-   "event": "Tormentas",
-   "severity": "amarilla",
-   "level": 3,
-   "day": "2026-12-23",
-   "from": "2026-12-23T00:00:00-03:00",
-   "to": "2026-12-23T23:59:59-03:00",
-   "region": "CABA",
-   "zones": [
-    "Ciudad Autonoma de Buenos Aires"
-   ],
-   "provinces": [
-    {
-     "id": 762,
-     "name": "Ciudad Autonoma de Buenos Aires"
-    }
-   ],
-   "locationIds": [
-    762
-   ],
-   "instructions": "1- Evitá salir.\n2- No saques la basura y limpiá desagües y sumideros.\n3- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua\n4- Cerrá y alejate de puertas y ventanas.\n5- Retirá o asegurá objetos que puedan ser arrastrados por el viento.\n6- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n",
-   "description": "El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 40 y 70 mm, que pueden ser superados en forma puntual.",
-   "events": [
-    {
-     "id": 41,
-     "name": "Tormentas",
-     "level": 3,
-     "levels": {
-      "early_morning": 3,
-      "morning": 1,
-      "afternoon": 1,
-      "night": 1
-     }
-    }
-   ],
-   "area_id": 762,
-   "images": [],
-   "bbox": null
   }
  ]
 }
