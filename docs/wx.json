@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T00:00:19.913Z",
+ "generated": "2026-12-23T00:15:19.669Z",
  "source": "home-flaresolverr",
  "location": {
   "name": "Parque Patricios",
@@ -14,22 +14,22 @@
   "smnDept": "CABA"
  },
  "now": {
-  "date": "2026-12-22T20:00:00-03:00",
-  "temp": 30.2,
-  "humidity": 65,
-  "pressure": 1001,
-  "feels_like": 34.3,
+  "date": "2026-12-22T21:00:00-03:00",
+  "temp": 29.8,
+  "humidity": 71,
+  "pressure": 1001.8,
+  "feels_like": 34.8,
   "visibility": 10,
-  "desc": "Algo nublado",
+  "desc": "Mayormente nublado",
   "wind": {
-   "direction": "Norte",
-   "deg": 360,
-   "speed": 4
+   "direction": "Noreste",
+   "deg": 45,
+   "speed": 10
   },
-  "line": "Ahora: 30C, Algo nublado, hum 65%, v Norte 4km/h"
+  "line": "Ahora: 30C, Mayormente nublado, hum 71%, v Noreste 10km/h"
  },
  "lines": [
-  "Mar 22/12: 24/33C Tormentas fuertes, lluvia 70%, v NE",
+  "Mar 22/12: 27/27C Tormentas fuertes, lluvia 70%, v NE",
   "Mie 23/12: 23/30C Mayormente nublado, lluvia 70%, v NE",
   "Jue 24/12: 24/30C Parcialmente nublado, lluvia 70%, v NE",
   "Vie 25/12: 23/28C Tormentas aisladas, lluvia 40%, v S",
@@ -38,16 +38,16 @@
   "Lun 28/12: 20/31C Parcialmente nublado, v NE",
   "Mar 29/12: 22/33C Mayormente nublado, v NE"
  ],
- "compact": "Hoy 24/33 torm; Mie 23/30 nub",
+ "compact": "Hoy 27/27 torm; Mie 23/30 nub",
  "dias": 8,
  "fileDate": "2026-12-22",
  "forecast": [
   {
    "date": "2026-12-22",
-   "temp_min": 24,
-   "temp_max": 33,
-   "humidity_min": 84,
-   "humidity_max": 90,
+   "temp_min": null,
+   "temp_max": null,
+   "humidity_min": null,
+   "humidity_max": null,
    "early_morning": null,
    "morning": null,
    "afternoon": null,
