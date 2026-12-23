@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-23T22:45:18.063Z",
- "count": 5,
- "acpCount": 4,
+ "generated": "2026-12-23T23:00:18.319Z",
+ "count": 7,
+ "acpCount": 6,
  "satCount": 1,
  "ok": true,
  "acpStatus": 200,
@@ -144,57 +144,6 @@
    }
   },
   {
-   "id": 35461,
-   "source": "acp",
-   "event": "TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-23T18:58:00-03:00",
-   "to": "2026-12-23T19:58:00-03:00",
-   "region": "Sector Norte",
-   "zones": [
-    "LA RIOJA: Gral Ocampo - Gral San Martin - Rosario V. Penaloza."
-   ],
-   "provinces": [
-    {
-     "id": 46,
-     "name": "La Rioja"
-    }
-   ],
-   "locationIds": [
-    9204,
-    9241,
-    9245,
-    9246,
-    9255,
-    9256,
-    9260,
-    9261,
-    9262,
-    9263
-   ],
-   "instructions": "1- Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n4- Alejate de zonas inundables y no ingreses en calles anegadas.\n5- Retirá o asegurá objetos que puedan ser arrastrados por el viento.\n6- Cerrá y alejate de puertas y ventanas.\n7-  No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes.\n8- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n9- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n10- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/2ENbq0iPhUn4z8S/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/2ENbq0iPhUn4z8S/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -66.42,
-    "s": -31.5,
-    "e": -65.8,
-    "n": -30.95
-   }
-  },
-  {
    "id": 35462,
    "source": "acp",
    "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO.",
@@ -302,6 +251,357 @@
     "s": -36.68,
     "e": -58.3,
     "n": -35.95
+   }
+  },
+  {
+   "id": 35464,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-23T19:43:00-03:00",
+   "to": "2026-12-23T21:43:00-03:00",
+   "region": "Sector Norte",
+   "zones": [
+    "LA RIOJA: Chamical - Gral A. V. Penaloza - Independencia - La Rioja."
+   ],
+   "provinces": [
+    {
+     "id": 46,
+     "name": "La Rioja"
+    }
+   ],
+   "locationIds": [
+    8984,
+    8985,
+    8987,
+    8988,
+    8990,
+    8991,
+    8992,
+    8993,
+    8994,
+    8996,
+    8997,
+    8998,
+    8999,
+    9000,
+    9001,
+    9002,
+    9003,
+    9007,
+    9008,
+    9009,
+    9010,
+    9012,
+    9050,
+    9051,
+    9110,
+    9111,
+    9115,
+    9207
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/Tpuv04wMmazVGN8/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/Tpuv04wMmazVGN8/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -67.05,
+    "s": -30.31,
+    "e": -65.77,
+    "n": -29.35
+   }
+  },
+  {
+   "id": 35465,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-23T19:48:00-03:00",
+   "to": "2026-12-23T21:48:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "LA RIOJA: Gral Ocampo - Gral San Martin.",
+    "CORDOBA: Minas - Pocho."
+   ],
+   "provinces": [
+    {
+     "id": 14,
+     "name": "Córdoba"
+    },
+    {
+     "id": 46,
+     "name": "La Rioja"
+    }
+   ],
+   "locationIds": [
+    6576,
+    6577,
+    6578,
+    6579,
+    6595,
+    6599,
+    6600,
+    6603,
+    6605,
+    6606,
+    6607,
+    6608,
+    6609,
+    6610,
+    6611,
+    6612,
+    6613,
+    6614,
+    6615,
+    6616,
+    6617,
+    6619,
+    6620,
+    6621,
+    6666,
+    6667,
+    6668,
+    6669,
+    6670,
+    6671,
+    6672,
+    6673,
+    6674,
+    6675,
+    6676,
+    6677,
+    6678,
+    6679,
+    6680,
+    6681,
+    6682,
+    6683,
+    6684,
+    6685,
+    6686,
+    6720,
+    6721,
+    6722,
+    6725,
+    6726,
+    6784,
+    9260,
+    9261,
+    9262,
+    9263,
+    9264,
+    9265,
+    9275
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/2yCtrJPRpBmkdZv/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/2yCtrJPRpBmkdZv/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -66.23,
+    "s": -31.64,
+    "e": -64.96,
+    "n": -31.02
+   }
+  },
+  {
+   "id": 35466,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-23T19:55:00-03:00",
+   "to": "2026-12-23T21:55:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "CORDOBA: Cruz del Eje - Ischilin - Minas - Punilla."
+   ],
+   "provinces": [
+    {
+     "id": 14,
+     "name": "Córdoba"
+    },
+    {
+     "id": 46,
+     "name": "La Rioja"
+    }
+   ],
+   "locationIds": [
+    6026,
+    6027,
+    6028,
+    6029,
+    6030,
+    6031,
+    6032,
+    6033,
+    6034,
+    6035,
+    6036,
+    6037,
+    6038,
+    6039,
+    6040,
+    6041,
+    6042,
+    6043,
+    6044,
+    6045,
+    6046,
+    6047,
+    6048,
+    6049,
+    6050,
+    6051,
+    6052,
+    6053,
+    6054,
+    6055,
+    6056,
+    6057,
+    6058,
+    6059,
+    6060,
+    6061,
+    6062,
+    6063,
+    6064,
+    6065,
+    6066,
+    6067,
+    6068,
+    6069,
+    6070,
+    6071,
+    6072,
+    6073,
+    6074,
+    6075,
+    6076,
+    6077,
+    6078,
+    6079,
+    6080,
+    6081,
+    6082,
+    6083,
+    6084,
+    6085,
+    6086,
+    6087,
+    6100,
+    6101,
+    6102,
+    6103,
+    6104,
+    6105,
+    6106,
+    6107,
+    6108,
+    6109,
+    6110,
+    6111,
+    6112,
+    6113,
+    6114,
+    6115,
+    6116,
+    6117,
+    6118,
+    6119,
+    6120,
+    6121,
+    6122,
+    6123,
+    6124,
+    6125,
+    6126,
+    6127,
+    6128,
+    6129,
+    6133,
+    6134,
+    6142,
+    6167,
+    6168,
+    6365,
+    6596,
+    6597,
+    6602,
+    6661,
+    6662,
+    6663,
+    6664,
+    6739,
+    6740,
+    6741,
+    6742,
+    6743,
+    6744,
+    6745,
+    6746,
+    6747,
+    6748,
+    6749,
+    6750,
+    6751,
+    6752,
+    6753,
+    6754,
+    6755,
+    6756,
+    6757,
+    6758,
+    6759,
+    6761,
+    6762,
+    6763,
+    6764,
+    7146,
+    10788,
+    9108
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/jRrdAU5v6ImPtWK/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/jRrdAU5v6ImPtWK/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -65.72,
+    "s": -31.19,
+    "e": -64.48,
+    "n": -30.3
    }
   },
   {
