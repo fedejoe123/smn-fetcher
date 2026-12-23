@@ -9,7 +9,7 @@ const STATION = process.env.STATION || "LU4AFJ-13";
 const LOGIN = process.env.APRS_LOGIN || "LU4AFJ-WX"; // distinto del de la estación: APRS-IS no admite repetidos
 const HOST = process.env.APRS_HOST || "rotate.aprs2.net";
 const PORT = Number(process.env.APRS_PORT || 14580);
-const WAIT_MIN = Number(process.env.WAIT_MIN || 35); // la baliza sale cada 30 min
+const WAIT_MIN = Number(process.env.WAIT_MIN || 65); // la baliza sale cada 30 min y a veces no la oye ningún iGate
 const FILE = process.env.OUT_FILE || path.join(__dirname, "..", "docs", "historial.json");
 
 const round1 = (v) => Math.round(v * 10) / 10;
