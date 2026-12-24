@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-24T01:15:18.277Z",
- "count": 6,
- "acpCount": 5,
+ "generated": "2026-12-24T01:30:29.207Z",
+ "count": 5,
+ "acpCount": 4,
  "satCount": 1,
  "ok": true,
  "acpStatus": 200,
@@ -15,93 +15,6 @@
  },
  "source": "home-flaresolverr",
  "alerts": [
-  {
-   "id": 35468,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-23T20:24:00-03:00",
-   "to": "2026-12-23T22:24:00-03:00",
-   "region": "Sector Norte",
-   "zones": [
-    "CATAMARCA: Ancasti - Capayan - La Paz.",
-    "LA RIOJA: Chamical - La Rioja.",
-    "CORDOBA: Cruz del Eje - Ischilin - Tulumba."
-   ],
-   "provinces": [
-    {
-     "id": 10,
-     "name": "Catamarca"
-    },
-    {
-     "id": 14,
-     "name": "Córdoba"
-    },
-    {
-     "id": 46,
-     "name": "La Rioja"
-    }
-   ],
-   "locationIds": [
-    5260,
-    5284,
-    5285,
-    5286,
-    5287,
-    5288,
-    5289,
-    5290,
-    5291,
-    5292,
-    5293,
-    5294,
-    5295,
-    5296,
-    5297,
-    5298,
-    5299,
-    5316,
-    5317,
-    6021,
-    6090,
-    6091,
-    6092,
-    6093,
-    6094,
-    6095,
-    6096,
-    6097,
-    6098,
-    6139,
-    9052,
-    9053,
-    9091,
-    9092,
-    9102,
-    9103
-   ],
-   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/QGStTh93NoaenvC/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/QGStTh93NoaenvC/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -65.91,
-    "s": -30.37,
-    "e": -64.64,
-    "n": -29.37
-   }
-  },
   {
    "id": 35470,
    "source": "acp",
