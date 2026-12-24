@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-24T17:00:18.706Z",
- "count": 0,
- "acpCount": 0,
+ "generated": "2026-12-24T17:15:18.644Z",
+ "count": 1,
+ "acpCount": 1,
  "satCount": 0,
  "ok": true,
  "acpStatus": 200,
@@ -14,5 +14,129 @@
   "emitted": 0
  },
  "source": "home-flaresolverr",
- "alerts": []
+ "alerts": [
+  {
+   "id": 35512,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-24T14:00:00-03:00",
+   "to": "2026-12-24T16:00:00-03:00",
+   "region": "Sector Norte",
+   "zones": [
+    "SANTA FE: La Capital.",
+    "ENTRE RIOS: Diamante - Nogoya - Parana - Tala - Villaguay."
+   ],
+   "provinces": [
+    {
+     "id": 82,
+     "name": "Santa Fe"
+    },
+    {
+     "id": 30,
+     "name": "Entre Ríos"
+    }
+   ],
+   "locationIds": [
+    2169,
+    2170,
+    2171,
+    2229,
+    7572,
+    7573,
+    7574,
+    7575,
+    7590,
+    7591,
+    7592,
+    7624,
+    7625,
+    7626,
+    7628,
+    7629,
+    7630,
+    7631,
+    7632,
+    7633,
+    7634,
+    7635,
+    7636,
+    7637,
+    7638,
+    7639,
+    7640,
+    7641,
+    7642,
+    7643,
+    7644,
+    7645,
+    7647,
+    7648,
+    7649,
+    7650,
+    7651,
+    7652,
+    7653,
+    7654,
+    7655,
+    7657,
+    7658,
+    7659,
+    7661,
+    7662,
+    7663,
+    7664,
+    7665,
+    7666,
+    7668,
+    7669,
+    7747,
+    7764,
+    7765,
+    7766,
+    7769,
+    7779,
+    7790,
+    7793,
+    7794,
+    7795,
+    7796,
+    7797,
+    7798,
+    7799,
+    7800,
+    7801,
+    7802,
+    7805,
+    7807,
+    7808,
+    7879,
+    7880,
+    10748,
+    10749,
+    10755
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrastrados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes.\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n6- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n7- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/30gzI6Mwqf8t9OS/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/30gzI6Mwqf8t9OS/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -60.76,
+    "s": -32.36,
+    "e": -59,
+    "n": -31.53
+   }
+  }
+ ]
 }
