@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-24T05:15:18.250Z",
- "count": 8,
- "acpCount": 8,
+ "generated": "2026-12-24T05:30:27.458Z",
+ "count": 9,
+ "acpCount": 9,
  "satCount": 0,
  "ok": true,
  "acpStatus": 200,
@@ -794,6 +794,67 @@
     "s": -38.29,
     "e": -60.93,
     "n": -37.75
+   }
+  },
+  {
+   "id": 35491,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS.",
+   "severity": "N",
+   "from": "2026-12-24T02:22:00-03:00",
+   "to": "2026-12-24T03:22:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "BUENOS AIRES: Azul - Laprida - Olavarria - Tapalque."
+   ],
+   "provinces": [
+    {
+     "id": 6,
+     "name": "Buenos Aires"
+    }
+   ],
+   "locationIds": [
+    4116,
+    4118,
+    4193,
+    4195,
+    4196,
+    4197,
+    4198,
+    4199,
+    4200,
+    4201,
+    4202,
+    4203,
+    4204,
+    4205,
+    4206,
+    4207,
+    4240,
+    4241,
+    4246,
+    4249
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/7WDrFp1XK4c2Z8k/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/7WDrFp1XK4c2Z8k/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -61.15,
+    "s": -37.3,
+    "e": -59.7,
+    "n": -36.58
    }
   }
  ]
