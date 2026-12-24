@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-24T00:15:18.233Z",
- "count": 6,
- "acpCount": 5,
+ "generated": "2026-12-24T00:30:27.906Z",
+ "count": 7,
+ "acpCount": 6,
  "satCount": 1,
  "ok": true,
  "acpStatus": 200,
@@ -518,6 +518,113 @@
     "s": -36.56,
     "e": -58.89,
     "n": -35.49
+   }
+  },
+  {
+   "id": 35470,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-23T21:13:00-03:00",
+   "to": "2026-12-23T23:13:00-03:00",
+   "region": "Sector Norte",
+   "zones": [
+    "CATAMARCA: Ancasti - Capayan - La Paz.",
+    "LA RIOJA: La Rioja."
+   ],
+   "provinces": [
+    {
+     "id": 10,
+     "name": "Catamarca"
+    },
+    {
+     "id": 46,
+     "name": "La Rioja"
+    }
+   ],
+   "locationIds": [
+    5164,
+    5166,
+    5167,
+    5168,
+    5242,
+    5243,
+    5244,
+    5245,
+    5249,
+    5259,
+    5262,
+    5263,
+    5264,
+    5265,
+    5266,
+    5267,
+    5268,
+    5269,
+    5270,
+    5271,
+    5272,
+    5273,
+    5274,
+    5275,
+    5276,
+    5277,
+    5278,
+    5279,
+    5280,
+    5281,
+    5282,
+    5283,
+    5300,
+    5301,
+    5302,
+    5303,
+    5304,
+    5305,
+    5306,
+    5307,
+    5308,
+    5309,
+    5310,
+    5311,
+    5312,
+    5313,
+    5314,
+    5315,
+    5318,
+    5319,
+    5320,
+    8958,
+    8959,
+    8960,
+    8961,
+    8978,
+    8979,
+    8989,
+    9047,
+    9048,
+    9049
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/egp6ANbfZlxVKiI/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/egp6ANbfZlxVKiI/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -66.39,
+    "s": -29.48,
+    "e": -64.86,
+    "n": -28.86
    }
   },
   {
