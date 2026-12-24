@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-24T01:00:18.141Z",
- "count": 5,
- "acpCount": 4,
+ "generated": "2026-12-24T01:15:18.277Z",
+ "count": 6,
+ "acpCount": 5,
  "satCount": 1,
  "ok": true,
  "acpStatus": 200,
@@ -469,6 +469,129 @@
     "s": -36.54,
     "e": -57.97,
     "n": -35.26
+   }
+  },
+  {
+   "id": 35473,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-23T22:08:00-03:00",
+   "to": "2026-12-24T00:08:00-03:00",
+   "region": "Sector Norte",
+   "zones": [
+    "SALTA: Cafayate.",
+    "TUCUMAN: Burruyacu - Cruz Alta - Lules - Tafi del Valle - Tafi Viejo - Trancas - Yerba Buena."
+   ],
+   "provinces": [
+    {
+     "id": 66,
+     "name": "Salta"
+    },
+    {
+     "id": 90,
+     "name": "Tucumán"
+    }
+   ],
+   "locationIds": [
+    1224,
+    10050,
+    10052,
+    10053,
+    10054,
+    10055,
+    10056,
+    10057,
+    10058,
+    10066,
+    10067,
+    10068,
+    10069,
+    10070,
+    10071,
+    10072,
+    10073,
+    10074,
+    10075,
+    10076,
+    10077,
+    10078,
+    10079,
+    10084,
+    10085,
+    10086,
+    10087,
+    10088,
+    10089,
+    10090,
+    10091,
+    10092,
+    10096,
+    10097,
+    10098,
+    10099,
+    10100,
+    10101,
+    10119,
+    10120,
+    10121,
+    10122,
+    10123,
+    10124,
+    10125,
+    10126,
+    10127,
+    10128,
+    10129,
+    10142,
+    10143,
+    10144,
+    10145,
+    10146,
+    10147,
+    10148,
+    10149,
+    10150,
+    10151,
+    10152,
+    10153,
+    10154,
+    10155,
+    10156,
+    10157,
+    10158,
+    10159,
+    10176,
+    10183,
+    10184,
+    10186,
+    10227,
+    10228,
+    10241,
+    10246,
+    10661,
+    10663
+   ],
+   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/m0IXWdUOskJ4q97/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/m0IXWdUOskJ4q97/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -66.01,
+    "s": -26.86,
+    "e": -64.94,
+    "n": -26.15
    }
   },
   {
