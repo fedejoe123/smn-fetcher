@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T02:45:20.330Z",
+ "generated": "2026-12-24T03:15:20.071Z",
  "source": "home-flaresolverr",
  "location": {
   "name": "Parque Patricios",
@@ -14,22 +14,21 @@
   "smnDept": "CABA"
  },
  "now": {
-  "date": "2026-12-23T23:00:00-03:00",
-  "temp": 26.6,
-  "humidity": 79,
+  "date": "2026-12-24T00:00:00-03:00",
+  "temp": 26.5,
+  "humidity": 80,
   "pressure": 1002.4,
-  "feels_like": 28.8,
+  "feels_like": 28.7,
   "visibility": 10,
   "desc": "Cubierto",
   "wind": {
-   "direction": "Sudeste",
-   "deg": 135,
-   "speed": 4
+   "direction": "Este",
+   "deg": 90,
+   "speed": 2
   },
-  "line": "Ahora: 27C, Cubierto, hum 79%, v Sudeste 4km/h"
+  "line": "Ahora: 27C, Cubierto, hum 80%, v Este 2km/h"
  },
  "lines": [
-  "Mie 23/12: 24/24C Tormentas aisladas, lluvia 70%, v NE",
   "Jue 24/12: 24/30C Parcialmente nublado, lluvia 70%, v NE",
   "Vie 25/12: 22/28C Tormentas aisladas, lluvia 40%, v S",
   "Sab 26/12: 18/30C Despejado, v SO",
@@ -38,46 +37,10 @@
   "Mar 29/12: 22/33C Mayormente nublado, v NE",
   "Mie 30/12: 22/29C Mayormente nublado, lluvia 10%, v SO"
  ],
- "compact": "Hoy 24/24 torm; Jue 24/30 nub",
- "dias": 8,
- "fileDate": "2026-12-23",
+ "compact": "Hoy 24/30 nub; Vie 22/28 torm",
+ "dias": 7,
+ "fileDate": "2026-12-24",
  "forecast": [
-  {
-   "date": "2026-12-23",
-   "temp_min": null,
-   "temp_max": null,
-   "humidity_min": null,
-   "humidity_max": null,
-   "early_morning": null,
-   "morning": null,
-   "afternoon": null,
-   "night": {
-    "humidity": 88,
-    "rain_prob_range": [
-     40,
-     70
-    ],
-    "gust_range": null,
-    "temperature": 24,
-    "visibility": "Regular",
-    "rain06h": 0,
-    "feels_like": null,
-    "weather": {
-     "description": "Tormentas aisladas",
-     "id": 76
-    },
-    "wind": {
-     "direction": "NE",
-     "deg": 67.5,
-     "speed_range": [
-      7,
-      12
-     ]
-    },
-    "river": null,
-    "border": null
-   }
-  },
   {
    "date": "2026-12-24",
    "temp_min": 24,
