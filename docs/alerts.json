@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-24T23:15:19.172Z",
- "count": 4,
- "acpCount": 3,
+ "generated": "2026-12-24T23:30:28.041Z",
+ "count": 5,
+ "acpCount": 4,
  "satCount": 1,
  "ok": true,
  "acpStatus": 200,
@@ -279,6 +279,105 @@
     "s": -32.59,
     "e": -59.24,
     "n": -30.93
+   }
+  },
+  {
+   "id": 35521,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-24T20:19:00-03:00",
+   "to": "2026-12-24T22:19:00-03:00",
+   "region": "Sector Norte",
+   "zones": [
+    "SALTA: Anta - Cerrillos - Chicoana - Gral Guemes - Guachipas - La Vinia - Metan - Rosario de Lerma - Salta."
+   ],
+   "provinces": [
+    {
+     "id": 66,
+     "name": "Salta"
+    }
+   ],
+   "locationIds": [
+    459,
+    460,
+    464,
+    465,
+    466,
+    467,
+    468,
+    469,
+    470,
+    471,
+    472,
+    473,
+    475,
+    497,
+    498,
+    906,
+    907,
+    908,
+    909,
+    910,
+    923,
+    924,
+    925,
+    926,
+    927,
+    928,
+    929,
+    930,
+    931,
+    932,
+    933,
+    934,
+    935,
+    936,
+    937,
+    958,
+    959,
+    960,
+    961,
+    962,
+    963,
+    964,
+    965,
+    973,
+    974,
+    975,
+    976,
+    977,
+    978,
+    979,
+    994,
+    995,
+    996,
+    997,
+    998,
+    1023,
+    1178,
+    1179
+   ],
+   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/bD2yzw5cMICO1FL/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/bD2yzw5cMICO1FL/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -65.58,
+    "s": -25.43,
+    "e": -64.81,
+    "n": -24.88
    }
   },
   {
