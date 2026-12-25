@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-25T20:00:19.191Z",
- "count": 1,
- "acpCount": 0,
+ "generated": "2026-12-25T20:15:19.341Z",
+ "count": 2,
+ "acpCount": 1,
  "satCount": 1,
  "ok": true,
  "acpStatus": 200,
@@ -15,6 +15,87 @@
  },
  "source": "home-flaresolverr",
  "alerts": [
+  {
+   "id": 35562,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-25T17:10:00-03:00",
+   "to": "2026-12-25T18:10:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "SAN LUIS: Ayacucho - Belgrano - Ldor Gral San Martin."
+   ],
+   "provinces": [
+    {
+     "id": 74,
+     "name": "San Luis"
+    }
+   ],
+   "locationIds": [
+    1548,
+    1549,
+    1551,
+    1554,
+    1555,
+    1556,
+    1557,
+    1558,
+    1562,
+    1563,
+    1564,
+    1565,
+    1566,
+    1567,
+    1568,
+    1569,
+    1571,
+    1572,
+    1573,
+    1574,
+    1575,
+    1593,
+    1596,
+    1597,
+    1598,
+    1599,
+    1613,
+    1614,
+    1619,
+    1620,
+    1631,
+    1632,
+    1633,
+    1634,
+    1635,
+    1636,
+    1637,
+    1694,
+    10687,
+    10867
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/8Z6cyTpoHivFjGA/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/8Z6cyTpoHivFjGA/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -66.44,
+    "s": -32.73,
+    "e": -65.46,
+    "n": -32.36
+   }
+  },
   {
    "id": "sat-762-2026-12-25-L3",
    "source": "sat",
