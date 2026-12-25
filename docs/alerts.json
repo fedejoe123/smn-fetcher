@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-25T19:45:19.903Z",
- "count": 2,
- "acpCount": 1,
+ "generated": "2026-12-25T20:00:19.191Z",
+ "count": 1,
+ "acpCount": 0,
  "satCount": 1,
  "ok": true,
  "acpStatus": 200,
@@ -15,88 +15,6 @@
  },
  "source": "home-flaresolverr",
  "alerts": [
-  {
-   "id": 35561,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-25T14:53:00-03:00",
-   "to": "2026-12-25T16:53:00-03:00",
-   "region": "Sector Centro",
-   "zones": [
-    "ENTRE RIOS: Concepcion del Ururguay - Gualeguay - Gualeguaychu - Nogoya - Tala."
-   ],
-   "provinces": [
-    {
-     "id": 30,
-     "name": "Entre Ríos"
-    }
-   ],
-   "locationIds": [
-    7719,
-    7720,
-    7721,
-    7722,
-    7723,
-    7724,
-    7727,
-    7728,
-    7729,
-    7730,
-    7731,
-    7732,
-    7733,
-    7734,
-    7735,
-    7736,
-    7737,
-    7738,
-    7739,
-    7752,
-    7753,
-    7754,
-    7762,
-    7763,
-    7769,
-    7770,
-    7772,
-    7773,
-    7774,
-    7778,
-    7780,
-    7813,
-    7829,
-    7830,
-    7831,
-    7844,
-    7851,
-    7858,
-    7859,
-    7877,
-    10752
-   ],
-   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/k3riYXOZWTwRMmG/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/k3riYXOZWTwRMmG/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -59.67,
-    "s": -33.26,
-    "e": -58.07,
-    "n": -32.26
-   }
-  },
   {
    "id": "sat-762-2026-12-25-L3",
    "source": "sat",
