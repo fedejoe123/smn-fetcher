@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-25T11:30:29.579Z",
- "count": 4,
- "acpCount": 3,
+ "generated": "2026-12-25T11:45:19.040Z",
+ "count": 5,
+ "acpCount": 4,
  "satCount": 1,
  "ok": true,
  "acpStatus": 200,
@@ -15,92 +15,6 @@
  },
  "source": "home-flaresolverr",
  "alerts": [
-  {
-   "id": 35540,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-25T06:38:00-03:00",
-   "to": "2026-12-25T08:38:00-03:00",
-   "region": "Sector Centro",
-   "zones": [
-    "SAN LUIS: Cnel Pringles - Gdor Dupuy - Gral Pedernera - Juan M. de Pueyrredon."
-   ],
-   "provinces": [
-    {
-     "id": 74,
-     "name": "San Luis"
-    },
-    {
-     "id": 14,
-     "name": "Córdoba"
-    }
-   ],
-   "locationIds": [
-    1723,
-    1729,
-    1730,
-    1731,
-    1732,
-    1733,
-    1734,
-    1735,
-    1736,
-    1737,
-    1750,
-    1751,
-    1752,
-    1753,
-    1772,
-    1773,
-    1774,
-    1775,
-    1776,
-    1777,
-    1781,
-    1785,
-    1786,
-    7104,
-    7105,
-    7106,
-    7107,
-    7108,
-    7109,
-    7110,
-    7111,
-    7112,
-    7116,
-    7117,
-    7118,
-    7119,
-    7120,
-    7121,
-    7122,
-    7124,
-    7145
-   ],
-   "instructions": "1- Retirá o asegurá objetos que puedan ser arrastrados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes.\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n6- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n7- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/8YoMUH2wRNGXsQz/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/8YoMUH2wRNGXsQz/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -66.68,
-    "s": -35.08,
-    "e": -64.58,
-    "n": -33.45
-   }
-  },
   {
    "id": 35541,
    "source": "acp",
@@ -383,6 +297,140 @@
     "s": -31.94,
     "e": -57.8,
     "n": -30.59
+   }
+  },
+  {
+   "id": 35543,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-25T08:31:00-03:00",
+   "to": "2026-12-25T10:31:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "CORDOBA: Gral Roca - Pres Roque S. Pena - Rio Cuarto.",
+    "SAN LUIS: Gral Pedernera."
+   ],
+   "provinces": [
+    {
+     "id": 74,
+     "name": "San Luis"
+    },
+    {
+     "id": 14,
+     "name": "Córdoba"
+    }
+   ],
+   "locationIds": [
+    1767,
+    1768,
+    1769,
+    7047,
+    7080,
+    7086,
+    7088,
+    7089,
+    7094,
+    7096,
+    7125,
+    7126,
+    7127,
+    7128,
+    7129,
+    7130,
+    7131,
+    7132,
+    7133,
+    7134,
+    7135,
+    7136,
+    7137
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/XCOWcUw8PyuEARb/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/XCOWcUw8PyuEARb/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -65.28,
+    "s": -34.66,
+    "e": -63.45,
+    "n": -33.74
+   }
+  },
+  {
+   "id": 35544,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-25T08:34:00-03:00",
+   "to": "2026-12-25T10:34:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "MENDOZA: Gral Alvear - La Paz - San Rafael.",
+    "SAN LUIS: Gdor Dupuy - Gral Pedernera - Juan M. de Pueyrredon."
+   ],
+   "provinces": [
+    {
+     "id": 50,
+     "name": "Mendoza"
+    },
+    {
+     "id": 74,
+     "name": "San Luis"
+    }
+   ],
+   "locationIds": [
+    9541,
+    1502,
+    1503,
+    1507,
+    1772,
+    1773,
+    1774,
+    1775,
+    1776,
+    1777,
+    1778,
+    1779,
+    1780,
+    1781,
+    1782,
+    1783,
+    1784,
+    1785,
+    1786
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/lmG2ef16ETAQ0Fg/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/lmG2ef16ETAQ0Fg/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -67.5,
+    "s": -35.26,
+    "e": -65.14,
+    "n": -33.95
    }
   },
   {
