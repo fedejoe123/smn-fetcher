@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-25T20:45:19.136Z",
- "count": 5,
- "acpCount": 4,
+ "generated": "2026-12-25T21:00:19.609Z",
+ "count": 6,
+ "acpCount": 5,
  "satCount": 1,
  "ok": true,
  "acpStatus": 200,
@@ -282,6 +282,78 @@
    }
   },
   {
+   "id": 35566,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-25T17:44:00-03:00",
+   "to": "2026-12-25T18:44:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "SANTA FE: Gral Lopez.",
+    "BUENOS AIRES: Florentino Ameghino - Gral Arenales - Gral Pinto - Gral Villegas - Junin - L. N. Alem - Lincoln."
+   ],
+   "provinces": [
+    {
+     "id": 82,
+     "name": "Santa Fe"
+    },
+    {
+     "id": 6,
+     "name": "Buenos Aires"
+    }
+   ],
+   "locationIds": [
+    2425,
+    2426,
+    2428,
+    2431,
+    2432,
+    2433,
+    4621,
+    4622,
+    4625,
+    4626,
+    4627,
+    4628,
+    4629,
+    4630,
+    4633,
+    4645,
+    4660,
+    4661,
+    4662,
+    4664,
+    4665,
+    4697,
+    4698,
+    4706,
+    4714,
+    4715
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/ktOhLSd9GPHbujv/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/ktOhLSd9GPHbujv/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -62.4,
+    "s": -34.75,
+    "e": -61.13,
+    "n": -34.08
+   }
+  },
+  {
    "id": "sat-762-2026-12-25-L3",
    "source": "sat",
    "event": "Tormentas",
@@ -313,7 +385,7 @@
      "levels": {
       "early_morning": null,
       "morning": null,
-      "afternoon": 1,
+      "afternoon": null,
       "night": 3
      }
     }
