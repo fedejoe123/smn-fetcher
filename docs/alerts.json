@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T08:45:19.393Z",
+ "generated": "2026-12-25T09:00:19.070Z",
  "count": 4,
  "acpCount": 3,
  "satCount": 1,
@@ -491,7 +491,7 @@
      "name": "Tormentas",
      "level": 3,
      "levels": {
-      "early_morning": 1,
+      "early_morning": null,
       "morning": 1,
       "afternoon": 1,
       "night": 3
