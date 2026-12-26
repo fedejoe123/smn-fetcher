@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T00:00:19.737Z",
+ "generated": "2026-12-26T00:15:19.934Z",
  "count": 6,
  "acpCount": 5,
  "satCount": 1,
@@ -266,60 +266,6 @@
     "s": -36.5,
     "e": -61.21,
     "n": -34.95
-   }
-  },
-  {
-   "id": 35578,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-25T20:06:00-03:00",
-   "to": "2026-12-25T21:06:00-03:00",
-   "region": "Sector Centro",
-   "zones": [
-    "ENTRE RIOS: Islas del Ibicuy.",
-    "BUENOS AIRES: Campana - Escobar - San Fernando - Tigre - Zarate.",
-    "RIO DE LA PLATA: Rio de la Plata Interior."
-   ],
-   "provinces": [
-    {
-     "id": 6,
-     "name": "Buenos Aires"
-    },
-    {
-     "id": 30,
-     "name": "Entre Ríos"
-    }
-   ],
-   "locationIds": [
-    4575,
-    4744,
-    4745,
-    4794,
-    4795,
-    4805,
-    7856
-   ],
-   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/LKiv1RDWmPbV3a7/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/LKiv1RDWmPbV3a7/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -59.04,
-    "s": -34.41,
-    "e": -58.43,
-    "n": -33.77
    }
   },
   {
@@ -627,6 +573,56 @@
     "s": -34.54,
     "e": -58.47,
     "n": -34.22
+   }
+  },
+  {
+   "id": 35581,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS.",
+   "severity": "N",
+   "from": "2026-12-25T21:01:00-03:00",
+   "to": "2026-12-25T22:01:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "BUENOS AIRES: Chascomus - Magdalena - Punta Indio.",
+    "RIO DE LA PLATA: Rio de la Plata Exterior."
+   ],
+   "provinces": [
+    {
+     "id": 6,
+     "name": "Buenos Aires"
+    }
+   ],
+   "locationIds": [
+    3815,
+    3825,
+    3826,
+    3828,
+    3829,
+    3830,
+    3831,
+    3832
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/fLKYvIBkslQN4x1/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/fLKYvIBkslQN4x1/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -57.7,
+    "s": -35.73,
+    "e": -57.11,
+    "n": -35.25
    }
   },
   {
