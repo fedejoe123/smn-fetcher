@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-26T07:45:19.539Z",
- "count": 4,
- "acpCount": 4,
+ "generated": "2026-12-26T08:00:20.199Z",
+ "count": 3,
+ "acpCount": 3,
  "satCount": 0,
  "ok": true,
  "acpStatus": 200,
@@ -15,88 +15,6 @@
  },
  "source": "home-flaresolverr",
  "alerts": [
-  {
-   "id": 35602,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-26T02:52:00-03:00",
-   "to": "2026-12-26T04:52:00-03:00",
-   "region": "Sector Norte",
-   "zones": [
-    "SANTIAGO DEL ESTERO: Atamisqui - Choya - Loreto - Ojo de Agua - Quebrachos."
-   ],
-   "provinces": [
-    {
-     "id": 86,
-     "name": "Santiago del Estero"
-    }
-   ],
-   "locationIds": [
-    3376,
-    3382,
-    3383,
-    3384,
-    3385,
-    3386,
-    3387,
-    3388,
-    3389,
-    3393,
-    3394,
-    3395,
-    3396,
-    3397,
-    3398,
-    3399,
-    3421,
-    3422,
-    3423,
-    3427,
-    3428,
-    3429,
-    3430,
-    3431,
-    3432,
-    3434,
-    3435,
-    3452,
-    3453,
-    3457,
-    3458,
-    3459,
-    3631,
-    3632,
-    3633,
-    3634,
-    3635,
-    3637,
-    3646,
-    3647,
-    3720
-   ],
-   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/0Mo2RschtILjipT/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/0Mo2RschtILjipT/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -64.71,
-    "s": -29.44,
-    "e": -63.69,
-    "n": -28.33
-   }
-  },
   {
    "id": 35604,
    "source": "acp",
