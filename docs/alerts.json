@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-26T04:15:19.586Z",
- "count": 7,
- "acpCount": 7,
+ "generated": "2026-12-26T04:30:37.967Z",
+ "count": 8,
+ "acpCount": 8,
  "satCount": 0,
  "ok": true,
  "acpStatus": 200,
@@ -1077,6 +1077,103 @@
     "s": -31.47,
     "e": -58.95,
     "n": -29.13
+   }
+  },
+  {
+   "id": 35596,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-26T01:15:00-03:00",
+   "to": "2026-12-26T02:15:00-03:00",
+   "region": "Sector Norte",
+   "zones": [
+    "CATAMARCA: La Paz.",
+    "CORDOBA: Cruz del Eje - Ischilin - Punilla - Tulumba."
+   ],
+   "provinces": [
+    {
+     "id": 14,
+     "name": "Córdoba"
+    }
+   ],
+   "locationIds": [
+    6047,
+    6083,
+    6084,
+    6085,
+    6086,
+    6087,
+    6090,
+    6091,
+    6092,
+    6093,
+    6094,
+    6095,
+    6096,
+    6097,
+    6098,
+    6099,
+    6100,
+    6101,
+    6102,
+    6105,
+    6107,
+    6108,
+    6119,
+    6120,
+    6122,
+    6123,
+    6124,
+    6125,
+    6126,
+    6127,
+    6128,
+    6129,
+    6130,
+    6131,
+    6132,
+    6133,
+    6134,
+    6135,
+    6136,
+    6137,
+    6138,
+    6139,
+    6140,
+    6141,
+    6144,
+    6145,
+    6146,
+    6147,
+    6148,
+    6150,
+    6155,
+    6156,
+    6161,
+    6197,
+    10788
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/GSNP5mR3CD0E7MU/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/GSNP5mR3CD0E7MU/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -65.32,
+    "s": -30.91,
+    "e": -64.38,
+    "n": -29.8
    }
   }
  ]
