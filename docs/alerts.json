@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-26T15:30:42.585Z",
- "count": 2,
- "acpCount": 2,
+ "generated": "2026-12-26T15:45:19.744Z",
+ "count": 3,
+ "acpCount": 3,
  "satCount": 0,
  "ok": true,
  "acpStatus": 200,
@@ -367,6 +367,96 @@
     "s": -25.6,
     "e": -62.5,
     "n": -23.41
+   }
+  },
+  {
+   "id": 35621,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-26T12:29:00-03:00",
+   "to": "2026-12-26T14:29:00-03:00",
+   "region": "Sector Norte",
+   "zones": [
+    "MISIONES: 25 de Mayo - Cainguas - Candelaria - Leandro N. Alem - Obera - San Ignacio - San Javier."
+   ],
+   "provinces": [
+    {
+     "id": 54,
+     "name": "Misiones"
+    }
+   ],
+   "locationIds": [
+    9606,
+    9607,
+    9608,
+    9696,
+    9697,
+    9698,
+    9699,
+    9700,
+    9703,
+    9704,
+    9705,
+    9709,
+    9710,
+    9711,
+    9718,
+    9721,
+    9722,
+    9723,
+    9724,
+    9725,
+    9726,
+    9727,
+    9728,
+    9730,
+    9731,
+    9732,
+    9736,
+    9737,
+    9739,
+    9743,
+    9744,
+    9747,
+    9750,
+    9751,
+    9752,
+    9756,
+    9757,
+    9760,
+    9762,
+    9763,
+    9765,
+    9773,
+    10714,
+    10718,
+    10720,
+    10722,
+    10725,
+    10727,
+    10839
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrastrados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes.\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n6- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n7- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/iY15mB8wgfRkKdH/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/iY15mB8wgfRkKdH/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -55.57,
+    "s": -27.83,
+    "e": -54.36,
+    "n": -26.98
    }
   }
  ]
