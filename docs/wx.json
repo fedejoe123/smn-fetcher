@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T02:45:21.376Z",
+ "generated": "2026-12-26T03:15:21.435Z",
  "source": "home-flaresolverr",
  "location": {
   "name": "Parque Patricios",
@@ -14,23 +14,22 @@
   "smnDept": "CABA"
  },
  "now": {
-  "date": "2026-12-25T23:00:00-03:00",
-  "temp": 21.8,
-  "humidity": 90,
-  "pressure": 997.3,
+  "date": "2026-12-26T00:00:00-03:00",
+  "temp": 21.7,
+  "humidity": 92,
+  "pressure": 999.3,
   "feels_like": null,
-  "visibility": 10,
-  "desc": "Mayormente nublado con lluvia en la hora anterior",
+  "visibility": 6,
+  "desc": "Cubierto con lluvia fuerte",
   "wind": {
    "direction": "Sur",
    "deg": 180,
-   "speed": 10
+   "speed": 8
   },
-  "line": "Ahora: 22C, Mayormente nublado con lluvia en la hora anterior, hum "
+  "line": "Ahora: 22C, Cubierto con lluvia fuerte, hum 92%, v Sur 8km/h"
  },
  "lines": [
-  "Vie 25/12: 25/25C Tormentas fuertes, lluvia 70%, v SE",
-  "Sab 26/12: 18/30C Despejado, lluvia 10%, v SO",
+  "Sab 26/12: 18/30C Despejado, lluvia 40%, v SO",
   "Dom 27/12: 17/27C Algo nublado, v E",
   "Lun 28/12: 19/30C Parcialmente nublado, v NE",
   "Mar 29/12: 22/32C Mayormente nublado, v N",
@@ -38,49 +37,10 @@
   "Jue 31/12: 16/29C Algo nublado, v N",
   "Vie 01/01: 20/26C Mayormente nublado, v NE"
  ],
- "compact": "Hoy 25/25 torm; Sab 18/30 desp",
- "dias": 8,
- "fileDate": "2026-12-25",
+ "compact": "Hoy 18/30 desp; Dom 17/27 nub",
+ "dias": 7,
+ "fileDate": "2026-12-26",
  "forecast": [
-  {
-   "date": "2026-12-25",
-   "temp_min": null,
-   "temp_max": null,
-   "humidity_min": null,
-   "humidity_max": null,
-   "early_morning": null,
-   "morning": null,
-   "afternoon": null,
-   "night": {
-    "humidity": 80,
-    "rain_prob_range": [
-     40,
-     70
-    ],
-    "gust_range": [
-     42,
-     50
-    ],
-    "temperature": 25,
-    "visibility": "Muy mala",
-    "rain06h": 0.4,
-    "feels_like": null,
-    "weather": {
-     "description": "Tormentas fuertes",
-     "id": 89
-    },
-    "wind": {
-     "direction": "SE",
-     "deg": 135,
-     "speed_range": [
-      23,
-      31
-     ]
-    },
-    "river": null,
-    "border": null
-   }
-  },
   {
    "date": "2026-12-26",
    "temp_min": 18,
@@ -90,17 +50,17 @@
    "early_morning": {
     "humidity": 82,
     "rain_prob_range": [
-     0,
-     10
+     10,
+     40
     ],
     "gust_range": null,
     "temperature": 18,
-    "visibility": "Buena",
+    "visibility": "Regular",
     "rain06h": 2.8,
     "feels_like": null,
     "weather": {
-     "description": "Parcialmente nublado",
-     "id": 25
+     "description": "Chaparrones",
+     "id": 74
     },
     "wind": {
      "direction": "S",
