@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T00:30:26.959Z",
+ "generated": "2026-12-26T00:45:19.517Z",
  "count": 6,
  "acpCount": 5,
  "satCount": 1,
@@ -15,134 +15,6 @@
  },
  "source": "home-flaresolverr",
  "alerts": [
-  {
-   "id": 35574,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-25T19:35:00-03:00",
-   "to": "2026-12-25T21:35:00-03:00",
-   "region": "Sector Centro",
-   "zones": [
-    "CORDOBA: Gral Roca.",
-    "SAN LUIS: Gdor Dupuy.",
-    "BUENOS AIRES: Gral Villegas - Pellegrini - Rivadavia.",
-    "LA PAMPA: Chapaleufu - Maraco - Parera - Quemu Quemu - Realico - Trenel."
-   ],
-   "provinces": [
-    {
-     "id": 6,
-     "name": "Buenos Aires"
-    },
-    {
-     "id": 42,
-     "name": "La Pampa"
-    },
-    {
-     "id": 74,
-     "name": "San Luis"
-    },
-    {
-     "id": 14,
-     "name": "Córdoba"
-    }
-   ],
-   "locationIds": [
-    3781,
-    3782,
-    3783,
-    3784,
-    3785,
-    3786,
-    3787,
-    3788,
-    8766,
-    8767,
-    8768,
-    8769,
-    8770,
-    8772,
-    8773,
-    8774,
-    8775,
-    8776,
-    8777,
-    8778,
-    8779,
-    8780,
-    8781,
-    8782,
-    8783,
-    8784,
-    8788,
-    8789,
-    8790,
-    8791,
-    8792,
-    8793,
-    8794,
-    8795,
-    8796,
-    8797,
-    8798,
-    8799,
-    8800,
-    8801,
-    8802,
-    8803,
-    8804,
-    8805,
-    8806,
-    8807,
-    8808,
-    8809,
-    8810,
-    8811,
-    8860,
-    1498,
-    1499,
-    1501,
-    1502,
-    1503,
-    1504,
-    1505,
-    1506,
-    1507,
-    1775,
-    7070,
-    7071,
-    7072,
-    7083,
-    7113,
-    7114,
-    7115,
-    7141,
-    7142,
-    7143,
-    7144
-   ],
-   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/n61RJxbr5DgHOlA/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/n61RJxbr5DgHOlA/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -66.43,
-    "s": -36.35,
-    "e": -63.07,
-    "n": -34.7
-   }
-  },
   {
    "id": 35577,
    "source": "acp",
@@ -623,6 +495,72 @@
     "s": -35.73,
     "e": -57.11,
     "n": -35.25
+   }
+  },
+  {
+   "id": 35582,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS.",
+   "severity": "N",
+   "from": "2026-12-25T21:36:00-03:00",
+   "to": "2026-12-25T23:36:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "SAN LUIS: Gral Pedernera - Juan M. de Pueyrredon."
+   ],
+   "provinces": [
+    {
+     "id": 74,
+     "name": "San Luis"
+    }
+   ],
+   "locationIds": [
+    1723,
+    1724,
+    1730,
+    1731,
+    1732,
+    1733,
+    1734,
+    1735,
+    1736,
+    1750,
+    1751,
+    1752,
+    1753,
+    1754,
+    1755,
+    1756,
+    1765,
+    1766,
+    1767,
+    1768,
+    1769,
+    1774,
+    1776,
+    1777,
+    1781
+   ],
+   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/qFMZXEYy6bneAU0/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/qFMZXEYy6bneAU0/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -66.58,
+    "s": -34.6,
+    "e": -65.14,
+    "n": -33.6
    }
   },
   {
