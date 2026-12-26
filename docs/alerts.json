@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-26T02:45:19.375Z",
- "count": 8,
- "acpCount": 7,
- "satCount": 1,
+ "generated": "2026-12-26T03:15:19.364Z",
+ "count": 6,
+ "acpCount": 6,
+ "satCount": 0,
  "ok": true,
  "acpStatus": 200,
  "sat": {
@@ -11,96 +11,10 @@
   ],
   "status": 200,
   "areasMatched": 1,
-  "emitted": 1
+  "emitted": 0
  },
  "source": "home-flaresolverr",
  "alerts": [
-  {
-   "id": 35585,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-25T22:52:00-03:00",
-   "to": "2026-12-25T23:52:00-03:00",
-   "region": "Sector Centro",
-   "zones": [
-    "BUENOS AIRES: 25 de Mayo - 9 de Julio - Bragado - Carlos Casares."
-   ],
-   "provinces": [
-    {
-     "id": 6,
-     "name": "Buenos Aires"
-    }
-   ],
-   "locationIds": [
-    3902,
-    3903,
-    3904,
-    3907,
-    3910,
-    3911,
-    3912,
-    3913,
-    3914,
-    3915,
-    3918,
-    3920,
-    3921,
-    3923,
-    3924,
-    3925,
-    3933,
-    3935,
-    3951,
-    3954,
-    3955,
-    3962,
-    3963,
-    3967,
-    3968,
-    3969,
-    3970,
-    3971,
-    3987,
-    3988,
-    3989,
-    3990,
-    3991,
-    3992,
-    3993,
-    3995,
-    3996,
-    3997,
-    3999,
-    4000,
-    4001,
-    4002,
-    4006,
-    4007,
-    4008
-   ],
-   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/jGDcRPYeAol8XWn/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/jGDcRPYeAol8XWn/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -61.46,
-    "s": -35.91,
-    "e": -60.25,
-    "n": -35.15
-   }
-  },
   {
    "id": 35586,
    "source": "acp",
@@ -874,15 +788,15 @@
    }
   },
   {
-   "id": 35583,
+   "id": 35591,
    "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO.",
    "severity": "N",
-   "from": "2026-12-25T22:01:00-03:00",
-   "to": "2026-12-26T00:01:00-03:00",
+   "from": "2026-12-25T23:45:00-03:00",
+   "to": "2026-12-26T01:45:00-03:00",
    "region": "Sector Centro",
    "zones": [
-    "ENTRE RIOS: Colon - Concepcion del Ururguay - Gualeguay - Gualeguaychu - Islas del Ibicuy - Nogoya - Tala."
+    "ENTRE RIOS: Colon - Concepcion del Ururguay - Gualeguay - Gualeguaychu - Nogoya - San Salvador - Tala - Villaguay."
    ],
    "provinces": [
     {
@@ -891,6 +805,30 @@
     }
    ],
    "locationIds": [
+    7590,
+    7591,
+    7592,
+    7600,
+    7601,
+    7602,
+    7603,
+    7604,
+    7605,
+    7606,
+    7607,
+    7608,
+    7620,
+    7621,
+    7622,
+    7623,
+    7673,
+    7674,
+    7675,
+    7676,
+    7700,
+    7712,
+    7713,
+    7714,
     7719,
     7720,
     7721,
@@ -912,60 +850,75 @@
     7738,
     7739,
     7740,
+    7744,
+    7748,
     7749,
+    7750,
     7751,
     7752,
     7753,
     7754,
+    7755,
+    7756,
+    7757,
+    7760,
     7762,
     7763,
+    7764,
+    7765,
+    7768,
     7769,
     7770,
     7771,
     7772,
     7773,
     7774,
+    7775,
     7776,
+    7777,
     7778,
     7779,
     7780,
-    7782,
     7813,
     7816,
     7817,
     7818,
+    7819,
+    7820,
+    7822,
+    7823,
+    7824,
+    7825,
+    7826,
+    7827,
     7828,
     7829,
     7830,
     7831,
     7832,
-    7839,
-    7845,
-    7846,
+    7833,
+    7834,
+    7835,
+    7836,
+    7837,
     7851,
-    7852,
-    7858,
-    7859,
-    7860,
-    7861,
-    7862,
-    7867,
-    7868,
+    7875,
     7876,
     7877,
     10752,
+    10753,
     10755,
-    10756
+    10878
    ],
    "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
    "images": [
     {
      "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/LOZ1794UpsfGqRJ/avi_gral.gif"
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/7WJdsAnE6Ttm4aO/avi_gral.gif"
     },
     {
      "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/LOZ1794UpsfGqRJ/aviso.gif"
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/7WJdsAnE6Ttm4aO/aviso.gif"
     },
     {
      "title": "topes_nubosos",
@@ -973,52 +926,11 @@
     }
    ],
    "bbox": {
-    "w": -59.88,
-    "s": -33.5,
-    "e": -58.1,
-    "n": -32.07
+    "w": -59.75,
+    "s": -33.1,
+    "e": -58.03,
+    "n": -31.56
    }
-  },
-  {
-   "id": "sat-762-2026-12-25-L4",
-   "source": "sat",
-   "event": "Tormentas",
-   "severity": "naranja",
-   "level": 4,
-   "day": "2026-12-25",
-   "from": "2026-12-25T00:00:00-03:00",
-   "to": "2026-12-25T23:59:59-03:00",
-   "region": "CABA",
-   "zones": [
-    "Ciudad Autonoma de Buenos Aires"
-   ],
-   "provinces": [
-    {
-     "id": 762,
-     "name": "Ciudad Autonoma de Buenos Aires"
-    }
-   ],
-   "locationIds": [
-    762
-   ],
-   "instructions": "1- Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones.\n2- Salí solo si es necesario.\n3- Permanecé en construcciones cerradas como casas, escuelas, edificios públicos.\n4- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n5- Cerrá y aléjate de puertas y ventanas.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Retirá o asegurá objetos que puedan ser volados por el viento.\n8- Prepará un kit de emergencia con agua potable, alimentos, botiquín de primeros auxilios, radio a\npilas y linterna. Cargá los celulares con anticipación.\n9- Agendá los números locales de Protección Civil, Bomberos y Policía.",
-   "description": "El área será afectada por tormentas fuertes a severas. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo de diversos tamaños, ráfagas que pueden superar los 100 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 70 y 180 mm, que pueden ser superados en forma puntual. Los valores mas altos se esperan en la zona comprendida entre Santiago del Estero, norte de Santa Fé, Sur de Corrientes y norte de Entre Ríos.",
-   "events": [
-    {
-     "id": 41,
-     "name": "Tormentas",
-     "level": 4,
-     "levels": {
-      "early_morning": null,
-      "morning": null,
-      "afternoon": null,
-      "night": 4
-     }
-    }
-   ],
-   "area_id": 762,
-   "images": [],
-   "bbox": null
   }
  ]
 }
