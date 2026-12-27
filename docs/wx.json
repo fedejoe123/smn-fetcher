@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T09:00:24.887Z",
+ "generated": "2026-12-27T09:15:22.530Z",
  "source": "home-flaresolverr",
  "location": {
   "name": "Parque Patricios",
@@ -14,19 +14,19 @@
   "smnDept": "CABA"
  },
  "now": {
-  "date": "2026-12-27T05:00:00-03:00",
-  "temp": 18.5,
-  "humidity": 43,
-  "pressure": 1014.4,
+  "date": "2026-12-27T06:00:00-03:00",
+  "temp": 17.6,
+  "humidity": 49,
+  "pressure": 1014.8,
   "feels_like": null,
   "visibility": 10,
   "desc": "Despejado",
   "wind": {
-   "direction": "Este",
-   "deg": 90,
+   "direction": "Sudeste",
+   "deg": 135,
    "speed": 6
   },
-  "line": "Ahora: 19C, Despejado, hum 43%, v Este 6km/h"
+  "line": "Ahora: 18C, Despejado, hum 49%, v Sudeste 6km/h"
  },
  "lines": [
   "Dom 27/12: 18/27C Algo nublado, v E",
@@ -47,32 +47,7 @@
    "temp_max": 27,
    "humidity_min": 52,
    "humidity_max": 68,
-   "early_morning": {
-    "humidity": 68,
-    "rain_prob_range": [
-     0,
-     0
-    ],
-    "gust_range": null,
-    "temperature": 18,
-    "visibility": "Buena",
-    "rain06h": 0,
-    "feels_like": null,
-    "weather": {
-     "description": "Despejado",
-     "id": 3
-    },
-    "wind": {
-     "direction": "SE",
-     "deg": 135,
-     "speed_range": [
-      7,
-      12
-     ]
-    },
-    "river": null,
-    "border": null
-   },
+   "early_morning": null,
    "morning": {
     "humidity": 64,
     "rain_prob_range": [
