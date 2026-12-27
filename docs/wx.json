@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T09:30:31.440Z",
+ "generated": "2026-12-27T09:45:27.837Z",
  "source": "home-flaresolverr",
  "location": {
   "name": "Parque Patricios",
@@ -29,22 +29,22 @@
   "line": "Ahora: 18C, Despejado, hum 49%, v Sudeste 6km/h"
  },
  "lines": [
-  "Dom 27/12: 18/27C Algo nublado, v E",
+  "Dom 27/12: 17/28C Ligeramente nublado, v E",
   "Lun 28/12: 19/30C Parcialmente nublado, v N",
   "Mar 29/12: 22/32C Mayormente nublado, v N",
-  "Mie 30/12: 20/28C Tormentas aisladas, lluvia 40%, v SO",
+  "Mie 30/12: 21/28C Tormentas aisladas, lluvia 40%, v S",
   "Jue 31/12: 13/26C Algo nublado, v SO",
   "Vie 01/01: 18/28C Parcialmente nublado, v NO",
   "Sab 02/01: 20/29C Mayormente nublado, v N"
  ],
- "compact": "Hoy 18/27 nub; Lun 19/30 nub",
+ "compact": "Hoy 17/28 nub; Lun 19/30 nub",
  "dias": 7,
  "fileDate": "2026-12-27",
  "forecast": [
   {
    "date": "2026-12-27",
-   "temp_min": 18,
-   "temp_max": 27,
+   "temp_min": 17,
+   "temp_max": 28,
    "humidity_min": 52,
    "humidity_max": 68,
    "early_morning": null,
@@ -55,7 +55,7 @@
      0
     ],
     "gust_range": null,
-    "temperature": 22,
+    "temperature": 21,
     "visibility": "Buena",
     "rain06h": 0,
     "feels_like": null,
@@ -81,13 +81,13 @@
      0
     ],
     "gust_range": null,
-    "temperature": 27,
+    "temperature": 28,
     "visibility": "Buena",
     "rain06h": 0,
     "feels_like": null,
     "weather": {
-     "description": "Algo nublado",
-     "id": 19
+     "description": "Ligeramente nublado",
+     "id": 13
     },
     "wind": {
      "direction": "E",
@@ -166,13 +166,13 @@
      0
     ],
     "gust_range": null,
-    "temperature": 23,
+    "temperature": 21,
     "visibility": "Buena",
     "rain06h": 0,
     "feels_like": null,
     "weather": {
-     "description": "Parcialmente nublado",
-     "id": 25
+     "description": "Algo nublado",
+     "id": 19
     },
     "wind": {
      "direction": "N",
@@ -218,7 +218,7 @@
      0
     ],
     "gust_range": null,
-    "temperature": 26,
+    "temperature": 27,
     "visibility": "Buena",
     "rain06h": null,
     "feels_like": null,
@@ -301,7 +301,7 @@
   },
   {
    "date": "2026-12-30",
-   "temp_min": 20,
+   "temp_min": 21,
    "temp_max": 28,
    "humidity_min": 68,
    "humidity_max": 76,
@@ -313,7 +313,7 @@
      10
     ],
     "gust_range": null,
-    "temperature": 20,
+    "temperature": 21,
     "visibility": "Buena",
     "rain06h": 0.1,
     "feels_like": null,
@@ -338,7 +338,10 @@
      10,
      40
     ],
-    "gust_range": null,
+    "gust_range": [
+     42,
+     50
+    ],
     "temperature": 28,
     "visibility": "Regular",
     "rain06h": 22.1,
@@ -348,8 +351,8 @@
      "id": 76
     },
     "wind": {
-     "direction": "SO",
-     "deg": 225,
+     "direction": "S",
+     "deg": 180,
      "speed_range": [
       23,
       31
@@ -373,10 +376,7 @@
      0,
      0
     ],
-    "gust_range": [
-     42,
-     50
-    ],
+    "gust_range": null,
     "temperature": 13,
     "visibility": "Buena",
     "rain06h": 0,
@@ -389,8 +389,8 @@
      "direction": "SO",
      "deg": 225,
      "speed_range": [
-      23,
-      31
+      7,
+      12
      ]
     },
     "river": null,
@@ -508,8 +508,8 @@
      "id": 25
     },
     "wind": {
-     "direction": "O",
-     "deg": 292.5,
+     "direction": "N",
+     "deg": 0.1,
      "speed_range": [
       13,
       22
