@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-28T20:30:21.413Z",
- "count": 0,
- "acpCount": 0,
+ "generated": "2026-12-28T20:45:21.711Z",
+ "count": 1,
+ "acpCount": 1,
  "satCount": 0,
  "ok": true,
  "acpStatus": 200,
@@ -14,5 +14,85 @@
   "emitted": 0
  },
  "source": "home-flaresolverr",
- "alerts": []
+ "alerts": [
+  {
+   "id": 35631,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-28T17:39:00-03:00",
+   "to": "2026-12-28T19:39:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "BUENOS AIRES: Bahia Blanca - Cnel Dorrego - Coronel Rosales - Crel Pringles - Tornquist - Villarino."
+   ],
+   "provinces": [
+    {
+     "id": 6,
+     "name": "Buenos Aires"
+    }
+   ],
+   "locationIds": [
+    4376,
+    4390,
+    4391,
+    4393,
+    4394,
+    4395,
+    4397,
+    4398,
+    4400,
+    4401,
+    4402,
+    4403,
+    4404,
+    4405,
+    4408,
+    4409,
+    4410,
+    4411,
+    4412,
+    4413,
+    4414,
+    4416,
+    4417,
+    4418,
+    4419,
+    4420,
+    4421,
+    4422,
+    4426,
+    4427,
+    4428,
+    4431,
+    4432,
+    4433,
+    4434,
+    4442,
+    4514,
+    4558
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrastrados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes.\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n6- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n7- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/enaosDfEYGQSC5X/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/enaosDfEYGQSC5X/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -62.77,
+    "s": -39.5,
+    "e": -61.45,
+    "n": -37.99
+   }
+  }
+ ]
 }
