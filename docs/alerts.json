@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-29T09:30:21.228Z",
- "count": 2,
- "acpCount": 2,
+ "generated": "2026-12-29T09:45:21.945Z",
+ "count": 1,
+ "acpCount": 1,
  "satCount": 0,
  "ok": true,
  "acpStatus": 200,
@@ -207,49 +207,6 @@
     "s": -27.12,
     "e": -58.06,
     "n": -24.6
-   }
-  },
-  {
-   "id": 35637,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS.",
-   "severity": "N",
-   "from": "2026-12-29T05:42:00-03:00",
-   "to": "2026-12-29T06:42:00-03:00",
-   "region": "Sector Norte",
-   "zones": [
-    "FORMOSA: Patino."
-   ],
-   "provinces": [
-    {
-     "id": 34,
-     "name": "Formosa"
-    }
-   ],
-   "locationIds": [
-    8158,
-    8159
-   ],
-   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/ZGbOYJXKhBPcl1o/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/ZGbOYJXKhBPcl1o/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -61.08,
-    "s": -25.27,
-    "e": -60.23,
-    "n": -24.59
    }
   }
  ]
