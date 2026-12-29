@@ -3,5 +3,6 @@
 {"t":"2026-12-27T03:20Z","temp":22.8,"hum":47,"pres":1015.6,"viento":4.8,"rafaga":11.3,"dir":157,"lluvia24":0,"lluviaDia":0},
 {"t":"2026-12-27T12:20Z","temp":23.3,"hum":32,"pres":1020.2,"viento":4.8,"rafaga":9.7,"dir":135,"lluvia24":0,"lluviaDia":0},
 {"t":"2026-12-28T03:23Z","temp":22.2,"hum":59,"pres":1018.3,"viento":1.6,"rafaga":3.2,"dir":90,"lluvia24":0,"lluviaDia":0},
-{"t":"2026-12-28T15:23Z","temp":28.3,"hum":53,"pres":1014.8,"viento":3.2,"rafaga":8,"dir":0,"lluvia24":0,"lluviaDia":0}
+{"t":"2026-12-28T15:23Z","temp":28.3,"hum":53,"pres":1014.8,"viento":3.2,"rafaga":8,"dir":0,"lluvia24":0,"lluviaDia":0},
+{"t":"2026-12-29T01:23Z","temp":27.2,"hum":61,"pres":1010.3,"viento":1.6,"rafaga":3.2,"dir":22,"lluvia24":0,"lluviaDia":0}
 ]
