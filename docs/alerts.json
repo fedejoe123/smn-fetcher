@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-29T10:45:21.290Z",
- "count": 1,
- "acpCount": 1,
+ "generated": "2026-12-29T11:00:21.522Z",
+ "count": 2,
+ "acpCount": 2,
  "satCount": 0,
  "ok": true,
  "acpStatus": 200,
@@ -107,6 +107,85 @@
     "s": -27.92,
     "e": -58.96,
     "n": -26.55
+   }
+  },
+  {
+   "id": 35639,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-29T07:46:00-03:00",
+   "to": "2026-12-29T09:46:00-03:00",
+   "region": "Sector Norte",
+   "zones": [
+    "FORMOSA: Formosa - Laishi - Pirane."
+   ],
+   "provinces": [
+    {
+     "id": 34,
+     "name": "Formosa"
+    }
+   ],
+   "locationIds": [
+    8211,
+    8212,
+    8262,
+    8263,
+    8264,
+    8265,
+    8266,
+    8267,
+    8270,
+    8272,
+    8273,
+    8275,
+    8276,
+    8277,
+    8278,
+    8279,
+    8280,
+    8281,
+    8285,
+    8286,
+    8287,
+    8292,
+    8297,
+    8298,
+    8299,
+    8300,
+    8301,
+    8302,
+    8303,
+    8304,
+    8305,
+    8306,
+    8307,
+    8308,
+    8309,
+    8311,
+    8312,
+    8314
+   ],
+   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. \n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/hruxKoJUSzeA1V4/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/hruxKoJUSzeA1V4/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -59.24,
+    "s": -26.73,
+    "e": -58.13,
+    "n": -25.76
    }
   }
  ]
