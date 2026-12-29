@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-29T20:00:22.055Z",
- "count": 4,
- "acpCount": 4,
+ "generated": "2026-12-29T20:15:40.300Z",
+ "count": 5,
+ "acpCount": 5,
  "satCount": 0,
  "ok": true,
  "acpStatus": 200,
@@ -332,6 +332,55 @@
     "s": -38.3,
     "e": -57.49,
     "n": -37.54
+   }
+  },
+  {
+   "id": 35646,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-29T17:03:00-03:00",
+   "to": "2026-12-29T19:03:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "BUENOS AIRES: Ayacucho - Balcarce - Gral Guido - Gral J Madariaga - Maipu - Mar Chiquita."
+   ],
+   "provinces": [
+    {
+     "id": 6,
+     "name": "Buenos Aires"
+    }
+   ],
+   "locationIds": [
+    4143,
+    4268,
+    4289,
+    4290,
+    4293,
+    4294,
+    4310,
+    4319
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrastrados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes.\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n6- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n7- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/UBcr5C4nSY0Otyd/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/UBcr5C4nSY0Otyd/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -58.73,
+    "s": -37.68,
+    "e": -57.25,
+    "n": -36.83
    }
   }
  ]
