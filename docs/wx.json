@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T00:00:24.092Z",
+ "generated": "2026-12-30T00:15:34.849Z",
  "source": "home-flaresolverr",
  "location": {
   "name": "Parque Patricios",
@@ -29,7 +29,7 @@
   "line": "Ahora: 30C, Algo nublado, hum 48%, v Norte 12km/h"
  },
  "lines": [
-  "Mar 29/12: 21/33C Tormentas aisladas, lluvia 40%, v SE",
+  "Mar 29/12: 28/28C Tormentas fuertes, lluvia 70%, v SE",
   "Mie 30/12: 19/22C Mayormente nublado, lluvia 70%, v S",
   "Jue 31/12: 13/27C Despejado, v N",
   "Vie 01/01: 17/30C Parcialmente nublado, v NE",
@@ -38,33 +38,33 @@
   "Lun 04/01: 22/30C Mayormente nublado, v E",
   "Mar 05/01: 22/30C Parcialmente nublado, v N"
  ],
- "compact": "Hoy 21/33 torm; Mie 19/22 nub",
+ "compact": "Hoy 28/28 torm; Mie 19/22 nub",
  "dias": 8,
  "fileDate": "2026-12-29",
  "forecast": [
   {
    "date": "2026-12-29",
-   "temp_min": 21,
-   "temp_max": 33,
-   "humidity_min": 55,
-   "humidity_max": 85,
+   "temp_min": null,
+   "temp_max": null,
+   "humidity_min": null,
+   "humidity_max": null,
    "early_morning": null,
    "morning": null,
    "afternoon": null,
    "night": {
     "humidity": 71,
     "rain_prob_range": [
-     10,
-     40
+     40,
+     70
     ],
     "gust_range": null,
     "temperature": 28,
-    "visibility": "Regular",
+    "visibility": "Muy mala",
     "rain06h": 0,
     "feels_like": null,
     "weather": {
-     "description": "Tormentas aisladas",
-     "id": 76
+     "description": "Tormentas fuertes",
+     "id": 89
     },
     "wind": {
      "direction": "SE",
