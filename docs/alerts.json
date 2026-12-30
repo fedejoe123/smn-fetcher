@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-30T04:15:30.657Z",
- "count": 6,
- "acpCount": 5,
+ "generated": "2026-12-30T04:30:21.725Z",
+ "count": 5,
+ "acpCount": 4,
  "satCount": 1,
  "ok": true,
  "acpStatus": 200,
@@ -152,66 +152,6 @@
     "s": -31.85,
     "e": -63.74,
     "n": -31.23
-   }
-  },
-  {
-   "id": 35665,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS.",
-   "severity": "N",
-   "from": "2026-12-30T00:22:00-03:00",
-   "to": "2026-12-30T01:22:00-03:00",
-   "region": "Sector Norte",
-   "zones": [
-    "LA RIOJA: La Rioja - Sanagasta."
-   ],
-   "provinces": [
-    {
-     "id": 46,
-     "name": "La Rioja"
-    }
-   ],
-   "locationIds": [
-    8973,
-    8974,
-    8975,
-    8976,
-    8977,
-    8980,
-    8981,
-    8984,
-    8985,
-    8986,
-    8987,
-    8988,
-    8989,
-    8990,
-    8991,
-    8994,
-    8998,
-    8999,
-    9000
-   ],
-   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/zNF42Krupe7wmga/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/zNF42Krupe7wmga/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -67.14,
-    "s": -29.76,
-    "e": -65.72,
-    "n": -29.18
    }
   },
   {
