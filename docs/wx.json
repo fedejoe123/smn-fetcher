@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T18:45:25.017Z",
+ "generated": "2026-12-30T19:00:24.150Z",
  "source": "home-flaresolverr",
  "location": {
   "name": "Parque Patricios",
@@ -93,8 +93,8 @@
     "rain06h": 0,
     "feels_like": null,
     "weather": {
-     "description": "Parcialmente nublado",
-     "id": 25
+     "description": "Algo nublado",
+     "id": 19
     },
     "wind": {
      "direction": "SE",
