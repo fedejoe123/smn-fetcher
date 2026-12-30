@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T09:30:23.757Z",
+ "generated": "2026-12-30T09:45:23.551Z",
  "source": "home-flaresolverr",
  "location": {
   "name": "Parque Patricios",
@@ -29,22 +29,22 @@
   "line": "Ahora: 24C, Nublado, hum 74%, v Sur 12km/h"
  },
  "lines": [
-  "Mie 30/12: 19/22C Mayormente nublado, lluvia 70%, v S",
-  "Jue 31/12: 13/27C Despejado, v N",
-  "Vie 01/01: 17/30C Parcialmente nublado, v NE",
-  "Sab 02/01: 20/31C Mayormente nublado, v NE",
-  "Dom 03/01: 22/30C Mayormente nublado, v NE",
-  "Lun 04/01: 22/30C Mayormente nublado, v E",
+  "Mie 30/12: 18/24C Mayormente nublado, lluvia 70%, v S",
+  "Jue 31/12: 15/27C Despejado, v N",
+  "Vie 01/01: 20/30C Parcialmente nublado, v NE",
+  "Sab 02/01: 21/31C Mayormente nublado, v NE",
+  "Dom 03/01: 22/31C Mayormente nublado, v NE",
+  "Lun 04/01: 23/31C Mayormente nublado, v E",
   "Mar 05/01: 22/30C Parcialmente nublado, v N"
  ],
- "compact": "Hoy 19/22 nub; Jue 13/27 desp",
+ "compact": "Hoy 18/24 nub; Jue 15/27 desp",
  "dias": 7,
  "fileDate": "2026-12-30",
  "forecast": [
   {
    "date": "2026-12-30",
-   "temp_min": 19,
-   "temp_max": 22,
+   "temp_min": 18,
+   "temp_max": 24,
    "humidity_min": 46,
    "humidity_max": 94,
    "early_morning": null,
@@ -58,13 +58,13 @@
      51,
      59
     ],
-    "temperature": 22,
-    "visibility": "Regular",
+    "temperature": 23,
+    "visibility": "Mala",
     "rain06h": 0.1,
     "feels_like": null,
     "weather": {
-     "description": "Tormentas aisladas",
-     "id": 76
+     "description": "Tormentas",
+     "id": 81
     },
     "wind": {
      "direction": "S",
@@ -87,7 +87,7 @@
      60,
      69
     ],
-    "temperature": 22,
+    "temperature": 24,
     "visibility": "Buena",
     "rain06h": 22.1,
     "feels_like": null,
@@ -116,13 +116,13 @@
      42,
      50
     ],
-    "temperature": 19,
+    "temperature": 18,
     "visibility": "Buena",
     "rain06h": 0,
     "feels_like": null,
     "weather": {
-     "description": "Ligeramente nublado",
-     "id": 13
+     "description": "Parcialmente nublado",
+     "id": 25
     },
     "wind": {
      "direction": "SE",
@@ -138,7 +138,7 @@
   },
   {
    "date": "2026-12-31",
-   "temp_min": 13,
+   "temp_min": 15,
    "temp_max": 27,
    "humidity_min": 30,
    "humidity_max": 52,
@@ -149,7 +149,7 @@
      0
     ],
     "gust_range": null,
-    "temperature": 13,
+    "temperature": 15,
     "visibility": "Buena",
     "rain06h": 0,
     "feels_like": null,
@@ -158,11 +158,11 @@
      "id": 13
     },
     "wind": {
-     "direction": "SO",
-     "deg": 225,
+     "direction": "O",
+     "deg": 270,
      "speed_range": [
-      0,
-      2
+      7,
+      12
      ]
     },
     "river": null,
@@ -249,7 +249,7 @@
   },
   {
    "date": "2027-01-01",
-   "temp_min": 17,
+   "temp_min": 20,
    "temp_max": 30,
    "humidity_min": 39,
    "humidity_max": 52,
@@ -261,7 +261,7 @@
      0
     ],
     "gust_range": null,
-    "temperature": 17,
+    "temperature": 20,
     "visibility": "Buena",
     "rain06h": 0,
     "feels_like": null,
@@ -270,8 +270,8 @@
      "id": 19
     },
     "wind": {
-     "direction": "NO",
-     "deg": 337.5,
+     "direction": "NE",
+     "deg": 67.5,
      "speed_range": [
       7,
       12
@@ -310,7 +310,7 @@
   },
   {
    "date": "2027-01-02",
-   "temp_min": 20,
+   "temp_min": 21,
    "temp_max": 31,
    "humidity_min": 38,
    "humidity_max": 49,
@@ -322,7 +322,7 @@
      0
     ],
     "gust_range": null,
-    "temperature": 20,
+    "temperature": 21,
     "visibility": "Buena",
     "rain06h": 0,
     "feels_like": null,
@@ -372,7 +372,7 @@
   {
    "date": "2027-01-03",
    "temp_min": 22,
-   "temp_max": 30,
+   "temp_max": 31,
    "humidity_min": 55,
    "humidity_max": 60,
    "early_morning": null,
@@ -412,7 +412,7 @@
      0
     ],
     "gust_range": null,
-    "temperature": 30,
+    "temperature": 31,
     "visibility": "Buena",
     "rain06h": 0,
     "feels_like": null,
@@ -435,8 +435,8 @@
   },
   {
    "date": "2027-01-04",
-   "temp_min": 22,
-   "temp_max": 30,
+   "temp_min": 23,
+   "temp_max": 31,
    "humidity_min": 47,
    "humidity_max": 51,
    "early_morning": null,
@@ -450,7 +450,7 @@
      42,
      50
     ],
-    "temperature": 22,
+    "temperature": 23,
     "visibility": "Buena",
     "rain06h": 0,
     "feels_like": null,
@@ -476,7 +476,7 @@
      0
     ],
     "gust_range": null,
-    "temperature": 30,
+    "temperature": 31,
     "visibility": "Buena",
     "rain06h": 0,
     "feels_like": null,
