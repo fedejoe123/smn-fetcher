@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-30T21:30:22.009Z",
- "count": 1,
- "acpCount": 1,
+ "generated": "2026-12-30T21:45:22.027Z",
+ "count": 2,
+ "acpCount": 2,
  "satCount": 0,
  "ok": true,
  "acpStatus": 200,
@@ -221,6 +221,59 @@
     "s": -25.39,
     "e": -58.94,
     "n": -23.22
+   }
+  },
+  {
+   "id": 35686,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS.",
+   "severity": "N",
+   "from": "2026-12-30T18:37:00-03:00",
+   "to": "2026-12-30T19:37:00-03:00",
+   "region": "Sector Norte",
+   "zones": [
+    "MISIONES: Gral Manuel Belgrano - San Pedro."
+   ],
+   "provinces": [
+    {
+     "id": 54,
+     "name": "Misiones"
+    }
+   ],
+   "locationIds": [
+    9583,
+    9588,
+    9589,
+    9590,
+    9591,
+    9592,
+    9593,
+    9594,
+    9596,
+    9687,
+    9691,
+    10713
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/7t3AUuNGrZg5hj8/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/7t3AUuNGrZg5hj8/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -54.14,
+    "s": -26.78,
+    "e": -53.59,
+    "n": -25.88
    }
   }
  ]
