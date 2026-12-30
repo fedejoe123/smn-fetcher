@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-30T04:30:21.725Z",
- "count": 5,
- "acpCount": 4,
+ "generated": "2026-12-30T04:45:22.233Z",
+ "count": 4,
+ "acpCount": 3,
  "satCount": 1,
  "ok": true,
  "acpStatus": 200,
@@ -152,118 +152,6 @@
     "s": -31.85,
     "e": -63.74,
     "n": -31.23
-   }
-  },
-  {
-   "id": 35666,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS.",
-   "severity": "N",
-   "from": "2026-12-30T00:29:00-03:00",
-   "to": "2026-12-30T01:29:00-03:00",
-   "region": "Sector Norte",
-   "zones": [
-    "CORDOBA: Rio Primero - San Justo - Tulumba."
-   ],
-   "provinces": [
-    {
-     "id": 14,
-     "name": "Córdoba"
-    }
-   ],
-   "locationIds": [
-    6323,
-    6324,
-    6325,
-    6328,
-    6346,
-    6347,
-    6348,
-    6356,
-    6362,
-    6548,
-    6558,
-    6559,
-    6560,
-    6561,
-    6562,
-    6568,
-    6571
-   ],
-   "instructions": "1- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n2- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n3- Alejate de zonas inundables y no ingreses en calles anegadas.\n4- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n5- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n6- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/lKygzbPtFJrR9no/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/lKygzbPtFJrR9no/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_NOR.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -63.3,
-    "s": -31.26,
-    "e": -62.04,
-    "n": -30.42
-   }
-  },
-  {
-   "id": 35667,
-   "source": "acp",
-   "event": "TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
-   "severity": "N",
-   "from": "2026-12-30T00:43:00-03:00",
-   "to": "2026-12-30T01:43:00-03:00",
-   "region": "Sector Centro",
-   "zones": [
-    "CORDOBA: Juarez Celman - Rio Cuarto - Tercero Arriba."
-   ],
-   "provinces": [
-    {
-     "id": 14,
-     "name": "Córdoba"
-    }
-   ],
-   "locationIds": [
-    6862,
-    6863,
-    6875,
-    6876,
-    6877,
-    6878,
-    6892,
-    6893,
-    6983,
-    6989,
-    6990,
-    6991,
-    7010
-   ],
-   "instructions": "1- Retirá o asegurá objetos que puedan ser arrastrados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes.\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n6- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n7- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
-   "images": [
-    {
-     "title": "gmp_general",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/IdyPUrhXbQ5OF2z/avi_gral.gif"
-    },
-    {
-     "title": "gmp_ezeiza",
-     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/IdyPUrhXbQ5OF2z/aviso.gif"
-    },
-    {
-     "title": "topes_nubosos",
-     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
-    }
-   ],
-   "bbox": {
-    "w": -64.27,
-    "s": -33.37,
-    "e": -63.52,
-    "n": -32.45
    }
   },
   {
@@ -529,6 +417,126 @@
     "s": -32.15,
     "e": -59.45,
     "n": -30.7
+   }
+  },
+  {
+   "id": 35669,
+   "source": "acp",
+   "event": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO.",
+   "severity": "N",
+   "from": "2026-12-30T01:30:00-03:00",
+   "to": "2026-12-30T03:30:00-03:00",
+   "region": "Sector Centro",
+   "zones": [
+    "CORDOBA: Gral San Martin - Marcos Juarez - Rio Primero - Rio Segundo - San Justo - Union."
+   ],
+   "provinces": [
+    {
+     "id": 14,
+     "name": "Córdoba"
+    }
+   ],
+   "locationIds": [
+    6326,
+    6327,
+    6328,
+    6329,
+    6330,
+    6331,
+    6345,
+    6346,
+    6347,
+    6348,
+    6362,
+    6509,
+    6510,
+    6511,
+    6512,
+    6513,
+    6519,
+    6520,
+    6521,
+    6522,
+    6525,
+    6526,
+    6527,
+    6530,
+    6531,
+    6532,
+    6533,
+    6534,
+    6535,
+    6536,
+    6537,
+    6538,
+    6539,
+    6540,
+    6541,
+    6542,
+    6543,
+    6544,
+    6545,
+    6546,
+    6547,
+    6548,
+    6549,
+    6550,
+    6551,
+    6552,
+    6553,
+    6555,
+    6556,
+    6557,
+    6558,
+    6559,
+    6560,
+    6562,
+    6563,
+    6567,
+    6568,
+    6569,
+    6571,
+    6786,
+    6787,
+    6788,
+    6789,
+    6790,
+    6791,
+    6792,
+    6793,
+    6794,
+    6795,
+    6796,
+    6797,
+    6798,
+    6799,
+    6800,
+    6820,
+    6836,
+    6837,
+    10780,
+    10784
+   ],
+   "instructions": "1- Retirá o asegurá objetos que puedan ser arrojados por el viento.\n2- Cerrá y alejate de puertas y ventanas.\n3- No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes\n4- Permanecé en construcciones cerradas como casas, escuelas o edificios públicos.\n5- Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua.\n6- Alejate de zonas inundables y no ingreses en calles anegadas.\n7- Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable.\n8- Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado.\n9- Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "images": [
+    {
+     "title": "gmp_general",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/dsWtlv1ZKDn3Hgw/avi_gral.gif"
+    },
+    {
+     "title": "gmp_ezeiza",
+     "url": "http://estaticos.smn.gob.ar/pronosticos/avisomet/datos_aviso/dsWtlv1ZKDn3Hgw/aviso.gif"
+    },
+    {
+     "title": "topes_nubosos",
+     "url": "http://estaticos.smn.gob.ar/vmsr/goes16/TOP_C13_CEN.jpg"
+    }
+   ],
+   "bbox": {
+    "w": -63.61,
+    "s": -32.45,
+    "e": -62.05,
+    "n": -30.76
    }
   },
   {
