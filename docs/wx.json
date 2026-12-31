@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T20:45:25.365Z",
+ "generated": "2026-12-31T21:00:24.844Z",
  "source": "home-flaresolverr",
  "location": {
   "name": "Parque Patricios",
@@ -29,16 +29,17 @@
   "line": "Ahora: 26C, Despejado, hum 27%, v Norte 13km/h"
  },
  "lines": [
-  "Jue 31/12: 12/27C Despejado, v N",
-  "Vie 01/01: 20/30C Parcialmente nublado, v NE",
+  "Jue 31/12: 12/27C Despejado, v NO",
+  "Vie 01/01: 19/30C Parcialmente nublado, v NE",
   "Sab 02/01: 21/31C Mayormente nublado, v NE",
-  "Dom 03/01: 22/31C Mayormente nublado, v NE",
-  "Lun 04/01: 23/31C Mayormente nublado, v E",
-  "Mar 05/01: 22/30C Parcialmente nublado, v E",
-  "Mie 06/01: 23/28C Mayormente nublado, v E"
+  "Dom 03/01: 23/31C Mayormente nublado, v NE",
+  "Lun 04/01: 23/31C Mayormente nublado, lluvia 10%, v E",
+  "Mar 05/01: 23/30C Parcialmente nublado, v E",
+  "Mie 06/01: 23/32C Mayormente nublado, v NE",
+  "Jue 07/01: 22/31C Parcialmente nublado, v NE"
  ],
- "compact": "Hoy 12/27 desp; Vie 20/30 nub",
- "dias": 7,
+ "compact": "Hoy 12/27 desp; Vie 19/30 nub",
+ "dias": 8,
  "fileDate": "2026-12-31",
  "forecast": [
   {
@@ -49,32 +50,7 @@
    "humidity_max": 52,
    "early_morning": null,
    "morning": null,
-   "afternoon": {
-    "humidity": 30,
-    "rain_prob_range": [
-     0,
-     0
-    ],
-    "gust_range": null,
-    "temperature": 27,
-    "visibility": "Buena",
-    "rain06h": 0,
-    "feels_like": null,
-    "weather": {
-     "description": "Despejado",
-     "id": 3
-    },
-    "wind": {
-     "direction": "N",
-     "deg": 0.1,
-     "speed_range": [
-      13,
-      22
-     ]
-    },
-    "river": null,
-    "border": null
-   },
+   "afternoon": null,
    "night": {
     "humidity": 44,
     "rain_prob_range": [
@@ -104,7 +80,7 @@
   },
   {
    "date": "2027-01-01",
-   "temp_min": 20,
+   "temp_min": 19,
    "temp_max": 30,
    "humidity_min": 39,
    "humidity_max": 66,
@@ -115,13 +91,13 @@
      0
     ],
     "gust_range": null,
-    "temperature": 20,
+    "temperature": 19,
     "visibility": "Buena",
     "rain06h": 0,
     "feels_like": null,
     "weather": {
-     "description": "Despejado",
-     "id": 3
+     "description": "Ligeramente nublado",
+     "id": 13
     },
     "wind": {
      "direction": "NO",
@@ -192,17 +168,14 @@
      0,
      0
     ],
-    "gust_range": [
-     42,
-     50
-    ],
-    "temperature": 24,
+    "gust_range": null,
+    "temperature": 25,
     "visibility": "Buena",
     "rain06h": 0,
     "feels_like": null,
     "weather": {
-     "description": "Algo nublado",
-     "id": 19
+     "description": "Parcialmente nublado",
+     "id": 25
     },
     "wind": {
      "direction": "E",
@@ -221,10 +194,9 @@
    "temp_min": 21,
    "temp_max": 31,
    "humidity_min": 38,
-   "humidity_max": 49,
-   "early_morning": null,
-   "morning": {
-    "humidity": 49,
+   "humidity_max": 67,
+   "early_morning": {
+    "humidity": 67,
     "rain_prob_range": [
      0,
      0
@@ -235,8 +207,34 @@
     "rain06h": 0,
     "feels_like": null,
     "weather": {
-     "description": "Algo nublado",
-     "id": 19
+     "description": "Parcialmente nublado",
+     "id": 25
+    },
+    "wind": {
+     "direction": "NE",
+     "deg": 45,
+     "speed_range": [
+      13,
+      22
+     ]
+    },
+    "river": null,
+    "border": null
+   },
+   "morning": {
+    "humidity": 49,
+    "rain_prob_range": [
+     0,
+     0
+    ],
+    "gust_range": null,
+    "temperature": 24,
+    "visibility": "Buena",
+    "rain06h": 0,
+    "feels_like": null,
+    "weather": {
+     "description": "Parcialmente nublado",
+     "id": 25
     },
     "wind": {
      "direction": "NE",
@@ -275,11 +273,36 @@
     "river": null,
     "border": null
    },
-   "night": null
+   "night": {
+    "humidity": 58,
+    "rain_prob_range": [
+     0,
+     0
+    ],
+    "gust_range": null,
+    "temperature": 25,
+    "visibility": "Buena",
+    "rain06h": 0,
+    "feels_like": null,
+    "weather": {
+     "description": "Mayormente nublado",
+     "id": 37
+    },
+    "wind": {
+     "direction": "N",
+     "deg": 22.5,
+     "speed_range": [
+      13,
+      22
+     ]
+    },
+    "river": null,
+    "border": null
+   }
   },
   {
    "date": "2027-01-03",
-   "temp_min": 22,
+   "temp_min": 23,
    "temp_max": 31,
    "humidity_min": 55,
    "humidity_max": 60,
@@ -291,7 +314,7 @@
      0
     ],
     "gust_range": null,
-    "temperature": 22,
+    "temperature": 23,
     "visibility": "Buena",
     "rain06h": 0,
     "feels_like": null,
@@ -361,8 +384,8 @@
      "id": 37
     },
     "wind": {
-     "direction": "NE",
-     "deg": 45,
+     "direction": "SE",
+     "deg": 135,
      "speed_range": [
       7,
       12
@@ -375,7 +398,7 @@
     "humidity": 47,
     "rain_prob_range": [
      0,
-     0
+     10
     ],
     "gust_range": null,
     "temperature": 31,
@@ -401,7 +424,7 @@
   },
   {
    "date": "2027-01-05",
-   "temp_min": 22,
+   "temp_min": 23,
    "temp_max": 30,
    "humidity_min": 69,
    "humidity_max": 80,
@@ -413,7 +436,7 @@
      0
     ],
     "gust_range": null,
-    "temperature": 22,
+    "temperature": 23,
     "visibility": "Buena",
     "rain06h": 0,
     "feels_like": null,
@@ -422,8 +445,8 @@
      "id": 25
     },
     "wind": {
-     "direction": "NE",
-     "deg": 45,
+     "direction": "E",
+     "deg": 90,
      "speed_range": [
       13,
       22
@@ -463,12 +486,12 @@
   {
    "date": "2027-01-06",
    "temp_min": 23,
-   "temp_max": 28,
+   "temp_max": 32,
    "humidity_min": 60,
-   "humidity_max": 60,
+   "humidity_max": 68,
    "early_morning": null,
    "morning": {
-    "humidity": null,
+    "humidity": 68,
     "rain_prob_range": [
      0,
      0
@@ -476,15 +499,15 @@
     "gust_range": null,
     "temperature": 23,
     "visibility": "Buena",
-    "rain06h": null,
+    "rain06h": 0,
     "feels_like": null,
     "weather": {
      "description": "Parcialmente nublado",
      "id": 25
     },
     "wind": {
-     "direction": "NE",
-     "deg": 67.5,
+     "direction": "N",
+     "deg": 22.5,
      "speed_range": [
       7,
       12
@@ -500,7 +523,7 @@
      0
     ],
     "gust_range": null,
-    "temperature": 28,
+    "temperature": 32,
     "visibility": "Buena",
     "rain06h": 0,
     "feels_like": null,
@@ -509,11 +532,72 @@
      "id": 37
     },
     "wind": {
-     "direction": "E",
-     "deg": 90,
+     "direction": "NE",
+     "deg": 67.5,
      "speed_range": [
       7,
       12
+     ]
+    },
+    "river": null,
+    "border": null
+   },
+   "night": null
+  },
+  {
+   "date": "2027-01-07",
+   "temp_min": 22,
+   "temp_max": 31,
+   "humidity_min": 47,
+   "humidity_max": 47,
+   "early_morning": null,
+   "morning": {
+    "humidity": null,
+    "rain_prob_range": [
+     0,
+     0
+    ],
+    "gust_range": null,
+    "temperature": 22,
+    "visibility": "Buena",
+    "rain06h": null,
+    "feels_like": null,
+    "weather": {
+     "description": "Parcialmente nublado",
+     "id": 25
+    },
+    "wind": {
+     "direction": "N",
+     "deg": 0.1,
+     "speed_range": [
+      7,
+      12
+     ]
+    },
+    "river": null,
+    "border": null
+   },
+   "afternoon": {
+    "humidity": 47,
+    "rain_prob_range": [
+     0,
+     0
+    ],
+    "gust_range": null,
+    "temperature": 31,
+    "visibility": "Buena",
+    "rain06h": 0,
+    "feels_like": null,
+    "weather": {
+     "description": "Parcialmente nublado",
+     "id": 25
+    },
+    "wind": {
+     "direction": "NE",
+     "deg": 67.5,
+     "speed_range": [
+      13,
+      22
      ]
     },
     "river": null,
