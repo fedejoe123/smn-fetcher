@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T09:00:25.338Z",
+ "generated": "2027-01-01T09:15:34.444Z",
  "source": "home-flaresolverr",
  "location": {
   "name": "Parque Patricios",
@@ -14,10 +14,10 @@
   "smnDept": "CABA"
  },
  "now": {
-  "date": "2027-01-01T05:00:00-03:00",
-  "temp": 18.9,
-  "humidity": 65,
-  "pressure": 1017.7,
+  "date": "2027-01-01T06:00:00-03:00",
+  "temp": 18.1,
+  "humidity": 73,
+  "pressure": 1018.4,
   "feels_like": null,
   "visibility": 10,
   "desc": "Despejado",
@@ -26,24 +26,24 @@
    "deg": 270,
    "speed": 4
   },
-  "line": "Ahora: 19C, Despejado, hum 65%, v Oeste 4km/h"
+  "line": "Ahora: 18C, Despejado, hum 73%, v Oeste 4km/h"
  },
  "lines": [
-  "Vie 01/01: 19/30C Parcialmente nublado, v NE",
-  "Sab 02/01: 21/31C Mayormente nublado, v NE",
+  "Vie 01/01: 20/30C Algo nublado, v NE",
+  "Sab 02/01: 21/31C Parcialmente nublado, v NE",
   "Dom 03/01: 23/31C Mayormente nublado, v NE",
   "Lun 04/01: 23/31C Mayormente nublado, lluvia 10%, v E",
   "Mar 05/01: 23/30C Parcialmente nublado, v E",
   "Mie 06/01: 23/32C Mayormente nublado, v NE",
   "Jue 07/01: 22/31C Parcialmente nublado, v NE"
  ],
- "compact": "Hoy 19/30 nub; Sab 21/31 nub",
+ "compact": "Hoy 20/30 nub; Sab 21/31 nub",
  "dias": 7,
  "fileDate": "2027-01-01",
  "forecast": [
   {
    "date": "2027-01-01",
-   "temp_min": 19,
+   "temp_min": 20,
    "temp_max": 30,
    "humidity_min": 39,
    "humidity_max": 66,
@@ -86,8 +86,8 @@
     "rain06h": 0,
     "feels_like": null,
     "weather": {
-     "description": "Parcialmente nublado",
-     "id": 25
+     "description": "Algo nublado",
+     "id": 19
     },
     "wind": {
      "direction": "NE",
@@ -112,8 +112,8 @@
     "rain06h": 0,
     "feels_like": null,
     "weather": {
-     "description": "Parcialmente nublado",
-     "id": 25
+     "description": "Algo nublado",
+     "id": 19
     },
     "wind": {
      "direction": "E",
@@ -145,8 +145,8 @@
     "rain06h": 0,
     "feels_like": null,
     "weather": {
-     "description": "Parcialmente nublado",
-     "id": 25
+     "description": "Ligeramente nublado",
+     "id": 13
     },
     "wind": {
      "direction": "NE",
@@ -171,8 +171,8 @@
     "rain06h": 0,
     "feels_like": null,
     "weather": {
-     "description": "Parcialmente nublado",
-     "id": 25
+     "description": "Algo nublado",
+     "id": 19
     },
     "wind": {
      "direction": "NE",
@@ -197,8 +197,8 @@
     "rain06h": 0,
     "feels_like": null,
     "weather": {
-     "description": "Mayormente nublado",
-     "id": 37
+     "description": "Parcialmente nublado",
+     "id": 25
     },
     "wind": {
      "direction": "NE",
