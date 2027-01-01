@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T00:00:24.846Z",
+ "generated": "2027-01-01T00:15:37.607Z",
  "source": "home-flaresolverr",
  "location": {
   "name": "Parque Patricios",
@@ -14,22 +14,22 @@
   "smnDept": "CABA"
  },
  "now": {
-  "date": "2026-12-31T20:00:00-03:00",
-  "temp": 24.1,
-  "humidity": 28,
-  "pressure": 1015.2,
+  "date": "2026-12-31T21:00:00-03:00",
+  "temp": 23.3,
+  "humidity": 33,
+  "pressure": 1015.6,
   "feels_like": null,
   "visibility": 10,
   "desc": "Despejado",
   "wind": {
    "direction": "Norte",
    "deg": 360,
-   "speed": 10
+   "speed": 6
   },
-  "line": "Ahora: 24C, Despejado, hum 28%, v Norte 10km/h"
+  "line": "Ahora: 23C, Despejado, hum 33%, v Norte 6km/h"
  },
  "lines": [
-  "Jue 31/12: 12/27C Despejado, v NO",
+  "Jue 31/12: 23/23C Despejado, v NO",
   "Vie 01/01: 19/30C Parcialmente nublado, v NE",
   "Sab 02/01: 21/31C Mayormente nublado, v NE",
   "Dom 03/01: 23/31C Mayormente nublado, v NE",
@@ -38,16 +38,16 @@
   "Mie 06/01: 23/32C Mayormente nublado, v NE",
   "Jue 07/01: 22/31C Parcialmente nublado, v NE"
  ],
- "compact": "Hoy 12/27 desp; Vie 19/30 nub",
+ "compact": "Hoy 23/23 desp; Vie 19/30 nub",
  "dias": 8,
  "fileDate": "2026-12-31",
  "forecast": [
   {
    "date": "2026-12-31",
-   "temp_min": 12,
-   "temp_max": 27,
-   "humidity_min": 30,
-   "humidity_max": 52,
+   "temp_min": null,
+   "temp_max": null,
+   "humidity_min": null,
+   "humidity_max": null,
    "early_morning": null,
    "morning": null,
    "afternoon": null,
