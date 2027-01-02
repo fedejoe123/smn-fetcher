@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T02:45:26.346Z",
+ "generated": "2027-01-02T03:15:21.365Z",
  "source": "home-flaresolverr",
  "location": {
   "name": "Parque Patricios",
@@ -14,22 +14,21 @@
   "smnDept": "CABA"
  },
  "now": {
-  "date": "2027-01-01T23:00:00-03:00",
-  "temp": 23.2,
-  "humidity": 76,
-  "pressure": 1018.1,
+  "date": "2027-01-02T00:00:00-03:00",
+  "temp": 22.8,
+  "humidity": 78,
+  "pressure": 1018.4,
   "feels_like": null,
   "visibility": 10,
-  "desc": "Ligeramente nublado",
+  "desc": "Algo nublado",
   "wind": {
    "direction": "Este",
    "deg": 90,
-   "speed": 13
+   "speed": 15
   },
-  "line": "Ahora: 23C, Ligeramente nublado, hum 76%, v Este 13km/h"
+  "line": "Ahora: 23C, Algo nublado, hum 78%, v Este 15km/h"
  },
  "lines": [
-  "Vie 01/01: 25/25C Parcialmente nublado, v E",
   "Sab 02/01: 20/30C Parcialmente nublado, v NE",
   "Dom 03/01: 21/31C Mayormente nublado, v NE",
   "Lun 04/01: 14/30C Mayormente nublado, lluvia 10%, v E",
@@ -38,46 +37,10 @@
   "Jue 07/01: 22/31C Mayormente nublado, lluvia 10%, v N",
   "Vie 08/01: 23/31C Mayormente nublado, lluvia 10%, v S"
  ],
- "compact": "Hoy 25/25 nub; Sab 20/30 nub",
- "dias": 8,
- "fileDate": "2027-01-01",
+ "compact": "Hoy 20/30 nub; Dom 21/31 nub",
+ "dias": 7,
+ "fileDate": "2027-01-02",
  "forecast": [
-  {
-   "date": "2027-01-01",
-   "temp_min": null,
-   "temp_max": null,
-   "humidity_min": null,
-   "humidity_max": null,
-   "early_morning": null,
-   "morning": null,
-   "afternoon": null,
-   "night": {
-    "humidity": 55,
-    "rain_prob_range": [
-     0,
-     0
-    ],
-    "gust_range": null,
-    "temperature": 25,
-    "visibility": "Buena",
-    "rain06h": 0,
-    "feels_like": null,
-    "weather": {
-     "description": "Parcialmente nublado",
-     "id": 25
-    },
-    "wind": {
-     "direction": "E",
-     "deg": 90,
-     "speed_range": [
-      13,
-      22
-     ]
-    },
-    "river": null,
-    "border": null
-   }
-  },
   {
    "date": "2027-01-02",
    "temp_min": 20,
