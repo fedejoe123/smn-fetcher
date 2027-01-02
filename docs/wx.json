@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T09:15:22.017Z",
+ "generated": "2027-01-02T09:30:31.863Z",
  "source": "home-flaresolverr",
  "location": {
   "name": "Parque Patricios",
@@ -31,7 +31,7 @@
  "lines": [
   "Sab 02/01: 20/30C Parcialmente nublado, v NE",
   "Dom 03/01: 21/31C Mayormente nublado, v NE",
-  "Lun 04/01: 14/30C Mayormente nublado, lluvia 10%, v E",
+  "Lun 04/01: 22/30C Mayormente nublado, lluvia 10%, v E",
   "Mar 05/01: 23/30C Parcialmente nublado, v E",
   "Mie 06/01: 20/32C Mayormente nublado, v E",
   "Jue 07/01: 22/31C Mayormente nublado, lluvia 10%, v N",
@@ -240,7 +240,7 @@
   },
   {
    "date": "2027-01-04",
-   "temp_min": 14,
+   "temp_min": 22,
    "temp_max": 30,
    "humidity_min": 47,
    "humidity_max": 51,
@@ -252,7 +252,7 @@
      0
     ],
     "gust_range": null,
-    "temperature": 14,
+    "temperature": 22,
     "visibility": "Buena",
     "rain06h": 0,
     "feels_like": null,
